@@ -1010,5 +1010,1018 @@
   {
     "re": "(lam sao vao jannah|long thuong xot allah|viec nhe nhang vao jannah)",
     "a": "Chìa khóa bước vào Jannah là **sự kết hợp giữa Đức tin (Tawhid), Việc làm chân thành và Lòng thương xót của Allah**. Trong Sahih al-Bukhari, Nabi (ﷺ) nhắc: *\"Không ai vào Jannah chỉ nhờ công lao việc làm của mình\"* — kể cả chính Ngài — *\"trừ khi Allah bao phủ người đó bằng lòng thương xót của Ngài.\"* Vì vậy hãy vừa chăm chỉ thờ phượng, vừa luôn khiêm tốn cầu xin Rahmah của Allah."
+  },
+  {
+    "re": "(khac nhau nabi.*rasul|nabi khac rasul|so luong nabi|124000 nabi)",
+    "a": "Theo giải thích phổ biến của học giả: **Rasul (Sứ giả)** thường được ban luật lệ/kinh sách mới hoặc phái đến dân tộc phản nghịch; **Nabi (Tiên tri)** tiếp tục truyền dạy luật lệ đã có trước đó (nên mọi *Rasul* đều là *Nabi*). Về con số **124.000 Nabi** phổ biến trên mạng, nhiều học giả (như **IslamQA 95747**) kết luận không có Hadith xác thực tuyệt đối ấn định con số này — **chỉ mình Allah biết** tổng số chính xác (**4:164**, **40:78**)."
+  },
+  {
+    "re": "(\\bnabi\\s+|ngai\\s+)?idris\\b|enoch",
+    "a": "**Nabi Idris** là một vị Nabi chân thật và kiên nhẫn được nêu tên **2 lần** trong Qur'an (**19:56-57**, **21:85**). Allah khen ngợi Ngài là người *rất chân thật (Siddiq)* và nâng Ngài lên một địa vị cao quý. Theo Hadith *Mi'raj* (Sahih al-Bukhari 3207), Nabi Muhammad (ﷺ) đã gặp Ngài ở tầng trời thứ tư."
+  },
+  {
+    "re": "(\\bnabi\\s+|ngai\\s+)?harun\\b|aaron",
+    "a": "**Nabi Harun (Aaron)** là anh trai và là cộng sự đắc lực của Nabi Musa — được nhắc tên **20 lần** trong Qur'an. Vì Harun ăn nói lưu loát, Musa đã cầu xin Allah cử Ngài đi cùng mình làm Sứ giả đến đối diện Fir'awn (**20:29-36**). Khi Musa lên núi Sinai nhận mặc khải, Harun ở lại coi sóc và khuyên can dân chúng."
+  },
+  {
+    "re": "(dhul-?kifl|ezekiel)",
+    "a": "**Dhul-Kifl** được nhắc tên **2 lần** trong Qur'an (**21:85-86**, **38:48**) cùng với các vị Isma'il, Idris và Al-Yasa' — được Allah ca ngợi là thuộc hàng **những người kiên nhẫn và ưu tú**. Đa số học giả Tafsir xếp Ngài vào danh sách **25 vị Nabi** trong Qur'an dù Qur'an không kể chi tiết tiểu sử của Ngài."
+  },
+  {
+    "re": "(\\bnabi\\s+|ngai\\s+)?ilyas\\b|elijah",
+    "a": "**Nabi Ilyas (Elijah)** được nhắc tên **2 lần** trong Qur'an (**6:85**, **37:123-132**). Ngài kiên cường kêu gọi dân tộc mình từ bỏ việc thờ tượng thần **Ba'l** và quay về với Allah — Đấng Tạo Hóa Duy Nhất. Allah ban lời chào bình an (*Salam*) và để lại danh thơm muôn đời cho Ngài."
+  },
+  {
+    "re": "(al-?yasa|elisha)",
+    "a": "**Nabi Al-Yasa' (Elisha)** được nhắc tên **2 lần** trong Qur'an (**6:86**, **38:48**). Theo các học giả sử học Islam, Ngài là người kế tục sự nghiệp kêu gọi Tawhid của Nabi Ilyas trong cộng đồng Bani Isra'il và được Allah xếp vào hàng **những người tốt đẹp, ưu tú nhất**."
+  },
+  {
+    "re": "(al-?khidr|\\bkhidr\\b|hanh trinh musa va khidr)",
+    "a": "Trong Surah Al-Kahf (**18:60-82**), Allah kể hành trình **Nabi Musa** học tập một người tôi tớ đặc biệt (được gọi tên **Al-Khidr** trong Hadith xác thực). Ba việc tưởng chừng vô lý của Ngài *(đục lỗ thuyền, giết cậu bé, dựng lại tường)* dạy bài học sâu sắc: **con người không thể thấy hết trí tuệ ẩn giấu sau sự an bài của Allah**. (Học giả có khác biệt nhỏ về việc Ngài có phải Nabi không)."
+  },
+  {
+    "re": "(luqman|loi khuyen luqman|chuong 31)",
+    "a": "**Luqman** (**chương 31**, **31:12-19**) được đa số học giả xem là **một hiền giả công chính** (không phải Nabi). Qur'an ghi lại những lời dặn vàng ngọc Ngài trao cho con trai: **(1) tránh Shirk**, **(2) hiếu thảo cha mẹ**, **(3) nhớ Allah thấy mọi việc nhỏ nhất**, **(4) giữ Salah, khuyên thiện ngăn ác, kiên nhẫn**, và **(5) khiêm tốn, hạ thấp giọng nói**."
+  },
+  {
+    "re": "(dhul-?qarnayn|buc tuong yajuj|hai sung)",
+    "a": "**Dhul-Qarnayn** (**18:83-98**) là vị vua công minh, quyền lực được Allah ban phương tiện đi khắp Đông – Tây. Khi giúp một dân tộc đắp **bức tường sắt đồng vững chắc** ngăn loài **Ya'juj và Ma'juj**, Ngài khiêm tốn khẳng định: *\"Đây là lòng thương xót từ Chúa của ta\"* — không hề nhận công cho riêng mình. Đa số học giả không xếp Ngài vào hàng Nabi."
+  },
+  {
+    "re": "(\\buzayr\\b|ezra)",
+    "a": "**'Uzayr** chỉ được nhắc **1 lần** trong Qur'an (**9:30**) nhằm bác bỏ quan niệm sai trái coi một tôi tớ/hiền nhân là \"con của Thượng Đế\". Qur'an không khẳng định rõ Ngài có phải Nabi hay không — nhiều học giả Tafsir cũng bàn luận về câu chuyện người đi qua ngôi làng đổ nát (**2:259**)."
+  },
+  {
+    "re": "(talut|jalut|saul|goliath)",
+    "a": "Câu chuyện **Talut (Saul) và Jalut (Goliath)** (**2:246-251**) dạy rằng **chiến thắng không nằm ở số đông hay sức mạnh bề ngoài**, mà ở đức tin và sự kiên nhẫn. Dù đội quân Bani Isra'il rất ít, họ vẫn cầu xin sự vững vàng và đã chiến thắng nhờ Allah — trong trận đó **Nabi Dawud trẻ tuổi** đã hạ gục Jalut."
+  },
+  {
+    "re": "(ashab al-?ukhdud|nguoi dao hao lua|chuong 85|cau be va nha vua)",
+    "a": "**Ashab al-Ukhdud** (**85:4-10**) kể về những kẻ bạo ngược đào **rãnh lửa lớn** để thiêu sống người có đức tin chỉ vì họ tin nơi Allah Duy Nhất. Hadith xác thực (Sahih Muslim) giải thích đầy đủ câu chuyện **cậu bé ngoan đạo, thầy tu và nhà vua độc tài** — ca ngợi lòng kiên trung bất khuất trước áp bức."
+  },
+  {
+    "re": "(nu hoang saba|bilqis|sheba)",
+    "a": "Câu chuyện **Nữ hoàng xứ Saba' (Sheba)** (**27:22-44**) kể về một nữ lãnh đạo thông minh, thích tham vấn quần thần trước khi quyết định. Khi thấy bằng chứng rõ ràng về quyền năng Allah qua Nabi Sulayman, bà khiêm tốn từ bỏ việc thờ mặt trời và tuyên xưng: *\"Lạy Chúa của con, con đã tự gây bất công cho mình; nay con xin quy phục Allah cùng Sulayman!\"*"
+  },
+  {
+    "re": "(\\bqarun\\b|giau nhat thoi musa)",
+    "a": "**Qarun** (**28:76-82**) là người giàu có tột bậc đến mức *chìa khóa kho báu phải do cả nhóm người khỏe khiêng*. Khi được khuyên biết ơn và làm thiện, y kiêu ngạo đáp: *\"Ta có được tất cả là nhờ tri thức của riêng ta!\"* — cuối cùng cả y và cung điện bị **đất nuốt chửng**. Bài học: không bao giờ kiêu ngạo vì tài sản hay tài năng."
+  },
+  {
+    "re": "(abu lahab|al-?masad|chuong 111)",
+    "a": "**Abu Lahab** là chú ruột của Nabi Muhammad (ﷺ) nhưng lại là **một trong những kẻ thù hung hãn nhất** chống lại Islam. **Surah Al-Masad** (**chương 111**) tiên tri rõ việc y sẽ chết trong sự chối bỏ không bao giờ quay đầu — và lịch sử đã diễn ra chính xác như vậy, chứng minh tính mặc khải siêu việt của Qur'an."
+  },
+  {
+    "re": "(yusha|joshua|hoc tro musa)",
+    "a": "**Yusha' ibn Nun (Joshua)** là người phụ tá trẻ trung đồng hành cùng Nabi Musa trong chuyến đi tìm Al-Khidr (**18:60**), và sau này được nhắc trong Hadith xác thực (Bukhari & Muslim) là vị Nabi được Allah ban phép màu làm mặt trời tạm dừng cho đến khi hoàn thành cuộc giải phóng thành Jerusalem (*Bayt al-Maqdis*)."
+  },
+  {
+    "re": "(3 nguoi ket hang|ba nguoi ket trong hang|ashab al-?ghar)",
+    "a": "Hadith nổi tiếng (Bukhari & Muslim) kể về **3 người bị tảng đá lớn lấp kín cửa hang**, họ lần lượt cầu xin Allah bằng **việc thiện chân thành nhất đời mình**: (1) **hiếu thảo nhịn đói chờ cha mẹ** uống sữa trước, (2) **tự kiềm chế khỏi tội zina** vì sợ Allah, (3) **gìn giữ và trả đủ cả trang trại cho người làm thuê**. Tảng đá dịch dần cho đến khi cả 3 thoát ra — bài học vàng về *Ikhlas*."
+  },
+  {
+    "re": "(ashab al-?qaryah|habib an-?najjar|nguoi chay tu cuoi thanh pho)",
+    "a": "Trong Surah Ya-Sin (**36:13-29**), Allah khen ngợi **một người đàn ông bình thường** (sách Tafsir thường gọi là *Habib an-Najjar*) đã hối hả chạy từ cuối thành phố đến bênh vực các Sứ giả và khuyên dân chúng đi theo chân lý. Dù bị dân mình sát hại, Allah vẫn lập tức ban thưởng Jannah cho ông — và ước nguyện cuối cùng của ông vẫn là mong dân mình nhận ra lẽ phải."
+  },
+
+  {
+    "re": "(asharah mubashsharah|10 nguoi duoc hua jannah|muoi nguoi thien dang)",
+    "a": "**Al-'Asharah al-Mubashsharah** là **10 vị Sahabah được Nabi (ﷺ) nêu tên cùng lúc** hứa chắc vào Jannah (Tirmidhi 3747, Abu Dawud 4649):\n**Abu Bakr, 'Umar, 'Uthman, 'Ali, Talhah ibn 'Ubaydillah, Az-Zubayr ibn al-'Awwam, 'Abdurrahman ibn 'Awf, Sa'd ibn Abi Waqqas, Sa'id ibn Zayd** và **Abu 'Ubaydah ibn al-Jarrah** (cầu Allah hài lòng về tất cả). Tất nhiên, nhiều Sahabah khác (như Fatimah, Bilal…) cũng được hứa Jannah ở các Hadith khác."
+  },
+  {
+    "re": "(abu bakr|as-?siddiq|tieu su abu bakr)",
+    "a": "**Abu Bakr as-Siddiq** (vị Khalifah đầu tiên) là người đàn ông trưởng thành đầu tiên tin nhận Islam, bạn tri kỷ đi cùng Nabi (ﷺ) trong **hang Thawr** khi Hijrah (**9:40**), từng **chi toàn bộ tài sản** vì Allah và giải thoát nhiều nô lệ như Bilal. Dưới thời ông (632–634 SCN), **Qur'an được tập hợp lần đầu** thành 1 bộ thống nhất."
+  },
+  {
+    "re": "(umar ibn al-?khattab|al-?faruq|tieu su umar)",
+    "a": "**'Umar ibn al-Khattab** (*Al-Faruq* — Đấng phân biệt đúng sai) là vị Khalifah thứ hai (634–644 SCN). Khi ông theo Islam, cộng đồng đã mạnh dạn công khai thờ phượng tại Ka'bah. Thời ông nổi tiếng vì **công lý nghiêm minh, liêm khiết**, thiết lập hệ thống hành chính/phúc lợi xã hội, **lập lịch Hijri** và mở rộng Islam tới Jerusalem, Ai Cập, Ba Tư."
+  },
+  {
+    "re": "(uthman ibn affan|dhun-?nurayn|tieu su uthman)",
+    "a": "**'Uthman ibn 'Affan** (*Dhun-Nurayn* — kết hôn lần lượt với hai con gái Nabi ﷺ là Ruqayyah và Umm Kulthum) là vị Khalifah thứ ba (644–656 SCN). Ông nổi tiếng vì **lòng hay thẹn khiêm tốn và sự hào phóng tột bậc** (mua **giếng Rumah** tặng dân nghèo, tài trợ lớn cho đoàn quân Tabuk) và có công vĩ đại **chuẩn hóa bản *Mushaf* Qur'an**."
+  },
+  {
+    "re": "(ali ibn abi talib|tieu su ali)",
+    "a": "**'Ali ibn Abi Talib** là anh em họ, con rể của Nabi (ﷺ) và vị Khalifah Chính đạo thứ tư (656–661 SCN). Ông là **cậu bé đầu tiên theo Islam**, từng **nằm thế chỗ trên giường Nabi ﷺ** đêm Hijrah để bảo vệ Ngài, nổi tiếng về **sự quả cảm, hùng biện và tri thức Fiqh sâu sắc**."
+  },
+  {
+    "re": "(bilal ibn rabah|\\bbilal\\b|muadhdhin dau tien)",
+    "a": "**Bilal ibn Rabah** — người nô lệ gốc Abyssinia (Ethiopia) từng bị tra tấn dưới nắng lửa sa mạc vì khăng khăng lặp lại **\"Ahad! Ahad!\"** (*Chỉ Một Allah Duy Nhất*). Sau khi được Abu Bakr chuộc tự do, ông trở thành **Mu'adhdhin đầu tiên của Islam**, thậm chí được bước lên nóc Ka'bah gọi Adhan ngày giải phóng Makkah — biểu tượng bất diệt của **sự bình đẳng chủng tộc**."
+  },
+  {
+    "re": "(salman al-?farisi|nguoi ba tu|dao hao khandaq)",
+    "a": "**Salman al-Farisi** là chàng trai quý tộc Ba Tư từng **bỏ nhà đi qua nhiều giáo phái suốt hàng chục năm để tìm chân lý cuối cùng**, thậm chí bị bán làm nô lệ tại Madinah trước khi gặp Nabi (ﷺ). Chính ông hiến kế **đào hào (*Khandaq*)** cứu thoát Madinah. Nabi (ﷺ) trân trọng gọi ông là *\"người trong gia đình ta.\"*"
+  },
+  {
+    "re": "(khalid ibn al-?walid|sayfullah|thanh kiem cua allah)",
+    "a": "**Khalid ibn al-Walid** được Nabi (ﷺ) phong danh hiệu **Sayfullah (*Thanh kiếm của Allah*)** sau trận Mu'tah. Là nhà chiến lược quân sự kiệt xuất chưa từng thất bại trong hàng chục trận chiến lớn (như Yarmuk), nhưng khi bị Khalifah 'Umar cách chức tổng tư lệnh, ông **vẫn bình thản chiến đấu như người lính thường** — minh chứng cho *Ikhlas* chiến đấu vì Allah chứ không vì danh vị."
+  },
+  {
+    "re": "(abu ubaydah|ibn al-?jarrah|amin ummah)",
+    "a": "**Abu 'Ubaydah ibn al-Jarrah** (1 trong 10 vị được hứa Jannah) được Nabi (ﷺ) khen tặng danh hiệu ***Amin hadhihil-Ummah*** (*Người đáng tin cậy nhất của cộng đồng này*). Khi có tranh chấp ở Najran yêu cầu cử người trung thực nhất, Nabi (ﷺ) đã nắm tay ông giới thiệu. Ông sống vô cùng giản dị dù giữ chức tổng chỉ huy toàn vùng Sham (Levant)."
+  },
+  {
+    "re": "(abdurrahman ibn awf|thuong nhan hao phong)",
+    "a": "**'Abdurrahman ibn 'Awf** (1 trong 10 vị được hứa Jannah) khi di cư tay trắng đến Madinah được anh em Ansar đề nghị chia đôi tài sản nhưng ông từ tốn đáp: **\"Xin chỉ cho tôi đường ra khu chợ.\"** Nhờ kinh doanh trung thực *Halal*, ông nhanh chóng thành triệu phú và luôn **hiến tặng hàng trăm đoàn lạc đà hàng hóa** giúp người nghèo."
+  },
+  {
+    "re": "(talhah|az-?zubayr|zubayr ibn)",
+    "a": "**Talhah ibn 'Ubaydillah** và **Az-Zubayr ibn al-'Awwam** là 2 vị kiệt xuất trong nhóm 10 người được hứa Jannah:\n- **Talhah** lấy thân mình đỡ tên bảo vệ Nabi (ﷺ) tại trận Uhud đến mức bị thương nặng ở tay.\n- **Az-Zubayr** được Nabi (ﷺ) gọi là ***Hawari*** (người hỗ trợ trung thành nhất) và luôn dũng cảm xung phong bảo vệ sự thật."
+  },
+  {
+    "re": "(sa'?d ibn abi waqqas|sa'?id ibn zayd)",
+    "a": "**Sa'd ibn Abi Waqqas** là **người đầu tiên bắn mũi tên vì chính nghĩa Allah**, chỉ huy trận Qadisiyyah và nổi tiếng là người có **lời Du'a luôn được Allah đáp lại** (vì giữ nguồn ăn uống *Halal* tuyệt đối). **Sa'id ibn Zayd** (chồng bà Fatimah em gái 'Umar) cũng nằm trong nhóm 10 vị được hứa Jannah và là người giữ gìn đức tin kiên định từ những ngày đầu."
+  },
+  {
+    "re": "(abdullah ibn abbas|ibn abbas|turjuman al-?quran)",
+    "a": "**'Abdullah ibn 'Abbas** (em họ Nabi ﷺ) được Ngài ôm cầu Du'a: *\"Lạy Allah, xin dạy cháu hiểu sâu tôn giáo và giải thích Kinh sách.\"* Dù tuổi còn rất trẻ khi Nabi qua đời, ông luôn khiêm tốn học hỏi từ các Sahabah lớn tuổi và trở thành ***Turjuman al-Qur'an*** (nhà giải kinh *Tafsir* vĩ đại nhất thời đầu)."
+  },
+  {
+    "re": "(abdullah ibn mas'?ud|ibn masud)",
+    "a": "**'Abdullah ibn Mas'ud** là người đầu tiên dám **công khai đọc Qur'an lớn tiếng trước Ka'bah** cho giới quý tộc Quraysh nghe. Ông nắm rõ hoàn cảnh mặc khải của từng câu Qur'an; Nabi (ﷺ) từng khen: *\"Ai muốn đọc Qur'an tươi mới như vừa được ban xuống hãy học cách đọc của Ibn Umm 'Abd.\"* "
+  },
+  {
+    "re": "(abdullah ibn umar|ibn umar)",
+    "a": "**'Abdullah ibn 'Umar** (con trai Khalifah 'Umar) nổi tiếng khắp lịch sử vì **sự gắn bó chặt chẽ đáng kinh ngạc với Sunnah của Nabi (ﷺ)** — từ cách dâng lễ, cách chào hỏi đến từng chi tiết nhỏ khi đi đường. Ông còn rất hào phóng và khiêm nhường tránh xa tranh chấp quyền lực."
+  },
+  {
+    "re": "(abu hurayrah|nguoi truyen nhieu hadith)",
+    "a": "**Abu Hurayrah** (người yêu mèo) theo đạo Islam muộn hơn nhiều vị khác nhưng lại là **người lưu truyền nhiều Hadith nhất** (hơn 5.000 lời truyền). Bí quyết: ông dành trọn thời gian **sống thanh bần bên cạnh Nabi (ﷺ)** tại *Suffah* thay vì buôn bán, và được chính Nabi cầu Du'a ban cho trí nhớ bền vững."
+  },
+  {
+    "re": "(zayd ibn thabit|thu ky mac khai)",
+    "a": "**Zayd ibn Thabit** là chàng thanh niên thông minh của Madinah, được Nabi (ﷺ) giao làm **thư ký ghi chép mặc khải** và học đọc chữ Hebrew/Syriac để dịch thư từ. Vì sự trung thực, trẻ khỏe và trí nhớ chuẩn xác, ông được giao **trọng trách đứng đầu cả 2 lần tập hợp và sao chép chuẩn hóa Kinh Qur'an**."
+  },
+  {
+    "re": "(mu'?adh ibn jabal|anas ibn malik)",
+    "a": "- **Mu'adh ibn Jabal** được Nabi (ﷺ) đánh giá là *hiểu rõ nhất về Halal và Haram*, được cử làm giáo viên/thống đốc đến **Yemen** kèm lời dặn dạy dân *Tawhid trước rồi mới đến Salah và Zakat*.\n- **Anas ibn Malik** được mẹ đưa đến **phục vụ Nabi (ﷺ) suốt 10 năm** từ nhỏ — ông làm chứng rằng Nabi chưa từng mắng ông dù chỉ 1 lần câu *\"Sao ngươi làm thế?\"*"
+  },
+
+  {
+    "re": "(4 phu nu vi dai|bon phu nu|thien dang.*phu nu.*tot nhat)",
+    "a": "Trong Hadith xác thực (Ahmad, Bukhari), Nabi (ﷺ) nêu **4 người phụ nữ hoàn mỹ, đứng đầu Jannah**:\n1. **Maryam bint 'Imran** (mẹ Nabi Isa).\n2. **Asiyah bint Muzahim** (vợ Fir'awn).\n3. **Khadijah bint Khuwaylid** (vợ đầu tiên của Nabi ﷺ).\n4. **Fatimah bint Muhammad** (con gái yêu quý của Nabi ﷺ)."
+  },
+  {
+    "re": "(khadijah|bint khuwaylid|vo dau tien nabi)",
+    "a": "**Khadijah bint Khuwaylid** — người phụ nữ thông minh, giàu có và cao quý của Makkah, **người đầu tiên tin nhận Islam**. Bà đã trấn an Nabi (ﷺ) khi Ngài run rẩy nhận mặc khải lần đầu, sát cánh chia sẻ mọi khó khăn suốt 25 năm và thậm chí được **Thiên thần Jibril gửi lời chào bình an** kèm tin vui về ngôi nhà ngọc bích trong Jannah."
+  },
+  {
+    "re": "(aishah|bint abi bakr|vo nabi aishah)",
+    "a": "**'Aishah bint Abi Bakr** (*Umm al-Mu'minin*) là **một trong những học giả lớn nhất của lịch sử Islam** — truyền lại hơn **2.200 Hadith**, đặc biệt quan trọng về Fiqh phụ nữ, đạo đức gia đình và đời sống riêng của Nabi (ﷺ). Các Sahabah lớn tuổi thường tìm đến bà để hỏi ý kiến mỗi khi gặp vấn đề khó."
+  },
+  {
+    "re": "(fatimah|az-?zahra|con gai nabi)",
+    "a": "**Fatimah bint Muhammad** (*Az-Zahra*) là người con gái duy nhất sống sau Nabi (ﷺ), vợ của Sayyidina 'Ali và mẹ của Hasan – Husayn. Bà sống rất giản dị, hiếu thảo (được gọi là *\"một phần thân thể của Ta\"*), chăm sóc cha sau những lúc bị kẻ thù sỉ nhục, và được hứa danh hiệu ***Thủ lĩnh của phụ nữ Jannah***."
+  },
+  {
+    "re": "(asiyah|vo pharaoh|vo firawn|66:11)",
+    "a": "**Asiyah** (vợ của bạo chúa Fir'awn) sống trong cung điện xa hoa nhất nhưng từ chối quyền lực giả tạo để giữ đức tin Tawhid. Khi bị chồng tra tấn dã man, bà cất lời Du'a bất hủ được ghi trong Qur'an (**66:11**): *\"Lạy Chúa của con, xin xây cho con một ngôi nhà bên cạnh Ngài trong Jannah, và cứu con khỏi Fir'awn cùng lũ bất công!\"*"
+  },
+  {
+    "re": "(ba hajar|\\bhajar\\b|me ismail)",
+    "a": "**Bà Hajar** (mẹ Nabi Isma'il) là biểu tượng đỉnh cao của **sự phó thác (*Tawakkul*)**. Khi Nabi Ibrahim đưa hai mẹ con ra giữa sa mạc Makkah hoang vắng vì vâng lệnh Allah, bà chỉ hỏi đúng một câu: *\"Có phải Allah lệnh ông làm vậy không?\"* Khi nghe *\"Đúng\"*, bà bình thản đáp: **\"Vậy thì Ngài sẽ không bỏ rơi chúng ta!\"** — câu chuyện gắn liền với *Sa'i* và nguồn *Zamzam*."
+  },
+  {
+    "re": "(ba sarah|\\bsarah\\b|vo ibrahim)",
+    "a": "**Bà Sarah** (vợ cả Nabi Ibrahim, mẹ Nabi Ishaq) là người phụ nữ ngoan đạo kiên nhẫn suốt đời bên chồng khi kêu gọi Tawhid. Khi đã lớn tuổi tưởng không còn hy vọng sinh con, các Thiên thần đã mang tin vui bà sẽ sinh **Nabi Ishaq** và cháu nội **Ya'qub** (**11:71-73**)."
+  },
+  {
+    "re": "(sumayyah|tu vi dao dau tien|shahid dau tien)",
+    "a": "**Sumayyah bint Khayyat** (mẹ của 'Ammar ibn Yasir) ghi danh vào lịch sử Islam là ***người tử vì đạo (Shahid) đầu tiên***. Dù lớn tuổi và bị tên bạo chúa Abu Jahl tra tấn tàn nhẫn, bà nhất quyết không buông bỏ đức tin Tawhid — Nabi (ﷺ) luôn an ủi gia đình bà: *\"Kiên nhẫn lên hỡi gia đình Yasir, hẹn gặp các ngươi tại Jannah!\"*"
+  },
+  {
+    "re": "(umm salamah|hind bint abi umayyah|hudaybiyyah)",
+    "a": "**Umm Salamah** (*Umm al-Mu'minin*) là tấm gương sáng về **trí tuệ và sự điềm tĩnh của người phụ nữ**. Tại Hòa ước **Hudaybiyyah**, khi các Sahabah buồn bã chưa muốn cạo đầu thoát Ihram, chính lời khuyên tinh tế của bà (*\"Hãy tự mình ra làm gương trước\"*) đã giải tỏa ngay tình thế căng thẳng và đoàn kết cả đoàn quân."
+  },
+  {
+    "re": "(hafsah|bint umar|giu mushaf)",
+    "a": "**Hafsah bint 'Umar** (con gái Khalifah 'Umar, vợ của Nabi ﷺ) nổi tiếng vì sự sùng kính, ham học và biết đọc viết. Sau khi Khalifah Abu Bakr và 'Umar qua đời, **chính bà là người được tin tưởng cất giữ bản *Mushaf* Qur'an gốc** trước khi Khalifah 'Uthman mượn lại để sao chép thống nhất."
+  },
+  {
+    "re": "(asma bint abi bakr|dhat an-?nitaqayn|hai dai lung)",
+    "a": "**Asma' bint Abi Bakr** (chị gái bà 'Aishah) được Nabi (ﷺ) đặt biệt danh ***Dhat an-Nitaqayn*** (*Người có hai chiếc đai lưng*) vì bà đã xé đôi thắt lưng của mình để buộc túi thức ăn và bình nước mang lên **hang Thawr** cho Nabi (ﷺ) và cha lúc nửa đêm khi di cư Hijrah — dù đang mang thai."
+  },
+  {
+    "re": "(nusaybah|umm umarah|bao ve nabi uhud)",
+    "a": "**Nusaybah bint Ka'b (*Umm 'Umarah*)** là nữ Sahabiyyah gan dạ từng xông lên **cầm kiếm và khiên bảo vệ trực tiếp Nabi (ﷺ)** khi hàng ngũ Muslim rối loạn trong trận **Uhud**, chịu hơn chục vết thương. Nabi (ﷺ) khen bà không ngừng: *\"Mỗi khi quay sang phải hay trái ta đều thấy bà ấy chiến đấu bảo vệ ta!\"*"
+  },
+  {
+    "re": "(rufaydah|y ta dau tien|benh vien dau tien)",
+    "a": "**Rufaydah al-Aslamiyyah** được lịch sử y học Islam tôn vinh là **nữ điều dưỡng/y tá tiên phong**. Nabi (ﷺ) đã đích thân cho phép bà dựng **lều trạm xá điều trị thương binh ngay trong sân Masjid an-Nabawi** và đào tạo nhóm phụ nữ chăm sóc sức khỏe cộng đồng."
+  },
+  {
+    "re": "(hasan.*husayn|al-?hasan|al-?husayn|ahl al-?bayt)",
+    "a": "**Al-Hasan và Al-Husayn** là hai cháu ngoại yêu quý của Nabi (ﷺ) (con trai 'Ali và Fatimah), được Ngài gọi là ***\"hai thủ lĩnh của thanh niên Jannah\"*** (Tirmidhi 3768). Theo đức tin **Ahl as-Sunnah**, chúng ta luôn **yêu thương, kính trọng *Ahl al-Bayt* (gia quyến Nabi ﷺ)** song song với tất cả các **Sahabah** — không cực đoan, không chửi rủa hay thần thánh hóa ai."
+  },
+  {
+    "re": "(nam con voi|am al-?fil|abrahah|chuong 105|al-?fil)",
+    "a": "**Năm Con Voi (*'Am al-Fil*, khoảng năm 570 SCN)** là năm **Thiên sứ Muhammad (ﷺ)** chào đời. Viên thống đốc **Abrahah** kéo đạo quân cùng voi chiến từ Yemen đến hòng phá hủy ngôi đền Ka'bah. Allah Đấng Tối Cao đã phái từng đàn chim **Ababil** ném đá sét nung tiêu diệt đạo quân xâm lược để bảo vệ Thánh địa của Ngài — sự kiện được ghi lại trong **chương Kinh Al-Fil** (**chương 105**)."
+  },
+  {
+    "re": "(cha me nabi|cha me thien su|abdullah.*aminah|tuoi tho.*muhammad|abdul muttalib|abu talib)",
+    "a": "**Thiên sứ Muhammad (ﷺ)** lớn lên trong cảnh mồ côi: **cha của Người ('Abdullah)** qua đời trước khi Người chào đời; **mẹ của Người (Aminah)** qua đời khi Người lên **6 tuổi**; **ông nội ('Abdul-Muttalib)** nuôi nấng đến năm **8 tuổi** rồi mất; sau đó **người chú ruột (Abu Talib)** chăm sóc và che chở Người suốt nhiều thập kỷ dù bản thân ông không chấp nhận Islam."
+  },
+  {
+    "re": "(halimah|nhu mau|xe nguc|thanh loc trai tim)",
+    "a": "Theo tập tục tại Makkah, **Thiên sứ Muhammad (ﷺ)** lúc nhỏ được gửi về vùng sa mạc cho bà vú nuôi **Halimah as-Sa'diyyah** chăm sóc để rèn sức khỏe và học tiếng Ả Rập thuần khiết — gia đình bà từ đó luôn đón nhận hồng phúc (*barakah*) của Allah. Khi Người còn nhỏ, **hai Thiên thần đã đến xẻ ngực rửa sạch trái tim Người** bằng nước Zamzam và lấy ra phần u ám của Shaytan (Sahih Muslim)."
+  },
+  {
+    "re": "(al-?amin|as-?sadiq|dat da den|tranh chap kabah)",
+    "a": "Ngay cả trước khi nhận mặc khải, toàn dân Makkah đều tin tưởng gọi **Thiên sứ Muhammad (ﷺ)** là ***As-Sadiq al-Amin*** (*Người chân thật và đáng tin cậy nhất*). Năm Người 35 tuổi, các bộ tộc tranh cãi gay gắt ai được đặt lại **Hòn Đá Đen** khi tu sửa Ka'bah; Người khôn ngoan **đặt đá lên tấm áo choàng** để đại diện các bộ tộc cùng nâng lên, rồi tự tay Người đặt vào vị trí — tránh được cuộc đổ máu."
+  },
+  {
+    "re": "(hilf al-?fudul|lien minh nghia hiep|bao ve nguoi yeu)",
+    "a": "**Hilf al-Fudul** (*Liên minh Công lý*) là hiệp ước bảo vệ kẻ yếu thế, khách phương xa và người bị áp bức mà **Thiên sứ Muhammad (ﷺ)** tham gia từ thời trẻ tại Makkah. Sau khi nhận sứ mệnh, Người vẫn khẳng định: *\"Nếu hôm nay dưới thời Islam tôi được mời tham dự một hiệp ước như thế, tôi vẫn sẽ hưởng ứng!\"* — bài học về tinh thần đứng về lẽ phải."
+  },
+  {
+    "re": "(mac khai dau tien|hang hira|\\biqra\\b|waraqah)",
+    "a": "Năm 40 tuổi, trong **hang Hira** trên núi *Jabal an-Nur*, **Đại Thiên thần Jibril** lần đầu hiện ra ôm chặt **Thiên sứ Muhammad (ﷺ)** và truyền xuống **5 câu Kinh mặc khải đầu tiên** của **chương Al-'Alaq** (**96:1-5**): *\"Hãy đọc nhân danh Thượng Đế của ngươi!\"* Lo lắng trở về nhà, Người được bà **Khadijah** (cầu xin Allah hài lòng về bà) trấn an và đưa đến gặp ông **Waraqah ibn Nawfal**, người xác nhận đây là sứ mệnh mặc khải từ Allah."
+  },
+  {
+    "re": "(truyen dao bi mat|truyen dao cong khai|doi safa|ba nam dau)",
+    "a": "Hành trình kêu gọi (*Da'wah*) của **Thiên sứ Muhammad (ﷺ)** tại Makkah gồm 2 giai đoạn:\n- **3 năm đầu (bí mật)**: Người kín đáo truyền đạt cho người thân và bạn bè tin cậy tại nhà *Dar al-Arqam* (bà Khadijah, ông Abu Bakr, ông 'Ali, ông Zayd…).\n- **10 năm sau (công khai)**: khi nhận lệnh của Allah, Người đứng trên **đồi Safa** công khai kêu gọi toàn dân Makkah từ bỏ đa thần và chỉ thờ phượng một mình Allah — mở đầu cho nhiều năm bị bức hại khốc liệt."
+  },
+  {
+    "re": "(di cu abyssinia|habasha|najashi|ethiopia)",
+    "a": "Khi những người có đức tin yếu thế bị tra tấn nặng nề ở Makkah, **Thiên sứ Muhammad (ﷺ)** chỉ đạo hai đợt di cư sang **Abyssinia (Ethiopia ngày nay)** dưới sự trị vì của vị vua Cơ Đốc công minh **Najashi (Negus)**. Khi nghe ông **Ja'far ibn Abi Talib** đọc **chương Maryam** (**chương 19**), vua Najashi bật khóc thừa nhận chân lý và kiên quyết che chở họ khỏi tay sứ giả Quraysh."
+  },
+  {
+    "re": "(tay chay 3 nam|co lap banu hashim|shi'?b abi talib)",
+    "a": "Khoảng năm thứ 7 sau mặc khải, giới thủ lĩnh đa thần Quraysh ký hiệp ước **cấm mua bán, kết hôn và giao thiệp** với gia tộc Banu Hashim cùng những người có đức tin, dồn họ vào thung lũng **Shi'b Abi Talib suốt 3 năm**. Tín đồ cùng **Thiên sứ (ﷺ)** phải ăn lá cây, da khô cầm hơi giữa tiếng trẻ khóc đói, nhưng vẫn kiên định giữ vững đức tin *Tawhid*."
+  },
+  {
+    "re": "(nam dau buon|am al-?huzn)",
+    "a": "**'Am al-Huzn (*Năm Đau Buồn*)** là năm thứ 10 sau mặc khải khi **Thiên sứ Muhammad (ﷺ)** liên tiếp mất đi **2 chỗ dựa lớn nhất trần gian**: người vợ yêu quý **Khadijah** (điểm tựa tinh thần trong gia đình) và người chú **Abu Talib** (người bảo vệ Người bên ngoài). Sau biến cố đó, Allah Đấng Tối Cao đã an ủi Người bằng chuyến hành trình kỳ diệu **Isra' và Mi'raj** (**17:1**)."
+  },
+  {
+    "re": "(chuyen di taif|thaif|dua tai taif|nem da taif)",
+    "a": "Trong chuyến đi kêu gọi ở **Ta'if**, **Thiên sứ Muhammad (ﷺ)** bị đám đông **xua đuổi và ném đá đến chảy máu hai chân**. Khi vị Thiên thần phụ trách vùng núi hiện ra hỏi Người có muốn *ép hai quả núi đè nát dân thành này không*, Người nhân từ đáp: **\"Không! Ta hy vọng Allah sẽ sinh ra từ hậu duệ của họ những người thờ phượng một mình Allah và không tổ hợp bất cứ đối tác nào với Ngài.\"** — đúng như lời Allah mô tả Người là hồng phúc cho toàn thể nhân loại (**21:107**)."
+  },
+  {
+    "re": "(aqabah|bayat al-?aqabah|hiep uoc aqabah)",
+    "a": "Trong mùa hành hương năm thứ 12 và 13 sau mặc khải, **Thiên sứ Muhammad (ﷺ)** bí mật gặp đại diện cư dân **Yathrib (Madinah)** tại **'Aqabah**, ký kết hai lời thề trung thành — cam kết *thờ phượng duy nhất Allah, tránh xa điều tội lỗi, bảo vệ Thiên sứ và cộng đồng những người có đức tin*. Lời thề này đã mở đường cho cuộc di cư **Hijrah** lịch sử."
+  },
+  {
+    "re": "(hang thawr|suraqah|9:40|di cu hijrah chi tiet)",
+    "a": "Đêm di cư **Hijrah (năm 622 SCN)**, **Thiên sứ Muhammad (ﷺ)** cùng ông **Abu Bakr** ẩn náu **3 ngày trong hang Thawr**. Khi toán truy đuổi đứng ngay sát cửa hang và ông Abu Bakr lo lắng, Người trấn an bằng lời Kinh (**9:40**): **\"Đừng buồn, quả thật Allah đang ở cùng chúng ta!\"** Trên đường đi, tay săn tiền thưởng *Suraqah ibn Malik* đuổi kịp nhưng chân ngựa liên tục lún sâu vào cát theo ý muốn của Allah."
+  },
+  {
+    "re": "(masjid quba|quba|thanh duong dau tien)",
+    "a": "**Masjid Quba** (ngoại ô Madinah) là **ngôi thánh đường đầu tiên được dựng lên** ngay khi **Thiên sứ Muhammad (ﷺ)** đặt chân đến trong cuộc di cư Hijrah (**9:108**). Theo Hadith xác thực (Tirmidhi, Ibn Majah), *ai tẩy rửa Wudu tại nhà rồi đến **Masjid Quba** dâng một lễ Salah sẽ nhận phần thưởng tương đương **1 chuyến Umrah**.*"
+  },
+  {
+    "re": "(muakhah|ket nghia|muhajirun.*ansar|hien chuong madinah)",
+    "a": "Ngay khi lập cộng đồng tại **Madinah**, **Thiên sứ Muhammad (ﷺ)** xây dựng **3 nền tảng xã hội**: (1) dựng **Masjid an-Nabawi**, (2) **kết nghĩa anh em (*Mu'akhah*)** giữa người di cư (*Muhajirun*) và người bản địa (*Ansar* — **59:9**), và (3) ban hành **Hiến chương Madinah** — thỏa ước bảo đảm công lý, quyền lợi và sự chung sống hòa bình cho các cộng đồng tôn giáo khác nhau."
+  },
+
+  {
+    "re": "(doi huong qiblah|qiblatayn|chuyen qiblah)",
+    "a": "Suốt 16–17 tháng đầu ở Madinah, người Muslim hành lễ quay mặt về **Masjid al-Aqsa (Jerusalem)**. Đến năm thứ 2 Hijri, Allah Đấng Tối Cao mặc khải lệnh **chuyển hướng Qiblah về lại ngôi đền Ka'bah tại Makkah** (**2:144**). Sự việc xảy ra ngay giữa lúc một nhóm Bạn đạo đang hành lễ tại nơi nay gọi là *Masjid al-Qiblatayn* — họ lập tức xoay hướng 180 độ để tuân lệnh Allah và Thiên sứ của Ngài."
+  },
+  {
+    "re": "(tran badr|17 ramadan|yawm al-?furqan)",
+    "a": "**Trận Badr (17 Ramadan năm 2H)** là trận đối đầu đầu tiên trong lịch sử Islam — được Allah gọi là ***Yawm al-Furqan*** (*Ngày Phân Định Chân – Giả*, **8:41**). Dù lực lượng chỉ có **313 người Muslim** đối đầu gần **1.000 quân đa thần Quraysh**, nhờ lời Du'a tha thiết của **Thiên sứ (ﷺ)** và sự hỗ trợ của Allah bằng **các Thiên thần** (**8:9**), những người có đức tin đã giành chiến thắng quyết định."
+  },
+  {
+    "re": "(tran uhud|hamzah|cung thu uhud)",
+    "a": "**Trận Uhud (năm 3H)** để lại bài học sâu sắc về **kỷ luật tuân lệnh Thiên sứ (ﷺ)**: ban đầu quân Muslim chiếm ưu thế, nhưng nhóm cung thủ trấn giữ **đồi Rumat** tự ý rời vị trí xuống thu chiến lợi phẩm, để cánh kỵ binh đối phương đánh vòng lại khiến **70 Bạn đạo tử trận (*Shahid*)** — trong đó có ông **Hamzah** (cầu xin Allah hài lòng về ông). Allah an ủi và nhắc nhở những người có đức tin luôn kiên định (**3:139-140**)."
+  },
+  {
+    "re": "(tran khandaq|tran hao|al-?ahzab|chuong 33)",
+    "a": "**Trận Khandaq / Al-Ahzab (năm 5H, **chương 33**)** nổ ra khi liên quân **10.000 người** kéo đến vây hãm Madinah. Theo sáng kiến của ông **Salman al-Farisi** (cầu xin Allah hài lòng về ông), khoảng 3.000 người Muslim cùng **Thiên sứ (ﷺ)** đã ngày đêm **đào con hào sâu rộng** phía Bắc thành phố. Cuối cùng, Allah Đấng Tối Cao nổi **cơn gió lạnh dữ dội** làm tan rã liên quân mà không cần giao chiến lớn."
+  },
+  {
+    "re": "(hudaybiyyah|hoa uoc hudaybiyyah|sulh hudaybiyyah)",
+    "a": "**Hòa ước Hudaybiyyah (năm 6H)** là thỏa thuận đình chiến **10 năm** giữa **Thiên sứ (ﷺ)** và người Quraysh. Ban đầu nhiều Bạn đạo thấy điều khoản thiệt thòi (phải quay về chưa được làm Umrah năm đó), nhưng Allah gọi đó là ***\"Chiến thắng rõ rệt (Fathan Mubina)\"*** (**48:1**) — vì nhờ hòa bình, số người tìm hiểu và gia nhập Islam **trong 2 năm sau đó còn nhiều hơn cả 18 năm trước cộng lại**."
+  },
+  {
+    "re": "(bayat ar-?ridwan|duoi goc cay|48:18)",
+    "a": "Tại Hudaybiyyah, khi có tin đồn ông **'Uthman ibn 'Affan** bị người Quraysh sát hại, hơn **1.400 Bạn đạo** đã đặt tay lên tay **Thiên sứ Muhammad (ﷺ)** dưới gốc cây thề trung thành tuyệt đối. Allah Đấng Tối Cao khẳng định Ngài hài lòng về lời thề ***Bay'at ar-Ridwan*** này (**48:18**) và ban sự bình an (*Sakinah*) vào trái tim họ."
+  },
+  {
+    "re": "(thu gui cac vua|heraclius|kisra|muqawqis)",
+    "a": "Sau Hòa ước Hudaybiyyah, **Thiên sứ Muhammad (ﷺ)** gửi **thư ngoại giao đóng ấn *Muhammadur Rasulullah*** đến các bậc quân vương lớn: **Heraclius** (Byzantine/Đông La Mã — tỏ lòng tôn trọng sau khi chất vấn Abu Sufyan), **Kisra** (Ba Tư — xé thư nên vương triều sau tan rã), **Muqawqis** (Ai Cập) và **Najashi** (Abyssinia). Điều đó khẳng định Islam là thông điệp dành cho **toàn thể nhân loại**."
+  },
+  {
+    "re": "(tran khaybar|mu'?tah|jafar ibn abi talib)",
+    "a": "- **Khaybar (năm 7H)**: chiến dịch thu phục các pháo đài phía Bắc từng kích động liên quân Khandaq; ông **'Ali** (cầu xin Allah hài lòng về ông) được **Thiên sứ (ﷺ)** trao cờ chỉ huy.\n- **Mu'tah (năm 8H)**: trận đối đầu với lực lượng Byzantine đông gấp bội — ba vị chỉ huy *Zayd ibn Harithah, Ja'far ibn Abi Talib, 'Abdullah ibn Rawahah* lần lượt hy sinh anh dũng trước khi ông **Khalid ibn al-Walid** chỉ huy rút lui an toàn."
+  },
+  {
+    "re": "(giai phong makkah|fath makkah|chiem makkah)",
+    "a": "**Giải phóng Makkah (*Fath Makkah*, Ramadan năm 8H)**: 10.000 người Muslim cùng **Thiên sứ (ﷺ)** tiến vào thành phố quê hương **hầu như không đổ máu**, xóa bỏ **360 tượng thần** quanh Ka'bah. Trước chính những kẻ từng tra tấn, cướp tài sản và giết hại người thân của tín đồ, Người tuyên bố lời khoan dung vĩ đại: **\"Hãy đi đi, tất cả các ngươi đều được tự do!\"**"
+  },
+  {
+    "re": "(tran hunayn|tabuk|9:25)",
+    "a": "- **Hunayn (năm 8H)**: lần đầu người Muslim có quân số áp đảo (12.000 người), vài người tự đắc nghĩ *\"sẽ không thể thua\"* nên bị phục kích rối loạn trước khi Allah ban chiến thắng — bài học ghi rõ trong **9:25**: chiến thắng chỉ đến từ Allah, không phải số đông.\n- **Tabuk (năm 9H)**: cuộc hành quân gian khổ giữa mùa hè nóng bức (*Jaysh al-'Usrah*) nhằm giữ vững biên giới phía Bắc."
+  },
+  {
+    "re": "(am al-?wufud|nam phai doan|chuong 110|an-?nasr)",
+    "a": "**'Am al-Wufud (*Năm các Phái đoàn*, năm 9H)**: sau khi Makkah được giải phóng, các bộ tộc từ khắp bán đảo Ả Rập nườm nượp cử đoàn về Madinah **tự nguyện học đạo và gia nhập Islam** — ứng nghiệm **chương An-Nasr** (**chương 110**): *\"Khi sự trợ giúp của Allah và chiến thắng đến, ngươi thấy thiên hạ lũ lượt bước vào tôn giáo của Allah…\"*"
+  },
+  {
+    "re": "(hajjat al-?wada|hajj chia tay|khutbah chia tay)",
+    "a": "**Diễn văn Chia tay (*Khutbat al-Wada'*, năm 10H)** của **Thiên sứ Muhammad (ﷺ)** trước hơn 100.000 tín đồ tại 'Arafah là lời căn dặn đạo đức và nhân quyền vĩ đại: bảo vệ sự bất khả xâm phạm của *tính mạng, tài sản, danh dự*; bãi bỏ hận thù và **lãi suất Riba**; dặn **đối xử tử tế với phụ nữ**; và khẳng định bình đẳng: *\"Người Ả Rập không hơn người không phải Ả Rập, da trắng không hơn da đen — ngoại trừ nhờ **Taqwa**!\"*"
+  },
+  {
+    "re": "(5:3|hoan thien ton giao|cau kinh cuoi)",
+    "a": "Trong chuyến Hajj Chia tay ngày 'Arafah năm 10H, Allah Đấng Tối Cao mặc khải câu **5:3**: *\"Hôm nay TA đã hoàn thiện tôn giáo cho các ngươi, hoàn tất ân huệ của TA dành cho các ngươi, và hài lòng chọn Islam làm tôn giáo của các ngươi.\"* — khẳng định giáo lý Islam đã **trọn vẹn**, không ai được phép tự ý thêm bớt (*Bid'ah*)."
+  },
+  {
+    "re": "(ngay mat nabi|ngay mat thien su|nabi qua doi|thien su qua doi|12 rabi|3:144)",
+    "a": "**Thiên sứ Muhammad (ﷺ)** qua đời vào **thứ Hai, ngày 12 tháng Rabi' al-Awwal năm 11H (632 SCN)** tại tuổi 63, trong phòng bà **'Aishah** (cầu xin Allah hài lòng về bà). Khi nhiều người bàng hoàng, ông **Abu Bakr** bước ra nhắc câu **3:144** (*\"Muhammad chỉ là một vị Thiên sứ; trước Người đã từng có các vị Thiên sứ đi qua…\"*) và tuyên bố đanh thép: **\"Ai thờ phượng Muhammad thì hãy biết Muhammad đã qua đời; còn ai thờ phượng Allah thì hãy biết Allah Hằng Sống và không bao giờ chết!\"**"
+  },
+  {
+    "re": "(shama'?il|tinh cach nabi|tinh cach thien su|doi song gian di)",
+    "a": "Theo bộ *Ash-Shama'il al-Muhammadiyyah* (Tirmidhi) và Sahih al-Bukhari: **Thiên sứ Muhammad (ﷺ)** có phẩm chất cao đẹp nhất (**68:4**), **hay mỉm cười, ăn nói rõ ràng nhẹ nhàng**, tự tay khâu vá áo dép và giúp đỡ việc nhà. Có những tháng liên tiếp **bếp nhà Người không đỏ lửa**, gia đình chỉ sống bằng chà là và nước — dù cả bán đảo nằm dưới quyền lãnh đạo của Người."
+  },
+  {
+    "re": "(mawlid|sinh nhat nabi|sinh nhat thien su|ky niem ngay sinh)",
+    "a": "Về **Mawlid** (tổ chức kỷ niệm ngày sinh **Thiên sứ Muhammad ﷺ** tháng Rabi' al-Awwal), giới học giả có **2 góc nhìn**:\n- **IslamQA & đông đảo học giả Ahl as-Sunnah (Salafi/Hanbali)**: không tổ chức vì chính Thiên sứ (ﷺ) và các Bạn đạo không làm — yêu thương Người thật sự là **tuân theo Sunnah của Người mỗi ngày**, không dồn vào một ngày lễ.\n- **Một số học giả khác**: cho phép hội họp đọc tiểu sử *Sirah*, gửi lời *Salawat* và làm từ thiện miễn không phát sinh hành vi *Shirk* hay *Bid'ah* trái giáo lý."
+  },
+  {
+    "re": "(cac con nabi|cac con thien su|ummahat al-?mu'?minin|bao nhieu vo)",
+    "a": "**Thiên sứ Muhammad (ﷺ)** có **7 người con** (6 với bà Khadijah: *Qasim, 'Abdullah, Zaynab, Ruqayyah, Umm Kulthum, Fatimah*; và 1 với bà Mariyah al-Qibtiyyah: *Ibrahim* — 3 bé trai mất sớm). Các bà vợ của Người (*Ummahat al-Mu'minin*, **33:6**) phần lớn là **góa phụ hoặc phụ nữ lớn tuổi**, kết hôn nhằm mục đích **truyền dạy giáo lý cho phụ nữ, che chở nhân đạo và gắn kết cộng đồng**."
+  },
+  {
+    "re": "(jahiliyyah|thoi ky mu quang|truoc islam)",
+    "a": "**Jahiliyyah** là thời kỳ mù quáng trước Islam tại Ả Rập: thờ hàng trăm tượng thần, phân biệt giai cấp nô lệ, **chôn sống bé gái sơ sinh** (**81:8-9**), rượu chè, cờ bạc và trả thù đẫm máu triền miên. Chỉ trong **23 năm**, ánh sáng của Thiên Kinh Qur'an và tấm gương của **Thiên sứ Muhammad (ﷺ)** đã chuyển hóa xã hội ấy thành một cộng đồng **công minh, nhân ái và dẫn đầu văn minh nhân loại**."
+  },
+
+  {
+    "re": "(khulafa ar-?rashidun|30 nam khilafah|ba muoi nam)",
+    "a": "Triều đại **Khulafa ar-Rashidun (*Các Khalifah Chính đạo*)** kéo dài đúng **30 năm** sau khi **Thiên sứ (ﷺ)** qua đời (632–661 SCN): **ông Abu Bakr (2 năm) → ông 'Umar (10 năm) → ông 'Uthman (12 năm) → ông 'Ali (5 năm)** (+ vài tháng hòa giải của ông Hasan ibn 'Ali). Đây là giai đoạn mẫu mực vàng của sự công bằng, liêm khiết và tham vấn (*Shura*)."
+  },
+  {
+    "re": "(riddah|chien tranh riddah|musaylimah)",
+    "a": "**Chiến tranh Riddah** nổ ra dưới thời Khalifah **Abu Bakr** (cầu xin Allah hài lòng về ông) khi một số bộ tộc quay lưng **từ chối nộp Zakat** và xuất hiện những kẻ giả xưng sứ giả/Nabi (như *Musaylimah al-Kadhdhab*). Lập trường cứng rắn của ông Abu Bakr (*\"Dù chỉ thiếu sợi dây buộc lạc đà nộp Zakat thời Thiên sứ, ta cũng quyết bảo vệ\"*) đã giữ vững sự toàn vẹn của giáo lý Islam."
+  },
+  {
+    "re": "(hiep uoc umar|giai phong jerusalem|637)",
+    "a": "Năm **637 SCN**, Khalifah **'Umar ibn al-Khattab** (cầu xin Allah hài lòng về ông) đích thân đi đường dài giản dị đến **Jerusalem** nhận chìa khóa thành phố theo yêu cầu của Giám mục Sophronius. Ông ký **Hiệp ước 'Umar** bảo đảm an toàn tuyệt đối cho cư dân, nhà thờ và tài sản của người Cơ Đốc — thậm chí từ chối dâng lễ bên trong Nhà thờ Mộ Thánh để tránh người đời sau biến nơi đó thành Masjid."
+  },
+  {
+    "re": "(umayyad|banu umayyah|damascus|dome of the rock)",
+    "a": "**Nhà Umayyad (661–750 SCN)** đặt thủ đô tại **Damascus** (Syria), thiết lập hệ thống hành chính, đúc đồng tiền Islam đầu tiên, xây dựng công trình **Dome of the Rock (*Qubbat as-Sakhrah*)** tại Jerusalem và mở rộng biên giới thế giới Islam từ **Tây Ban Nha (Andalusia)** đến tận biên giới **Ấn Độ và Trung Á**."
+  },
+  {
+    "re": "(abbasid|baghdad|bayt al-?hikmah|nha tri tue)",
+    "a": "**Nhà Abbasid (750–1258 SCN)** đặt thủ đô tại **Baghdad** (Iraq), mở ra **Thời kỳ Hoàng kim Islam**. Trung tâm dịch thuật và nghiên cứu **Bayt al-Hikmah (*Ngôi nhà Trí tuệ*)** quy tụ các học giả mọi sắc tộc để bảo tồn tri thức cổ đại và đóng góp hàng loạt phát minh lớn về toán học, y học, thiên văn và hóa học."
+  },
+  {
+    "re": "(al-?khwarizmi|ibn sina|ibn al-?haytham|fatima al-?fihri|thoi ky hoang kim)",
+    "a": "Những nhà khoa học Muslim kiệt xuất của **Thời kỳ Hoàng kim**:\n- **Al-Khwarizmi**: cha đẻ *Đại số (Algebra)* và *Thuật toán (Algorithm)*.\n- **Ibn Sina (Avicenna)**: tác giả bộ *Quy điển Y học* được giảng dạy tại châu Âu suốt nhiều thế kỷ.\n- **Ibn al-Haytham**: đặt nền móng *Quang học hiện đại* và phương pháp thực nghiệm.\n- **Fatima al-Fihri**: sáng lập **Đại học Al-Qarawiyyin** (Maroc, 859 SCN) — trường đại học hoạt động liên tục lâu đời nhất thế giới."
+  },
+  {
+    "re": "(andalus|al-?andalus|cordoba|granada|alhambra)",
+    "a": "**Al-Andalus** (bán đảo Iberia thuộc Islam, **711–1492 SCN**) từng là trung tâm ánh sáng văn minh châu Âu thời Trung Cổ. Thành phố **Cordoba** sở hữu đường phố lát đá có đèn chiếu sáng, bệnh viện công và thư viện hàng trăm nghìn đầu sách khi nhiều kinh đô khác còn lạc hậu. Kiệt tác kiến trúc **Alhambra** vẫn tồn tại đến ngày nay."
+  },
+  {
+    "re": "(salahuddin|saladin|tran hattin|1187)",
+    "a": "**Salahuddin al-Ayyubi (Saladin)** là vị tướng người Kurd thống nhất vùng Sham – Ai Cập, giành chiến thắng tại **Hattin** và thu hồi **Jerusalem năm 1187**. Khác với cảnh tàn sát khi Thập tự quân chiếm thành năm 1099, ông **bảo đảm an toàn, tha thứ cho dân thường Cơ Đốc** và thậm chí gửi bác sĩ cùng đá lạnh chữa bệnh cho đối thủ Richard Sư Tử Tâm."
+  },
+  {
+    "re": "(ottoman|mehmed ii|constantinople|1453|de quoc ottoman)",
+    "a": "**Đế quốc Ottoman (~1299–1922)** là một trong những đế chế trường tồn và rộng lớn nhất lịch sử. Năm **1453**, Sultan **Mehmed II** (khi mới 21 tuổi) chinh phục **Constantinople (Istanbul ngày nay)**. Dưới thời đỉnh cao *Sulayman*, nền kiến trúc (Mimar Sinan), luật pháp và nghệ thuật Islam phát triển rực rỡ."
+  },
+  {
+    "re": "(4 imam|bon truong phai|madhhab|abu hanifah|imam malik|shafi'?i|ahmad ibn hanbal)",
+    "a": "Bốn trường phái Fiqh lớn của **Ahl as-Sunnah**:\n1. **Hanafi** (*Imam Abu Hanifah*, Kufa)\n2. **Maliki** (*Imam Malik*, Madinah)\n3. **Shafi'i** (*Imam ash-Shafi'i*, Gaza/Ai Cập)\n4. **Hanbali** (*Imam Ahmad ibn Hanbal*, Baghdad).\nCả 4 vị Imam đều **chung nền tảng Aqeedah và tôn trọng lẫn nhau sâu sắc** — các điểm khác biệt chỉ nằm ở chi tiết phụ (*Furu'*) do cách tiếp cận dẫn chứng khác nhau."
+  },
+  {
+    "re": "(kutub as-?sittah|6 bo hadith|imam bukhari|imam muslim|tirmidhi|abu dawud)",
+    "a": "**Kutub as-Sittah** là **6 bộ sưu tập Hadith kinh điển** của Ahl as-Sunnah:\n1. **Sahih al-Bukhari** & 2. **Sahih Muslim** (mức độ xác thực cao nhất).\n3. **Sunan Abi Dawud**, 4. **Jami' at-Tirmidhi**, 5. **Sunan an-Nasa'i**, 6. **Sunan Ibn Majah**.\n(Bên cạnh đó còn có các bộ rất quan trọng như *Muwatta Malik* và *Musnad Ahmad*)."
+  },
+  {
+    "re": "(imam nawawi|ibn taymiyyah|ibn kathir|al-?ghazali)",
+    "a": "Các học giả (*'Ulama*) kiệt xuất được rộng rãi kính trọng:\n- **Imam an-Nawawi**: *40 Hadith*, *Riyad as-Salihin*, chú giải Sahih Muslim.\n- **Ibn Kathir**: bộ *Tafsir Ibn Kathir* và sách sử *Al-Bidayah wan-Nihayah*.\n- **Ibn Taymiyyah**: bảo vệ Aqeedah thuần khiết và phân tích Fiqh sâu sắc.\n- **Imam al-Ghazali**: *Ihya' 'Ulum ad-Din* (tu dưỡng tâm linh và đạo đức)."
+  },
+  {
+    "re": "(mong co.*baghdad|1258|ayn jalut|1260|mamluk)",
+    "a": "Năm **1258**, đạo quân Mông Cổ của Hulegu tàn phá nặng nề kinh đô **Baghdad**, chấm dứt triều đại Abbasid và hủy hoại vô số sách vở quý giá. Chỉ **2 năm sau (1260)**, vương triều **Mamluk** (Sayf ad-Din Qutuz & Baybars) đã chặn đứng và đánh bại quân Mông Cổ tại **trận 'Ayn Jalut** — sau đó nhiều nhánh Mông Cổ đã dần tự nguyện đón nhận Islam."
+  },
+  {
+    "re": "(islam dong nam a|islam viet nam|nguoi cham|indonesia|malaysia)",
+    "a": "Islam lan tỏa tới **Đông Nam Á** (Indonesia — quốc gia có cộng đồng Muslim đông nhất thế giới, Malaysia, miền Nam Thái Lan, và cộng đồng **Chăm tại Việt Nam**) **không bằng chiến tranh chinh phục**, mà qua **con đường giao thương hòa bình, đạo đức trung thực và sự giáo dục** của các thương nhân, học giả từ Ả Rập, Ấn Độ, Ba Tư suốt nhiều thế kỷ."
+  },
+  {
+    "re": "(mansa musa|timbuktu|islam chau phi|tay phi)",
+    "a": "Islam có lịch sử sâu đậm tại **châu Phi** từ thế kỷ thứ 7 (Abyssinia, Ai Cập, Maghreb). Tại **Tây Phi**, Đế chế Mali của vị vua ngoan đạo **Mansa Musa** (thế kỷ 14) nổi tiếng giàu có và hào phóng; thành phố **Timbuktu** từng là **đại trung tâm học thuật** lưu giữ hàng trăm nghìn bản thảo khoa học, luật học và Thiên Kinh Qur'an."
+  },
+  {
+    "re": "(cach ly dich benh|dai dich amwas|benh dich trong islam)",
+    "a": "Islam đi tiên phong về **nguyên tắc cách ly y tế (*quarantine*)**: **Thiên sứ Muhammad (ﷺ)** chỉ dạy từ hơn 14 thế kỷ trước (Bukhari & Muslim): **\"Nếu các ngươi nghe tin dịch bệnh ở một vùng đất thì chớ đi vào đó; và nếu nó nổ ra nơi các ngươi đang ở thì chớ rời khỏi đó mà chạy trốn!\"** Khalifah 'Umar đã áp dụng nghiêm túc nguyên tắc này trong đại dịch *'Amwas*."
+  },
+  {
+    "re": "(tai sao islam phat trien nhanh|ly do theo islam|suc hut islam)",
+    "a": "Những yếu tố giúp Islam luôn là một trong những tôn giáo phát triển nhanh nhất thế giới: (1) **thông điệp Tawhid rõ ràng, hợp lý trí**; (2) **Thiên Kinh Qur'an được Allah gìn giữ nguyên vẹn** suốt hơn 14 thế kỷ; (3) **gắn liền thực tiễn đời sống** (sạch sẽ, sức khỏe, tài chính *Halal*, bảo vệ gia đình); và (4) **xóa bỏ hoàn toàn rào cản màu da hay giai cấp**."
+  },
+  {
+    "re": "(khitbah|dinh hon|cau hon|dam ngo)",
+    "a": "**Khitbah** là lời **đề nghị và chấp thuận đính hôn** (chưa phải hợp đồng *Nikah*). Vì hai bên chưa là vợ chồng hợp pháp, nên vẫn phải giữ ranh giới **không được ở riêng (*khalwah*)**, không đụng chạm và không trò chuyện quá giới hạn cho đến khi hoàn thành lễ **Nikah**. Ngoài ra, theo Hadith xác thực, **cấm chen ngang cầu hôn** người đã đang trong *Khitbah* với anh em Muslim khác."
+  },
+  {
+    "re": "(chon ban doi|tieu chuan chon vo|tieu chuan chon chong|chon nguoi yeu)",
+    "a": "Trong Hadith xác thực (Bukhari & Muslim), **Thiên sứ Muhammad (ﷺ)** chỉ rõ người đời hay chọn vợ/chồng vì 4 điều (*tài sản, dòng dõi, nhan sắc, đức tin*), nhưng Người khuyên: **\"Hãy chọn người có đức tin, nếu không tay ngươi sẽ dính bụi đất (thất vọng).\"** Đối với phía nhà gái, Người dặn: *\"Nếu một người có **đức tin và đạo đức tốt** đến hỏi cưới, hãy gả cho anh ta.\"*"
+  },
+  {
+    "re": "(xem mat|nadhar|nhin mat truoc khi cuoi|co duoc gap truoc khi cuoi)",
+    "a": "**An-Nadhar** là việc nam giới muốn cầu hôn nghiêm túc được phép **nhìn mặt (và phần thường thấy như bàn tay) của người phụ nữ** để cảm thấy thiện cảm và yên tâm trước khi kết hôn (Bukhari & Muslim). Tuy nhiên, buổi gặp mặt phải **diễn ra lịch sự, công khai và có mặt người giám hộ (*Wali*/Mahram)** — không phải hẹn hò riêng tư hai người."
+  },
+  {
+    "re": "(dieu kien nikah|rukn nikah|4 dieu kien ket hon|thu tuc nikah)",
+    "a": "Các yếu tố cốt lõi để một lễ **Nikah** hợp lệ theo đa số học giả (IslamQA, HadeethEnc):\n1. **Sự đồng thuận rõ ràng** (*Ijab & Qabul* — lời đề nghị và chấp nhận) của cả hai bên.\n2. **Người giám hộ (*Wali*)** hợp lệ của cô dâu.\n3. **2 nhân chứng Muslim nam** trưởng thành, tỉnh táo và đáng tin cậy.\n4. **Mahr** (quà cưới) trao cho cô dâu — quyền tài sản riêng của cô ấy (**4:4**)."
+  },
+  {
+    "re": "(\\bwali\\b|nguoi giam ho|khong co wali|ai lam wali)",
+    "a": "**Wali** là người thân nam giới bên nhà gái chịu trách nhiệm bảo vệ quyền lợi cô dâu trong lễ *Nikah*, theo thứ tự: **cha ruột → ông nội → con trai (nếu có) → anh/em trai cùng cha mẹ → chú/bác…** Nếu cô dâu là **người mới theo Islam** hoặc gia đình không theo Islam (không có Wali Muslim), thì **Imam uy tín hoặc người lãnh đạo cộng đồng Islam** sẽ đóng vai trò làm Wali."
+  },
+  {
+    "re": "(ep cuoi|cuong ep hon nhan|ep con lay chong|cha ep con gai)",
+    "a": "Islam **nghiêm cấm ép buộc kết hôn**. Trong Hadith xác thực (Bukhari & Muslim), **Thiên sứ Muhammad (ﷺ)** khẳng định: *\"Không được gả góa phụ khi chưa hỏi ý kiến, và không được gả thiếu nữ khi chưa có sự đồng ý của cô ấy.\"* Thậm chí Người từng **hủy bỏ một cuộc hôn nhân** khi một cô gái đến than phiền cha cô ép gả mà cô không ưng thuận."
+  },
+  {
+    "re": "(\\bmahr\\b|\\bsadaq\\b|qua cuoi|cua hoi mon|tien cuoi)",
+    "a": "**Mahr (Sadaq)** là món quà cưới **bắt buộc** chú rể dành tặng riêng cho **cô dâu** (**4:4** — không phải trả cho cha cô dâu như \"bán con\"). Không có mức trần hay mức sàn cứng nhắc, có thể là tiền, vàng hoặc tài sản có giá trị — nhưng **Thiên sứ Muhammad (ﷺ)** khuyến khích **giữ *Mahr* vừa sức, không gây gánh nặng**, vì *\"hôn lễ ban phước nhất là hôn lễ ít tốn kém nhất.\"*"
+  },
+  {
+    "re": "(walimah|tiec cuoi|dam cuoi gian di|to chuc cuoi)",
+    "a": "**Walimah** là bữa tiệc báo hỷ sau lễ *Nikah* — một **Sunnah** được khuyến khích dù chỉ đãi vài người bằng món ăn giản dị (*\"Hãy làm Walimah dù chỉ với một con cừu\"* — Bukhari). Cần tránh **lãng phí vay nợ để khoe khoang**, tránh trộn lẫn nam nữ quá mức, tránh rượu bia và nhạc ồn ào phản cảm."
+  },
+  {
+    "re": "(chuc mung dam cuoi|dua dam cuoi|barakallahu laka)",
+    "a": "Lời chúc phúc đám cưới theo Sunnah của **Thiên sứ Muhammad (ﷺ)** (Abu Dawud, Tirmidhi) là:\n**\"Barakallahu laka, wa baraka 'alayka, wa jama'a baynakuma fi khayr.\"**\n*(Cầu xin Allah ban phước lành cho bạn, trút ân huệ lên bạn và kết nối hai bạn lại trong những điều tốt đẹp.)*"
+  },
+  {
+    "re": "(cam ket hon|nguoi khong duoc cuoi|mahram|4:22|4:23)",
+    "a": "Trong **4:22-24**, Allah quy định những người **Mahram** (cấm kết hôn vĩnh viễn) chia làm **3 nhóm**:\n1. **Huyết thống**: mẹ/bà, con gái/cháu gái, chị em gái, cô/dì, cháu gái (con anh/chị/em).\n2. **Thông gia**: mẹ vợ, con riêng của vợ (nếu đã chung sống với mẹ bé), vợ của cha, vợ của con trai.\n3. **Cùng sữa mẹ (*Rada'ah*)**: tương đương như quan hệ huyết thống."
+  },
+  {
+    "re": "(cung sua me|rada'?ah|anh em cung vu|xin sua me)",
+    "a": "**Rada'ah** (quan hệ cùng sữa mẹ) tạo thành *Mahram* không thể kết hôn giống như huyết thống (**4:23**). Theo quan điểm đa số học giả (**IslamQA**, dựa trên Sahih Muslim), điều kiện tạo *Rada'ah* là đứa trẻ **dưới 2 tuổi âm lịch** được bú sữa người phụ nữ đó **ít nhất 5 lần bú no riêng biệt**. Cần ghi nhớ kỹ khi cho/xin sữa mẹ."
+  },
+  {
+    "re": "(ket hon nguoi khac dao|cuoi nguoi ngoai dao|ahl al-?kitab|lay chong khac dao)",
+    "a": "Quy định hôn nhân liên tôn theo Thiên Kinh Qur'an:\n- **Nữ Muslim**: **không được phép** kết hôn với nam không theo Islam (**2:221**, **60:10**), nhằm bảo vệ đức tin và quyền sống theo Islam của bản thân cùng con cái.\n- **Nam Muslim**: được phép (*về nguyên tắc*) cưới phụ nữ trinh tiết thuộc *Ahl al-Kitab* (Do Thái/Cơ Đốc thực thụ — **5:5**), nhưng **nhiều học giả không khuyến khích** nếu dễ gây xung đột đức tin khi nuôi dạy con."
+  },
+  {
+    "re": "(da the|cuoi nhieu vo|4 vo|bon vo|tai sao islam cho 4 vo)",
+    "a": "Islam **cho phép — không bắt buộc —** nam giới kết hôn tối đa **4 người vợ** (**4:3**), nhưng gắn kèm điều kiện cực kỳ nghiêm ngặt là **phải đối xử công bằng tuyệt đối** (về ăn ở, chu cấp, thời gian). Câu Kinh khẳng định rõ: **\"Còn nếu các ngươi lo sợ không thể công bằng thì chỉ lấy một người mà thôi!\"** Việc đa thê chỉ là giải pháp nhân đạo xã hội khi thật sự cần thiết và đủ khả năng."
+  },
+  {
+    "re": "(mut'?ah|misyar|ket hon tam thoi|cuoi hop dong)",
+    "a": "- **Nikah Mut'ah** (kết hôn có thời hạn định sẵn rồi tự tan rã): **bị nghiêm cấm hoàn toàn** theo **Ahl as-Sunnah wal-Jama'ah** (Sahih Muslim).\n- **Nikah Misyar** (đủ điều kiện *Wali, nhân chứng, Mahr* nhưng người vợ tự nguyện tạm từ bỏ quyền chu cấp/ở chung hàng ngày): nhiều học giả xem là *hợp lệ về mặt giấy tờ* nhưng **không khuyến khích** vì dễ làm giảm mục đích gắn kết và bảo vệ gia đình lâu dài."
+  },
+  {
+    "re": "(khalwah|o rieng nam nu|hen ho trong islam|yeu truoc khi cuoi|cam tinh)",
+    "a": "Để ngăn chặn từ sớm con đường dẫn đến tội **Zina** (**17:32**), Islam cấm **Khalwah** (một nam và một nữ không phải *Mahram* ở riêng nơi kín đáo) và cấm quan hệ hẹn hò buông thả ngoài hôn nhân. **Thiên sứ Muhammad (ﷺ)** nhắc: *\"Không người đàn ông nào ở riêng với một phụ nữ lạ mà Shaytan không phải là kẻ thứ ba.\"* Nếu thật lòng thương mến, hãy tiến tới **tìm hiểu đàng hoàng qua gia đình và Nikah**."
+  },
+  {
+    "re": "(nua duc tin|khong du tien cuoi|muon cuoi ma ngheo|ket hon som)",
+    "a": "**Thiên sứ Muhammad (ﷺ)** khuyên thanh niên hãy kết hôn khi đủ khả năng vì hôn nhân giúp **giữ gìn ánh mắt và sự trong sạch** (gọi là hoàn thành *một nửa đức tin*). Nếu hiện tại **chưa đủ điều kiện tài chính**, Người dạy hãy **chăm chỉ nhịn chay tự nguyện** để rèn khả năng tự chủ và giữ tâm trong sáng (Bukhari & Muslim) — đồng thời Allah hứa Ngài sẽ mở rộng sự giàu có cho người muốn sống ngay thẳng (**24:32**)."
+  },
+  {
+    "re": "(dieu khoan hon nhan|hop dong nikah|shurut fin-?nikah)",
+    "a": "Theo quan điểm của trường phái Hanbali và **IslamQA**, hai bên được phép ghi thêm **các điều khoản hợp pháp (*Shurut*) trong hợp đồng Nikah** — ví dụ: vợ tiếp tục đi học/đi làm phù hợp, sống gần cha mẹ, hoặc điều khoản không cưới thêm vợ khác — miễn điều khoản đó **không trái luật Allah**. Khi chồng đã ký chấp nhận thì phải giữ lời."
+  },
+  {
+    "re": "(trong daff|hat dam cuoi|nhac cuoi|daff)",
+    "a": "Theo các Hadith xác thực (Bukhari, Tirmidhi), để **công bố niềm vui hôn lễ** khác với mối quan hệ giấu giếm, **Thiên sứ Muhammad (ﷺ)** khuyến khích phụ nữ **đánh trống *Daff*** (trống tay một mặt, không vòng kim loại) và ca hát những câu chúc mừng lành mạnh trong đám cưới. Cần tránh nhạc cụ quá đà, lời ca phản cảm hay vũ đạo phô trương."
+  },
+
+  {
+    "re": "(quyen cua vo|nghia vu cua chong|chong phai lam gi|4:19)",
+    "a": "Quyền lợi cơ bản của người vợ mà chồng bắt buộc phải tôn trọng:\n1. **Mahr** (quà cưới riêng).\n2. **Nafaqah**: chu cấp đầy đủ ăn, mặc, chỗ ở an toàn, y tế theo khả năng.\n3. **Đối xử tử tế, dịu dàng** (*Mu'asharah bil-Ma'ruf* — **4:19**).\n4. Bảo vệ danh dự, đáp ứng nhu cầu tình cảm, không sỉ nhục hay bạo hành. **Thiên sứ Muhammad (ﷺ)** dạy: *\"Người tốt nhất trong các ngươi là người đối xử tốt nhất với vợ con mình.\"*"
+  },
+  {
+    "re": "(quyen cua chong|nghia vu cua vo|qiwamah|4:34)",
+    "a": "Khái niệm **Qiwamah** (**4:34**) trao cho người chồng vai trò **người trụ cột chịu trách nhiệm bảo vệ và chu cấp tài chính** cho cả gia đình — **không phải quyền gia trưởng bóc lột hay hạ thấp phụ nữ**. Đổi lại, người vợ đồng lòng **tôn trọng vai trò lãnh đạo tích cực** trong những điều *Halal*, giữ gìn danh dự, bí mật, tài sản nhà chồng và cùng vun đắp mái ấm bình an (**30:21**)."
+  },
+  {
+    "re": "(nafaqah|tien chi tieu|vo di lam|luong cua vo|tien vo chong)",
+    "a": "Trong Islam, **nghĩa vụ tài chính (*Nafaqah*) hoàn toàn thuộc về người chồng**. Nếu người vợ đi làm (ở môi trường an toàn, hợp pháp), **100% thu nhập là tài sản riêng của cô ấy** — chồng không có quyền ép vợ đưa tiền nuôi gia đình. Nếu người vợ **tự nguyện** phụ giúp chi tiêu vì tình thương, cô ấy còn nhận **phần thưởng *Sadaqah*** kép từ Allah."
+  },
+  {
+    "re": "(bao luc gia dinh|chong danh vo|danh dap vo|bao hanh)",
+    "a": "Islam **lên án mạnh mẽ bạo hành, đánh đập và xúc phạm vợ con**. Bà **'Aishah** (cầu xin Allah hài lòng về bà) làm chứng trong Sahih Muslim: **\"Thiên sứ Muhammad (ﷺ) chưa bao giờ dùng tay đánh bất kỳ ai — không đánh phụ nữ, không đánh người giúp việc.\"** Khi xảy ra bạo lực gia đình nghiêm trọng, người vợ có quyền tìm sự che chở của gia đình, cộng đồng và cơ quan pháp luật/học giả để tự bảo vệ."
+  },
+  {
+    "re": "(ghirah|ghen tuong|nghi ngo vo chong|tajassus|kiem tra dien thoai)",
+    "a": "**Ghirah** là lòng tự trọng lành mạnh biết **bảo vệ danh dự gia đình** — điều được Allah yêu thích. Tuy nhiên, **ghen tuông mù quáng, theo dõi lén lút (*Tajassus*) và nghi ngờ vô căn cứ** lại bị cấm rõ trong Thiên Kinh Qur'an (**49:12**). Nền tảng hạnh phúc là sự **tin tưởng, thẳng thắn và minh bạch** với nhau."
+  },
+  {
+    "re": "(mau thuan vo chong|hoa giai vo chong|4:35|cai nhau vo chong)",
+    "a": "Khi mâu thuẫn vợ chồng leo thang khó tự giải quyết, câu **4:35** hướng dẫn một cơ chế hòa giải tuyệt vời: **cử 1 đại diện công tâm bên nhà chồng và 1 đại diện bên nhà vợ** ngồi lại lắng nghe và tìm giải pháp. Nếu cả hai thực lòng muốn sửa chữa, Allah hứa **sẽ giúp họ tìm lại sự hòa hợp** — tránh kéo chuyện cãi vã lên mạng xã hội."
+  },
+  {
+    "re": "(quan he vo chong|dua truoc quan he|co kinh co quan he|hau mon)",
+    "a": "Đời sống thân mật vợ chồng hợp pháp là **việc thiện được ghi điểm (*Sadaqah*)** (Sahih Muslim). Trước khi gần gũi, Sunnah đọc: *\"Bismillah, Allahumma jannibnash-shaytana wa jannibish-shaytana ma razaqtana.\"* Các điều **bị cấm tuyệt đối**: **quan hệ khi vợ đang trong kỳ kinh nguyệt/sản dịch** (**2:222**) và **quan hệ qua đường hậu môn**."
+  },
+  {
+    "re": "(tranh thai|ke hoach hoa gia dinh|azl|bao cao su|thuoc tranh thai)",
+    "a": "Islam cho phép vợ chồng **chủ động giãn khoảng cách sinh con tạm thời** (như *'Azl*, bao cao su…) khi **cả hai đồng thuận** và vì lý do chính đáng (sức khỏe người mẹ, điều kiện chăm sóc con nhỏ…). Còn việc **triệt sản vĩnh viễn** (thắt ống dẫn tinh/trứng không phục hồi) không được phép trừ khi mang thai gây **nguy hiểm nghiêm trọng đến tính mạng người mẹ**."
+  },
+  {
+    "re": "(pha thai|bo thai|120 ngay|thai nhi trong islam)",
+    "a": "Quy định nghiêm ngặt về **phá thai** (theo các hội đồng Fiqh & **IslamQA**):\n- **Sau 120 ngày** kể từ khi thụ thai (lúc linh hồn được thổi vào thai nhi): **nghiêm cấm tuyệt đối** — ngoại trừ trường hợp y tế duy nhất để **cứu sống tính mạng người mẹ**.\n- **Trước 120 ngày**: đa số học giả cũng không cho phép bỏ thai vì sợ nghèo khó hay bất tiện (**17:31**), chỉ xét ngoại lệ y tế/hoàn cảnh đặc biệt theo từng *fatwa* trực tiếp."
+  },
+  {
+    "re": "(vo sinh|thu tinh ong nghiem|ivf|mang thai ho|hien tinh trung)",
+    "a": "Theo các hội đồng Fiqh đương đại: **Thụ tinh trong ống nghiệm (IVF)** **được phép** nếu chỉ sử dụng **tinh trùng của người chồng hợp pháp và trứng của người vợ hợp pháp**, rồi cấy lại vào tử cung chính người vợ đó. Ngược lại, **hiến tặng tinh trùng/trứng của người thứ ba** và **mang thai hộ** đều **bị nghiêm cấm** vì làm lẫn lộn huyết thống."
+  },
+  {
+    "re": "(bi mat vo chong|ke chuyen phong the|noi xau chong vo)",
+    "a": "**Thiên sứ Muhammad (ﷺ)** cảnh báo cực kỳ nghiêm khắc trong Sahih Muslim rằng **người có địa vị tồi tệ nhất trước Allah vào Ngày Phán xét** là vợ hoặc chồng sau khi gần gũi nhau rồi lại **đi kể lể bí mật phòng the cho người khác nghe**. Hãy giữ kín sự riêng tư và lỗi lầm nhỏ của bạn đời (*ngoại trừ* khi cần kể cho học giả/chuyên gia để hòa giải hoặc bảo vệ trước bạo hành)."
+  },
+  {
+    "re": "(ngoai tinh|zina|chung thuy|pham toi zina)",
+    "a": "**Zina** (quan hệ tình dục ngoài hôn nhân) là một trong những **tội lớn nhất** gây tan nát gia đình và xã hội (**17:32** — *\"Chớ đến gần Zina!\"*). Dù vậy, **cánh cửa *Tawbah* (sám hối) của Allah luôn rộng mở** (**25:68-70**): ai thật lòng cắt đứt ngay lập tức, hối hận sâu sắc, quyết tâm không tái phạm và **giữ kín tội lỗi giữa mình với Allah** (không kể lể) thì Ngài có thể tha thứ và biến điều xấu thành việc thiện."
+  },
+
+  {
+    "re": "(khul'?|khula|vo xin ly hon|quyen ly hon cua nu)",
+    "a": "**Khul'** là quyền hợp pháp của người vợ **chủ động chấm dứt hôn nhân** khi không thể tiếp tục chung sống (sợ không hoàn thành nghĩa vụ trước Allah — **2:229**). Thông thường, người vợ hoàn trả lại phần quà cưới (**Mahr**) hoặc khoản thỏa thuận hợp lý với chồng để tòa án/hội đồng học giả Islam chính thức làm thủ tục giải thoát."
+  },
+  {
+    "re": "(talaq|3 lan talaq|ba lan talaq|talaq sunni|ly hon trong con gian)",
+    "a": "Ly hôn đúng cách (**Talaq as-Sunni**): người chồng chỉ thốt **1 lần Talaq** khi vợ **đang sạch (không có kinh) và chưa quan hệ** trong chu kỳ đó, rồi chờ hết *'Iddah*. Việc thốt 3 lần liên tiếp trong cơn nóng giận mất kiểm soát bị phản đối mạnh — vì mỗi hoàn cảnh pháp lý có chi tiết phức tạp riêng, **hãy hỏi trực tiếp học giả/Imam uy tín** để xác định tình trạng hôn nhân."
+  },
+  {
+    "re": "(iddah ly hon|3 ky kinh|thoi han cho ly hon|65:4)",
+    "a": "**'Iddah** là thời gian chờ sau khi ly hôn để xác minh không mang thai và mở cơ hội hòa giải:\n- Phụ nữ còn kinh nguyệt: **3 chu kỳ** (*Quru'* — **2:228**).\n- Phụ nữ đã mãn kinh hoặc không còn kinh: **3 tháng âm lịch** (**65:4**).\n- Phụ nữ đang mang thai: **cho đến khi sinh con** (**65:4**).\n- (Nếu ly hôn *trước khi* từng gần gũi thì **không cần 'Iddah** — **33:49**)."
+  },
+  {
+    "re": "(raj'?ah|quay lai sau ly hon|noi lai vo chong)",
+    "a": "Trong trường hợp **Talaq lần 1 hoặc lần 2** (chưa đến lần thứ 3), khi **vẫn còn trong thời hạn 'Iddah**, người chồng có quyền **hòa giải quay lại (*Raj'ah*)** để hàn gắn gia đình mà không cần làm lễ *Nikah* mới (**2:228**). Nếu đã **hết hạn 'Iddah** thì muốn quay lại phải **xin lại sự đồng ý của vợ, Wali và làm lễ Nikah + Mahr mới**."
+  },
+  {
+    "re": "(hadanah|quyen nuoi con|cap duong con sau ly hon)",
+    "a": "Khi cha mẹ ly hôn, theo đa số học giả Islam, **người mẹ được ưu tiên quyền chăm sóc trực tiếp con nhỏ (*Hadanah*)** khi mẹ vẫn đủ năng lực và chưa tái hôn. **Quan trọng**: dù con sống với mẹ, **toàn bộ chi phí ăn ở, học hành, y tế của con vẫn là nghĩa vụ bắt buộc của người cha**, và không bên nào được phép ngăn cấm con gặp bên còn lại."
+  },
+  {
+    "re": "(tai hon|lay chong moi|goa phu tai hon|ky thi ly hon)",
+    "a": "Islam **hoàn toàn tôn trọng và khuyến khích góa phụ cùng phụ nữ đã ly hôn tái hôn** sau khi hết thời hạn *'Iddah* — không hề có sự kỳ thị hay xem thường. Hầu hết các bà vợ của **Thiên sứ Muhammad (ﷺ)** đều là phụ nữ từng qua hôn nhân hoặc góa phụ, cho thấy phẩm giá của phụ nữ không bao giờ mất đi vì biến cố cũ."
+  },
+  {
+    "re": "(\\bfaskh\\b|huy hon nhan|chong bo roi)",
+    "a": "**Faskh** là quyết định **hủy bỏ hôn nhân** của thẩm phán (*Qadi*) hoặc hội đồng học giả Islam khi hôn nhân không thể duy trì mà chồng không chịu đồng thuận *Talaq* hay *Khul'* — ví dụ khi chồng **mất tích lâu ngày, bỏ rơi không chu cấp, bạo hành nguy hiểm hoặc che giấu bệnh tật nghiêm trọng**."
+  },
+
+  {
+    "re": "(quyen cua me|me 3 lan|cha va me ai hon|ai xung dang nhat)",
+    "a": "Trong Hadith xác thực (Bukhari & Muslim), một người đàn ông hỏi **Thiên sứ Muhammad (ﷺ)** ai xứng đáng nhất được mình đối xử tốt? Người đáp: **\"Mẹ của ngươi.\"** Ông hỏi tiếp lần 2, lần 3, Người vẫn đáp: **\"Mẹ của ngươi.\"** Đến lần thứ 4 Người mới nói: **\"Rồi đến cha của ngươi.\"** — tôn vinh công lao mang nặng đẻ đau và nuôi nấng của người mẹ."
+  },
+  {
+    "re": "(bat hieu|uquq al-?walidayn|cai cha me|noi uff)",
+    "a": "**'Uquq al-Walidayn (bất hiếu với cha mẹ)** là một trong **những tội lớn nhất** ngay sau tội *Shirk* (Bukhari & Muslim). Allah căn dặn (**17:23**): khi cha mẹ tuổi già ở cạnh con cái, **\"chớ nói với họ dù chỉ một tiếng 'chậc' (*uff*), chớ gắt gỏng với họ mà hãy nói những lời kính trọng, dịu dàng.\"**"
+  },
+  {
+    "re": "(cha me khong theo islam|cha me ngoai dao|31:15|cai lenh cha me)",
+    "a": "Nếu **cha mẹ không theo Islam**, người con Muslim **vẫn bắt buộc phải hiếu thảo, chăm sóc và cư xử thật đẹp với cha mẹ** (**31:15**). Chỉ trong duy nhất trường hợp cha mẹ ép phạm *Shirk* hoặc tội lỗi trái lệnh Allah thì mới *lịch sự từ chối*, tuyệt đối không hỗn láo hay bỏ mặc. (Bà Asma' được Thiên sứ ﷺ dặn đón tiếp mẹ chưa theo Islam thật chu đáo)."
+  },
+  {
+    "re": "(dua cho cha me|rabbirhamhuma|17:24|cau xin cho bo me)",
+    "a": "Lời Du'a tuyệt đẹp Allah dạy chúng ta đọc mỗi ngày cho cha mẹ (**17:24**):\n**\"Rabbirhamhuma kama rabbayani saghira.\"**\n*(Lạy Thượng Đế của con, xin Ngài hãy thương xót hai đấng sinh thành như cách hai người đã ân cần nuôi nấng con khi con còn nhỏ.)*\nNgoài ra còn có lời Du'a xin tha thứ của Nabi Nuh (**71:28**) và Nabi Ibrahim (**14:41**)."
+  },
+  {
+    "re": "(silat ar-?rahim|gan ket ho hang|cat dut tinh than|ho hang)",
+    "a": "**Silat ar-Rahim** (giữ gìn tình thân họ hàng) mang lại **hồng phúc mở rộng *Rizq* và kéo dài *Barakah* tuổi thọ** (Bukhari & Muslim). Ngược lại, **cố tình cắt đứt tình thân ruột thịt** bị cảnh báo rất nặng (**47:22-23**). Nếu họ hàng cư xử khó chịu, hãy giữ khoảng cách lành mạnh an toàn nhưng vẫn hỏi thăm lịch sự chứ không cắt đứt hoàn toàn."
+  },
+  {
+    "re": "(nuoi day con|day con salah|7 tuoi|10 tuoi|tach giuong)",
+    "a": "Nguyên tắc nuôi dạy con cân bằng theo Hadith xác thực (Abu Dawud): **\"Hãy dạy con các ngươi thực hiện Salah khi lên 7 tuổi, răn nghiêm hơn (tạo kỷ luật, không bạo hành gây thương tích) khi lên 10 tuổi, và tách riêng chỗ ngủ của chúng.\"** Nuôi con giai đoạn nhỏ cần ưu tiên **tình thương, làm gương và kể chuyện nhẹ nhàng** về Allah cùng Thiên sứ (ﷺ)."
+  },
+  {
+    "re": "(cong bang giua cac con|thien vi con|tang qua cho con)",
+    "a": "Trong câu chuyện ông *Nu'man ibn Bashir* (Bukhari & Muslim), khi người cha chỉ tặng quà cho riêng một đứa con trai mà bỏ quên các con khác, **Thiên sứ Muhammad (ﷺ)** lập tức nhắc nhở: **\"Hãy kính sợ Allah và đối xử công bằng giữa tất cả các con của các ngươi!\"** Sự thiên vị dễ gieo mầm ghen ghét và rạn nứt suốt đời giữa anh chị em."
+  },
+  {
+    "re": "(nhan con nuoi|kafalah|tabanni|doi ho con nuoi|33:4)",
+    "a": "Islam **rất khuyến khích *Kafalah*** (nhận nuôi, yêu thương, chu cấp và giáo dục trẻ mồ côi như con ruột — phần thưởng cực lớn). Tuy nhiên, để giữ rõ huyết thống và công bằng thừa kế, **nghiêm cấm *Tabanni*** (xóa họ cha ruột để **đổi sang họ cha nuôi** và giả vờ như con ruột sinh học — **33:4-5**). Trẻ nhận nuôi vẫn giữ tên cha ruột hoặc gọi là *\"anh/em trong đức tin\"*."
+  },
+  {
+    "re": "(dat ten cho con|ten hay|ten dep islam|ten cam dat)",
+    "a": "Cha mẹ có trách nhiệm **đặt tên đẹp, mang ý nghĩa tốt lành cho con** (có thể ngày thứ 1 hoặc thứ 7). **Thiên sứ Muhammad (ﷺ)** dạy (Sahih Muslim): *\"Hai tên Allah yêu thích nhất là **'Abdullah** và **'Abdurrahman**.\"* Nên tránh tên mang nghĩa xui xẻo, kiêu ngạo thái quá hoặc gắn với thần tượng ngoài Allah (như *'Abd ash-Shams* — tôi tớ mặt trời)."
+  },
+  {
+    "re": "(tahnik|khitan|cat bao quy dau)",
+    "a": "- **Tahnik**: nghi thức Sunnah làm mềm một mẩu nhỏ quả **chà là** rồi chấm nhẹ lên vòm miệng trên của em bé mới sinh kèm lời cầu xin hồng phúc *Barakah* (ưu tiên người ngoan đạo làm).\n- **Khitan (cắt bao quy đầu cho bé trai)**: thuộc nhóm *Sunan al-Fitrah* giúp bảo vệ sức khỏe và giữ vệ sinh trọn vẹn (đa số học giả khuyến khích/bắt buộc thực hiện sớm)."
+  },
+  {
+    "re": "(nuoi con gai|ba con gai|hai con gai|phan thuong con gai)",
+    "a": "Đập tan định kiến trọng nam khinh nữ thời *Jahiliyyah*, **Thiên sứ Muhammad (ﷺ)** hứa trong Hadith xác thực (Sahih Muslim, Tirmidhi): **\"Ai chăm sóc, nuôi dạy hai hoặc ba người con gái (dù khó khăn) cho đến khi trưởng thành tử tế, người ấy sẽ sát cánh cùng ta trong Jannah như hai ngón tay này!\"**"
+  },
+  {
+    "re": "(nguyen rua con|mang con|quyen cua con cai)",
+    "a": "Hadith xác thực (Sahih Muslim) cảnh báo nghiêm khắc: **\"Chớ nguyền rủa bản thân, chớ nguyền rủa con cái và chớ nguyền rủa tài sản của các ngươi — kẻo vô tình trúng đúng giờ Allah đáp lời!\"** Khi bực bội với con, thay vì chửi rủa *\"đồ vô tích sự\"*, hãy kìm nén và cầu Du'a: **\"Cầu xin Allah hướng dẫn con!\"**"
+  },
+  {
+    "re": "(ton trong nguoi gia|thuong tre nho|nguoi lon tuoi)",
+    "a": "**Thiên sứ Muhammad (ﷺ)** đặt chuẩn mực ứng xử giữa các thế hệ trong Hadith xác thực (Tirmidhi, Abu Dawud): **\"Không thuộc về cộng đồng của chúng ta những ai không thương xót kẻ nhỏ tuổi và không kính trọng bậc lớn tuổi.\"** Trong Islam, chăm sóc và trân trọng người cao tuổi là một phần của việc tôn kính Allah."
+  },
+  {
+    "re": "(gharar|mua ban mo ho|hop mu|mystery box|ban hang chua ro)",
+    "a": "**Gharar** là sự **mơ hồ, không chắc chắn hoặc rủi ro ẩn giấu quá lớn** trong giao dịch (như bán cá còn dưới sông, bán trái cây chưa ra quả, hay \"hộp mù\" giá trị ngẫu nhiên không biết bên trong có gì). **Thiên sứ Muhammad (ﷺ)** đã cấm các giao dịch chứa *Gharar* (Sahih Muslim) để bảo vệ cả người mua lẫn người bán khỏi tranh chấp và thiệt hại bất công."
+  },
+  {
+    "re": "(can dong gian lan|al-?mutaffifin|tatfif|chuong 83|gian lan so luong)",
+    "a": "Trong **chương Al-Mutaffifin** (**83:1-3**), Allah Đấng Tối Cao cảnh báo nghiêm khắc: *\"Khốn cho những kẻ gian lận cân đong — khi mua của người khác thì đòi đong đủ, nhưng khi cân bán lại cho họ thì bớt xén!\"* Mọi hành vi **cân thiếu, pha trộn hàng kém chất lượng hay rút bớt thông số** đều là tài sản *Haram*."
+  },
+  {
+    "re": "(najash|day gia ao|co moi|review gia|seeding)",
+    "a": "**Najash** là hành vi **thông đồng đẩy giá ảo** trong đấu giá hoặc thuê người tạo đơn/đánh giá giả (*seeding*) nhằm đánh lừa khách hàng tưởng sản phẩm đang rất giá trị hoặc bán chạy. **Thiên sứ Muhammad (ﷺ)** cấm rõ hành vi này (Bukhari & Muslim) — mọi quảng cáo phải chân thật."
+  },
+  {
+    "re": "(ihtikar|gam hang|tich tru dau co|thoi gia)",
+    "a": "**Ihtikar** là hành vi **găm giữ, tích trữ nhu yếu phẩm thiết yếu** (như gạo, nước, thuốc men…) khi thị trường đang khan hiếm nhằm đẩy giá lên cao kiếm lời bất chính. **Thiên sứ Muhammad (ﷺ)** cảnh báo trong Sahih Muslim: *\"Chỉ có kẻ phạm tội mới tích trữ đầu cơ!\"*"
+  },
+  {
+    "re": "(khiyar|doi tra|bao hanh|giau loi san pham|ban hang lua dao)",
+    "a": "Theo nguyên tắc ***Khiyar al-'Ayb***, người bán **bắt buộc phải công khai trung thực mọi lỗi hỏng/khiếm khuyết** của hàng hóa. Nếu phát hiện lỗi bị giấu sau khi mua, khách hàng có quyền **hủy giao dịch nhận lại tiền hoặc thương lượng giảm giá**. **Thiên sứ Muhammad (ﷺ)** từng nhúng tay vào đống lúa ướt bên dưới và nói: **\"Ai lừa dối chúng ta thì không thuộc về chúng ta!\"** (Sahih Muslim)."
+  },
+  {
+    "re": "(ghi chep no|2:282|hop dong vay no|bien nhan)",
+    "a": "Câu Kinh **dài nhất trong Thiên Kinh Qur'an** (**2:282**) dạy về **sự minh bạch trong nợ nần và giao dịch**: *khi vay mượn hẹn ngày trả, hãy **ghi chép rõ ràng thành văn bản** và có nhân chứng công tâm.* Đây là bài học thực tiễn để giữ gìn tình anh em, tránh quên sót và kiện tụng về sau."
+  },
+  {
+    "re": "(mudarabah|musharakah|hop tac kinh doanh|gop von)",
+    "a": "Thay thế cho vay lãi (*Riba*), Islam khuyến khích **2 mô hình hợp tác công bằng**:\n- **Mudarabah**: một bên góp **vốn**, bên kia góp **công sức/chuyên môn**; lợi nhuận chia theo tỷ lệ thỏa thuận trước (thua lỗ tài chính thuộc bên góp vốn, trừ khi bên làm cố ý cẩu thả).\n- **Musharakah**: hai hay nhiều bên **cùng góp vốn**; lời chia theo thỏa thuận, lỗ chia theo **tỷ lệ vốn góp**."
+  },
+  {
+    "re": "(murabahah|ijarah|ban tra gop|tra cham tang gia)",
+    "a": "Phân biệt rõ trong Fiqh tài chính:\n- **Bán trả chậm/trả góp (*Murabahah / Bay' al-Mu'ajjal*)**: **được phép** khi người bán *đã sở hữu hàng*, chốt **1 mức giá tổng cố định duy nhất ngay từ đầu** (không tăng thêm tiền phạt lãi nếu lỡ trễ hạn).\n- **Vay tiền chịu lãi trả góp (*Riba*)** hoặc điều khoản **phạt lãi chồng lãi** khi trả trễ: **bị cấm**. **Ijarah** là hình thức cho thuê tài sản/dịch vụ *Halal*."
+  },
+  {
+    "re": "(salam.*hop dong|istisna|dat hang truoc|dat may)",
+    "a": "- **Bay' as-Salam**: mua bán **trả tiền 100% trước**, giao hàng hóa (thường là nông sản/hàng chuẩn hóa) vào thời điểm xác định sau — hợp lệ khi ghi rõ *chủng loại, chất lượng, số lượng và ngày giao*.\n- **Istisna'**: đặt **gia công/sản xuất** (may đồ, xây nhà, đóng nội thất…) — được phép trả góp theo tiến độ thỏa thuận."
+  },
+  {
+    "re": "(dropshipping|ban hang chua co hang|chua so huu)",
+    "a": "**Thiên sứ Muhammad (ﷺ)** dặn ông Hakim ibn Hizam: **\"Chớ bán thứ gì mà ngươi chưa sở hữu!\"** (Abu Dawud, Tirmidhi). Vì vậy, *dropshipping* truyền thống (lấy tiền khách trước khi mua hàng từ kho khác không hề thỏa thuận) có thể phạm điều cấm. Cách chuyển sang **Halal**: (1) làm **đại lý/môi giới (*Wakalah*)** nhận hoa hồng minh bạch, hoặc (2) mua **sở hữu thực sự** rồi bán lại, hoặc dùng đúng hợp đồng **Salam**."
+  },
+  {
+    "re": "(samsarah|hoa hong moi gioi|tien co|chiet khau)",
+    "a": "**Samsarah** (môi giới kết nối người mua – người bán trung thực, minh bạch phí hoa hồng) hoàn toàn **Halal**. Tuy nhiên, nếu nhân viên mua hàng của một công ty **lén lút nhận \"tiền lại quả/hoa hồng ngầm\" (*kickback*)** từ nhà cung cấp sau lưng chủ thì đó là *ăn chặn tài sản và hối lộ* (**Haram**)."
+  },
+  {
+    "re": "(da cap|mlm|ponzi|kim tu thap|huy dong von)",
+    "a": "Các mô hình **Ponzi / Kim tự tháp** (lấy tiền người sau trả người trước, hoặc **thu nhập chính đến từ việc lôi kéo tuyến dưới đóng phí** thay vì sản phẩm có giá trị thực) đều là **Haram** vì kết hợp yếu tố **lừa đảo, *Gharar* và *Riba/Maysir***. Chỉ được phép bán hàng trực tiếp nếu sản phẩm thực sự hữu ích, giá hợp lý và hoa hồng trả theo doanh số bán thật."
+  },
+  {
+    "re": "(vong quay may man|giveaway|rut tham trung thuong|boc tham)",
+    "a": "Nguyên tắc phân biệt giữa **cờ bạc (*Maysir*)** và **khuyến mãi hợp pháp**:\n- Nếu **phải trả tiền mua vé/tăng giá sản phẩm** để đổi cơ hội trúng thưởng may rủi → **Haram (cờ bạc)**.\n- Nếu tham gia **hoàn toàn miễn phí** hoặc sản phẩm giữ đúng giá trị thị trường (chỉ tặng quà tri ân không ép mua vé số) → nhiều học giả đương đại cho phép."
+  },
+  {
+    "re": "(ban quyen|phan mem lau|crack|sach lau|so huu tri tue)",
+    "a": "Theo nghị quyết của **Hội đồng Fiqh Islam Quốc tế** và **IslamQA**, **bản quyền phần mềm, sách, khóa học và thương hiệu** là tài sản tinh thần được pháp luật bảo vệ. Vì vậy, **cố tình crack phần mềm, sao chép lậu hoặc bán lại tài liệu vi phạm bản quyền** đều không được phép — hãy tôn trọng công sức người sáng tạo (dùng bản miễn phí/mã nguồn mở hoặc mua chính chủ)."
+  },
+  {
+    "re": "(tra luong|no luong|boc lot lao dong|quyen nguoi lao dong)",
+    "a": "Islam bảo vệ rất mạnh quyền lợi người làm công. Trong Hadith (Ibn Majah), **Thiên sứ Muhammad (ﷺ)** căn dặn: **\"Hãy trả tiền công cho người làm thuê trước khi mồ hôi của họ kịp khô!\"** Ngài còn cảnh báo trong Hadith Qudsi (Bukhari) rằng Allah sẽ đích thân là **đối thủ pháp lý** Ngày Phán xét với kẻ thuê người làm xong rồi **quỵt hoặc bớt xén tiền lương**."
+  },
+  {
+    "re": "(dao duc kinh doanh|buon ban trung thuc|thuong nhan tot)",
+    "a": "**Thiên sứ Muhammad (ﷺ)** ban tin vui lớn cho giới doanh nhân lương thiện (Tirmidhi): **\"Người thương nhân chân thật và đáng tin cậy sẽ đứng cùng hàng với các Thiên sứ, những người chân thực (*Siddiqun*) và những người tử vì đạo (*Shuhada'*).\"** Không cần thề thốt quảng cáo quá đà khi bán hàng."
+  },
+
+  {
+    "re": "(riba al-?fadl|riba an-?nasi'?ah|2 loai riba|hai loai lai suat)",
+    "a": "Học giả phân chia **Riba (lãi suất cấm)** thành 2 loại:\n1. **Riba an-Nasi'ah** (lãi nợ): cho vay hoặc hoãn trả nợ rồi cộng thêm tiền lãi theo thời gian — dạng phổ biến nhất ngày nay.\n2. **Riba al-Fadl**: trao đổi **cùng loại** trong 6 hàng hóa cơ bản thời xưa (*vàng, bạc, lúa mì, lúa mạch, chà là, muối*) nhưng **lệch số lượng hoặc không trao tay ngay** (nhằm chặn đường trục lợi)."
+  },
+  {
+    "re": "(lam ngan hang|nhan vien ngan hang|4 nguoi bi nguyen rua riba)",
+    "a": "Sahih Muslim ghi rằng **Thiên sứ Muhammad (ﷺ)** cảnh báo chung đối với **4 vai trò trực tiếp phục vụ *Riba***: *người ăn lãi, người trả lãi, người ghi chép hợp đồng và người làm chứng*. Với ai đang làm tại ngân hàng truyền thống, các học giả (IslamQA) khuyên **chân thành sám hối, tránh giữ vị trí trực tiếp duyệt/tính lãi vay** và **kiên nhẫn tìm công việc *Halal* khác** (Allah sẽ mở lối cho người kính sợ Ngài — **65:2-3**)."
+  },
+  {
+    "re": "(tai khoan ngan hang|tien lai ngan hang|xu ly tien lai)",
+    "a": "Khi xã hội bắt buộc phải dùng **tài khoản ngân hàng** để nhận lương/chuyển khoản an toàn, hãy chọn **tài khoản không lãi suất** nếu có. Nếu ngân hàng tự động cộng **tiền lãi (*Riba*)** vào tài khoản, bạn **không được dùng cho cá nhân, đóng thuế hay trả nợ** — hãy rút ra **chuyển hết cho công ích/người nghèo** để thanh lọc tài khoản (*lưu ý: không tính là Sadaqah để mong phần thưởng, mà chỉ là thoát khỏi tiền bẩn*)."
+  },
+  {
+    "re": "(the tin dung|credit card|the visa|the debit)",
+    "a": "- **Thẻ ghi nợ (*Debit Card*)**: tiêu tiền có sẵn trong tài khoản → hoàn toàn **Halal**.\n- **Thẻ tín dụng (*Credit Card*)**: hầu hết hợp đồng chứa điều khoản **tính lãi/phạt *Riba* nếu trả chậm**. Do đó, đa số học giả (**IslamQA**) không cho phép ký hợp đồng này nếu không thực sự bắt buộc (một số ít học giả xem xét trường hợp khẩn cấp nếu **luôn trả đủ 100% trước hạn** tuyệt đối không phát sinh lãi)."
+  },
+  {
+    "re": "(vay mua nha|mortgage|vay ngan hang mua xe|2:278)",
+    "a": "Trong **2:278-279**, Allah Đấng Tối Cao cảnh báo vô cùng nghiêm khắc về việc tiếp tục **ăn/trả lãi *Riba***. Vì vậy, **vay mua nhà hay mua xe chịu lãi suất ngân hàng truyền thống (*Mortgage*)** không được phép theo đại đa số hội đồng Fiqh. Giải pháp thay thế: **thuê nhà** (thà thuê bình an còn hơn vay *Riba*), tích lũy tiền mặt mua, hoặc dùng sản phẩm **tài chính Islam uy tín** (*Murabahah / Diminishing Musharakah*)."
+  },
+  {
+    "re": "(bao hiem|takaful|bao hiem nhan tho|bao hiem y te)",
+    "a": "- **Bảo hiểm thương mại truyền thống**: theo đa số hội đồng Fiqh, mang yếu tố *Gharar* (không chắc chắn số tiền bồi thường), *Maysir* và đầu tư quỹ có *Riba* nên bị hạn chế.\n- **Bảo hiểm tương trợ Islam (*Takaful*)**: quỹ đóng góp cộng đồng tương trợ lẫn nhau theo nguyên tắc *Tabarru'* → **Halal**.\n- **Bảo hiểm bắt buộc theo luật nhà nước** (bảo hiểm xe máy/ô tô bắt buộc, BHXH/BHYT cơ bản): được phép đóng do bắt buộc pháp lý — nếu có sự cố chỉ nên nhận lại tối đa phần quyền lợi hợp lý."
+  },
+  {
+    "re": "(co phieu halal|chung khoan|forex|margin|don bay)",
+    "a": "**Đầu tư cổ phiếu** chỉ *Halal* khi công ty **không kinh doanh hàng cấm** (*rượu, heo, cờ bạc, phim ảnh khiêu dâm, ngân hàng Riba*) và đáp ứng ngưỡng tài chính sạch (tỷ lệ nợ/lãi thấp). Riêng **giao dịch đòn bẩy (*Margin/Leverage/CFD*), bán khống (*Short selling*), hợp đồng tương lai (*Futures*) và *Forex* phái sinh** đều bị đa số hội đồng Fiqh kết luận **Haram** vì dính *Riba, Gharar* và không trao nhận thực."
+  },
+  {
+    "re": "(crypto|bitcoin|tien ao|tien ma hoa|nft|meme coin)",
+    "a": "Về **tiền mã hóa (*Crypto*)**, các học giả hiện đại chưa hoàn toàn thống nhất nhưng có **nguyên tắc lọc rõ ràng**:\n- Mua bán **Futures/Margin/đòn bẩy**, **staking lãi cố định kiểu Riba**, và các dự án **meme coin bơm thổi lừa đảo (*pump & dump*)** → **Haram**.\n- Riêng giao dịch **giao ngay (*Spot*)** với các đồng có tính ứng dụng thực tế minh bạch đang được một số học giả cho phép có điều kiện thận trọng (cần cập nhật *fatwa* chuyên sâu)."
+  },
+  {
+    "re": "(lam viec ban ruou|thu ngan sieu thi|nha hang khong halal)",
+    "a": "Islam nghiêm cấm tiếp tay trực tiếp vào việc bán/phục vụ rượu bia, thịt heo hay cờ bạc (**5:2** — *\"Chớ giúp đỡ nhau trong tội lỗi và sự xâm phạm\"*). Nếu đang làm siêu thị/nhà hàng tổng hợp trong hoàn cảnh khó khăn chưa có việc khác, hãy **tránh tối đa khâu trực tiếp bưng/chế biến rượu heo** và **tích cực tìm kiếm công việc sạch hơn**."
+  },
+  {
+    "re": "(hoi lo|tham nhung|rishwah|dut lot)",
+    "a": "**Rishwah (hối lộ)** làm thối nát công lý xã hội; **Thiên sứ Muhammad (ﷺ)** nghiêm cấm cả người đưa lẫn người nhận hối lộ (Abu Dawud, Tirmidhi). Ngoại lệ cực kỳ hạn chế theo đa số học giả: khi bạn **bị ép buộc** phải trả tiền mới lấy lại được **quyền lợi hợp pháp vốn dĩ thuộc về mình** (không phải giành lợi thế bất công hại người khác), khi đó tội thuộc về kẻ cưỡng đoạt."
+  },
+  {
+    "re": "(quyt no|no nan|co tien khong tra no|shahid con no)",
+    "a": "**Thiên sứ Muhammad (ﷺ)** cảnh báo trong Sahih al-Bukhari: **\"Sự trì hoãn trả nợ của người giàu (có khả năng trả) là hành động bất công (*Zulm*).\"** Thậm chí trong Sahih Muslim, **ngay cả người tử vì đạo (*Shahid*) được tha mọi tội lỗi ngoại trừ khoản nợ nần chưa trả**. Nếu thực sự chưa trả được, hãy **chủ động nói chuyện xin gia hạn** và không lẩn trốn."
+  },
+  {
+    "re": "(thua ke|di chuc|wasiyyah|faraid|4:11)",
+    "a": "Phân chia thừa kế (**'Ilm al-Fara'id**) được chính Allah ấn định chi tiết trong **4:11-12** và **4:176** — **không ai được tự ý tước quyền thừa kế của vợ/chồng, cha mẹ, con cái**. Riêng **di chúc (*Wasiyyah*)** chỉ được định đoạt **tối đa 1/3 tài sản** (phải trả xong tang phí và nợ nần trước) dành cho mục đích từ thiện hoặc người *không* nằm trong danh sách thừa kế mặc định. (*Cần học giả tính chính xác cho từng gia đình*)."
+  },
+  {
+    "re": "(israf|tabdhir|lang phi|xa xi|17:26)",
+    "a": "Islam dạy lối sống **cân bằng, tránh keo kiệt lẫn phung phí** (**25:67**):\n- **Israf**: chi tiêu **quá mức cần thiết** cho những việc vốn hợp pháp (vd: ăn uống dư thừa đổ bỏ, xả nước bừa bãi — **7:31**).\n- **Tabdhir**: tiêu tiền vào **việc sai trái, vô bổ** (**17:26-27** — Allah gọi kẻ phung phí là *\"anh em của lũ Shaytan\"*)."
+  },
+  {
+    "re": "(an xin|di xin tien|tu lao dong|kiem song)",
+    "a": "Islam đề cao **tự trọng lao động chân chính**. **Thiên sứ Muhammad (ﷺ)** dạy trong Sahih al-Bukhari rằng **tự lấy dây thừng vào rừng đốn bó củi mang bán** vẫn tốt đẹp gấp bội việc ngửa tay đi ăn xin. Người **đã đủ ăn trong ngày nhưng vẫn giả nghèo đi xin** để tích tiền bị cảnh báo rất nặng — tuy nhiên khi người nghèo thực sự xin, ta vẫn không được mắng nhiếc (**93:10**)."
+  },
+
+  {
+    "re": "(hai san|tom cua|ca bien|5:96|thuy san)",
+    "a": "Trong **5:96**, Allah Đấng Tối Cao phán rõ: **\"Được phép cho các ngươi đánh bắt từ biển cả và ăn chúng.\"** Vì vậy, **cá và hầu hết hải sản** đều *Halal* mà **không cần làm nghi thức cắt cổ giết mổ** (miễn không chứa độc tố gây hại tính mạng). *(Lưu ý nhỏ: trường phái Hanafi thận trọng hơn với một số loài giáp xác/tôm cua, nhưng 3 trường phái lớn còn lại và đa số học giả đều cho phép rộng rãi).*"
+  },
+  {
+    "re": "(gelatin|phu gia|e471|e120|istihalah)",
+    "a": "**Gelatin** làm từ **heo là *Haram***; gelatin từ **thực vật (agar-agar)** hoặc **bò/cá *Halal*** thì được phép. Về học thuyết ***Istihalah*** (sự biến đổi hoàn toàn cấu trúc hóa học sang chất khác), các học giả hiện đại có tranh luận — cách an toàn nhất là **ưu tiên kiểm tra nhãn *Halal*/nguyên liệu thực vật** đối với kẹo dẻo, thuốc nang mềm, phụ gia thực phẩm (như *E120* từ bọ, *E471* chưa rõ nguồn động/thực vật)."
+  },
+  {
+    "re": "(con thuc pham|nuoc tuong|giam|vanilla|alcohol)",
+    "a": "Theo **IslamQA** và nhiều hội đồng Fiqh đương đại: **mọi loại đồ uống gây say (rượu, bia…)** đều cấm dù ít hay nhiều. Riêng **lượng cồn cực nhỏ hình thành tự nhiên do quá trình lên men thực phẩm** (như nước tương truyền thống, giấm đã chuyển hóa hoàn toàn, bánh mì men tự nhiên…) mà **không có khả năng gây say** thì không bị coi là *Haram*. (Nên tránh các món *cố ý cho rượu vang/rượu nấu ăn* khi chế biến)."
+  },
+  {
+    "re": "(phomai|pho mat|rennet|men sua)",
+    "a": "**Phô mai (*cheese*)** làm từ **men vi sinh (*microbial*) hoặc men thực vật (*vegetable rennet*)** hoàn toàn *Halal*. Nếu dùng *rennet* từ động vật không rõ nguồn gốc, hãy tránh nếu nghi là heo; riêng *rennet* lấy từ bê/cừu (dù không rõ cách giết mổ) được một số học giả lớn (như Ibn Taymiyyah) cho phép nhưng tránh nếu có lựa chọn *Halal* vẫn an toàn hơn."
+  },
+  {
+    "re": "(an thit ech|ran|thu an thit|lua nha|con trung)",
+    "a": "Các loại động vật **bị cấm ăn** theo Hadith xác thực (Sahih Muslim): **thú dữ có nanh săn mồi** (*sư tử, hổ, chó, mèo, sói…*), **chim có móng vuốt quắp mồi** (*đại bàng, diều hâu, cú…*), **lừa nhà**, và **các loài độc hại**. Ngoài ra **Thiên sứ Muhammad (ﷺ)** cấm giết **ếch** (nên không ăn thịt ếch), kiến, ong và chim đầu rìu."
+  },
+  {
+    "re": "(thuoc chua benh|vac xin|cap cuu|darurah|2:173)",
+    "a": "Trong y học, Muslim luôn ưu tiên **thuốc/vắc-xin *Halal***. Tuy nhiên, Islam có quy tắc nhân đạo ***Darurah*** (*tình thế khẩn cấp* — **2:173**): nếu **tính mạng hoặc sức khỏe nghiêm trọng bị đe dọa** mà **tuyệt đối không có thuốc *Halal* nào thay thế**, bác sĩ Muslim đáng tin cậy xác nhận cần thiết thì được phép dùng đúng liều lượng tối thiểu."
+  },
+  {
+    "re": "(hut thuoc|thuoc la|vape|shisha|ma tuy|ca phe)",
+    "a": "- **Cà phê, trà thông thường**: hoàn toàn **Halal** (miễn dùng điều độ).\n- **Thuốc lá, *vape*, *shisha* và mọi loại ma túy**: đại đa số hội đồng Fiqh hiện đại (bao gồm **IslamQA**) kết luận **Haram**, vì gây hại nặng nề cho sức khỏe bản thân (**2:195**), làm ô nhiễm người xung quanh (*\"không gây hại mình cũng không hại người\"*), lãng phí tiền bạc và thuộc nhóm điều xấu hại (**7:157**)."
+  },
+  {
+    "re": "(hinh xam|xam minh|xam chan may|co hinh xam.*wudu)",
+    "a": "Islam **cấm xăm hình vĩnh viễn** lên cơ thể (Bukhari & Muslim). Tuy nhiên, với người **lỡ xăm trước khi theo Islam** hoặc **đã sám hối chân thành**: **Wudu, Ghusl và Salah vẫn hoàn toàn hợp lệ** vì mực nằm dưới da không ngăn nước chạm bề mặt da. Chỉ nên xóa xăm nếu biện pháp y tế an toàn, không gây bỏng sẹo nghiêm trọng."
+  },
+  {
+    "re": "(phau thuat tham my|nieng rang|sua mui|chua seo)",
+    "a": "Nguyên tắc phân biệt rõ ràng theo Fiqh (IslamQA):\n- **Chỉnh hình phục hồi** (trị sứt môi, sẹo bỏng tai nạn, **niềng răng lệch** gây khó nhai/mất tự nhiên…): **được phép**.\n- **Phẫu thuật thay đổi tạo hóa của Allah** chỉ để chạy theo trào lưu làm đẹp thái quá (gọt cằm, nâng mũi khi vốn bình thường…): **bị cấm** (Bukhari & Muslim)."
+  },
+  {
+    "re": "(toc gia|noi toc|nhuom toc|nhuom den)",
+    "a": "**Nối tóc giả hoặc đội tóc giả** nhằm đánh lừa diện mạo bị cấm trong Hadith xác thực. Riêng **nhuộm tóc bạc**: **được phép và khuyến khích** (dùng *henna*, màu nâu sẫm, nâu đỏ…), nhưng theo đa số học giả (**IslamQA**, dựa trên Sahih Muslim) nên **tránh nhuộm màu đen tuyền**."
+  },
+  {
+    "re": "(nam deo vang|mac lua|nhan bac nam)",
+    "a": "Trong Hadith xác thực (Abu Dawud, Tirmidhi, Muslim), **Thiên sứ Muhammad (ﷺ)** cầm mảnh lụa và miếng vàng lên nói: **\"Hai thứ này bị cấm đối với nam giới trong cộng đồng ta, và được phép đối với nữ giới.\"** Nam giới được phép đeo **nhẫn bạc** (và đồng hồ thép/da — tránh mạ vàng thật/lõi vàng đặc)."
+  },
+  {
+    "re": "(de rau|cat ria|isbal|quan dai qua mat ca)",
+    "a": "- **Râu và ria mép**: Sunnah nam giới **giữ râu tự nhiên và cắt tỉa gọn ria mép** (Bukhari & Muslim).\n- **Isbal** (mặc quần/áo chùng quét đất dài quá mắt cá chân): **bị cấm nặng nếu do kiêu ngạo**. Trường hợp không kiêu ngạo, trường phái Hanbali/IslamQA vẫn khuyên nam giới giữ gấu quần trên mắt cá; một số trường phái khác cho rằng chỉ bị không khuyến khích (*Makruh*)."
+  },
+  {
+    "re": "(nuoc hoa nu|trang diem|my pham|chup anh selfie)",
+    "a": "Phụ nữ **trang điểm đẹp, xức nước hoa** cho **bản thân và người chồng tại nhà** là điều rất tốt đẹp trong Islam! Khi ra nơi công cộng có nhiều nam giới lạ, nên giữ vẻ ngoài kín đáo, tránh xức nước hoa nồng gây chú ý (Muslim, Abu Dawud) và hạn chế đăng ảnh cá nhân phô trương lên mạng để tránh *'Ayn* (mắt ác) và *fitnah*."
+  },
+  {
+    "re": "(am nhac|nghe nhac|hat|nhac cu)",
+    "a": "Về **âm nhạc và nhạc cụ**, trong cộng đồng học giả có **sự khác biệt quan điểm**: **đại đa số 4 trường phái cổ điển và *IslamQA*** kết luận **nhạc cụ bị cấm** (dựa trên Hadith trong Sahih al-Bukhari), *ngoại trừ* trống tay ***Daff*** trong dịp đám cưới/Eid và *Nasheed* thuần giọng hát không nhạc nền. Một số học giả đương đại cho phép nhạc lành mạnh không ca từ xấu. Tốt nhất hãy ưu tiên nuôi dưỡng trái tim bằng **Thiên Kinh Qur'an**."
+  },
+  {
+    "re": "(ve tranh|tuong|taswir|anh chup|chup anh dien thoai)",
+    "a": "**Taswir (tạo tượng/vẽ sinh vật có linh hồn)**: cấm dựng **tượng 3D** hay vẽ tranh tôn thờ/mô phỏng tạo hóa. Vẽ **phong cảnh, cây cối, hoa lá, nhà cửa, chữ thư pháp** hoàn toàn *Halal*. Riêng **ảnh chụp máy ảnh/điện thoại** (lưu giữ khoảnh khắc bình thường, thẻ căn cước, giáo dục): đa số học giả đương đại (như Ibn Uthaymin) **cho phép** vì là ghi lại ánh sáng thực chứ không phải vẽ tay tạo hình mới."
+  },
+  {
+    "re": "(xem phim|choi game|mang xa hoi|giai tri)",
+    "a": "Islam **không cấm giải trí lành mạnh** (ông Hanzalah từng nghe Thiên sứ ﷺ nhắc *\"Có lúc này lúc khác\"*). Tuy nhiên, phim ảnh/game/mạng xã hội phải giữ giới hạn: (1) **không làm trễ giờ Salah** hay bỏ bê học tập/gia đình, (2) **không chứa *Shirk*, ma thuật cổ xúy, khiêu dâm, cờ bạc (*loot box*)**, (3) không biến thành **nghiện ngập lãng phí tuổi trẻ**."
+  },
+  {
+    "re": "(hien mau|hien tang|kham tu thi)",
+    "a": "- **Hiến máu nhân đạo**: được các học giả đồng thuận **cho phép và khuyến khích** vì giúp cứu sống con người (**5:32** — *cứu 1 mạng người như cứu cả nhân loại*).\n- **Hiến tạng sau khi qua đời**: có **khác biệt quan điểm** giữa các hội đồng Fiqh — một số cấm vì bảo toàn sự tôn nghiêm thi thể; nhiều hội đồng lớn (như Hội đồng Fiqh Islam Thế giới) **cho phép có điều kiện** khi người chết/gia đình đồng ý và người bệnh thực sự cần để sống sót."
+  },
+  {
+    "re": "(moi truong|lang phi nuoc|trong cay|song xanh)",
+    "a": "Islam rất đề cao **bảo vệ thiên nhiên**: **Thiên sứ Muhammad (ﷺ)** dặn ngay cả khi **tẩy rửa Wudu bên dòng sông đang chảy xiết cũng không được lãng phí nước**. Ngoài ra, trong Bukhari & Muslim, Người hứa: **\"Bất kỳ người Muslim nào trồng một cái cây hay gieo một hạt giống mà chim, người hay thú đến ăn trái, thì đó đều là một việc bố thí (*Sadaqah*) của người ấy!\"**"
+  },
+  {
+    "re": "(dong vat|hanh ha dong vat|yeu meo|cho uong nuoc)",
+    "a": "Lòng nhân ái trong Islam trải rộng tới **cả loài vật**: trong Sahih al-Bukhari & Muslim, **Thiên sứ Muhammad (ﷺ)** kể **một người bị trừng phạt vì nhốt con mèo không cho ăn uống** đến chết; ngược lại, **một người mang nhiều tội lỗi đã được Allah tha thứ hoàn toàn** chỉ vì **trèo xuống giếng múc nước cho một con chó khát uống**."
+  },
+  {
+    "re": "(tri tue nhan tao|\\bai\\b|cong nghe|deepfake)",
+    "a": "Islam luôn mở rộng với **tri thức và công nghệ phục vụ lợi ích chung**. Tuy nhiên khi dùng **AI / công nghệ số**, người Muslim phải giữ *Taqwa*: **cấm tạo *deepfake*, giả mạo, lừa đảo hay vu khống**, bảo vệ dữ liệu riêng tư người khác (*Amanah*), và **không dùng AI thay thế hoàn toàn học giả/nguồn xác thực** khi tìm hiểu *Aqeedah* hay luật *Fiqh*."
+  },
+  {
+    "re": "(adhkar sang toi|gio doc adhkar|thoi gian doc dhikr sang toi)",
+    "a": "**Adhkar buổi sáng và buổi tối** (*Adhkar as-Sabah wal-Masa'*) là \"tấm áo giáp\" bảo vệ tinh thần và sức khỏe của người Muslim mỗi ngày. Thời gian đọc tốt nhất theo các học giả (**IslamQA**):\n- **Buổi sáng**: từ sau lễ **Fajr** đến khi mặt trời lên cao hẳn (một số ý kiến mở rộng đến trước Dhuhr).\n- **Buổi tối**: từ sau lễ **Asr** đến lúc mặt trời lặn (nếu bận có thể đọc bù đầu buổi tối)."
+  },
+  {
+    "re": "(sayyid al-?istighfar|loi sam hoi tot nhat|dua sam hoi)",
+    "a": "**Sayyid al-Istighfar** (*Chúa tể của lời sám hối*, Sahih al-Bukhari): *\"Allahumma Anta Rabbi la ilaha illa Anta, khalaqtani wa ana 'abduka, wa ana 'ala 'ahdika wa wa'dika mastata'tu, a'udhu bika min sharri ma sana'tu, abu'u laka bi ni'matika 'alayya, wa abu'u bi dhanbi faghfir li fa innahu la yaghfirudh-dhunuba illa Anta.\"* Ai đọc với lòng tin vững chắc vào buổi sáng/tối rồi qua đời ngay trong ngày/đêm đó sẽ được **hứa vào Jannah**."
+  },
+  {
+    "re": "(bismillahilladhi|la yadurru|khong gi gay hai)",
+    "a": "Lời Du'a bảo vệ tuyệt vời đọc **3 lần buổi sáng và 3 lần buổi tối** (Abu Dawud, Tirmidhi):\n**\"Bismillahilladhi la yadurru ma'asmihi shay'un fil-ardi wa la fis-sama'i wa Huwas-Sami'ul-'Alim.\"**\n*(Nhân danh Allah — Đấng mà khi có Tên Ngài thì không thứ gì trên mặt đất hay trên bầu trời có thể gây hại; Ngài là Đấng Toàn thính, Toàn tri.)*"
+  },
+  {
+    "re": "(raditu billahi|hai long voi allah)",
+    "a": "Đọc **3 lần buổi sáng và 3 lần buổi tối** (Abu Dawud, Tirmidhi):\n**\"Raditu billahi Rabban, wa bil-Islami dinan, wa bi Muhammadin (ﷺ) nabiyyan.\"**\n*(Con hài lòng nhận Allah làm Thượng Đế, Islam làm tôn giáo và Muhammad ﷺ làm Thiên sứ.)* — Ai đọc đều đặn, Allah sẽ làm người ấy hài lòng vào Ngày Phán xét."
+  },
+  {
+    "re": "(ya hayyu ya qayyum|bi rahmatika astaghith|aslih li shani)",
+    "a": "Lời Du'a phó thác trọn vẹn đọc **mỗi sáng và tối** (Nasa'i, Hakim):\n**\"Ya Hayyu ya Qayyum, bi rahmatika astaghith, aslih li sha'ni kullahu wa la takilni ila nafsi tarfata 'ayn.\"**\n*(Lạy Đấng Hằng Sống, Hằng Duy trì! Con cầu cứu bằng lòng thương xót của Ngài; xin chỉnh đốn mọi việc của con và chớ giao con cho chính bản thân con dù chỉ một cái chớp mắt.)*"
+  },
+  {
+    "re": "(hasbiyallahu|9:129|7 lan sang toi)",
+    "a": "Lời khẳng định phó thác từ Thiên Kinh Qur'an (**9:129**):\n**\"Hasbiyallahu la ilaha illa Huwa, 'alayhi tawakkaltu wa Huwa Rabbul-'Arshil-'Azim.\"**\n*(Chỉ mình Allah là đủ với ta, không có Thượng Đế nào ngoài Ngài; nơi Ngài ta phó thác, và Ngài là Chủ tể của Ngai vàng Vĩ đại.)* Có lời truyền đọc **7 lần sáng/tối** (Abu Dawud — tuy giới học giả Hadith có tranh luận về độ xác thực riêng của phần con số 7, nhưng ý nghĩa câu Kinh luôn tuyệt đối đúng)."
+  },
+  {
+    "re": "(adhkar sau salah|doc gi sau khi cau nguyen|subhanallah 33)",
+    "a": "Chuỗi **Adhkar chuẩn Sunnah ngay sau mỗi lễ Salah bắt buộc**:\n1. Hô ***\"Astaghfirullah\"*** **3 lần**, rồi *\"Allahumma Antas-Salam wa minkas-salam, tabarakta ya Dhal-Jalali wal-Ikram.\"*\n2. Đọc **Tasbih**: **33 lần** *SubhanAllah*, **33 lần** *Alhamdulillah*, **33 lần** *Allahu Akbar* + khép câu *La ilaha illallahu wahdahu…* (hoặc 34 lần *Allahu Akbar*).\n3. Đọc **Ayat al-Kursi** (**2:255**) — người kiên trì đọc sau mỗi lễ chỉ còn cách Jannah bởi cái chết — và đọc **chương 112, 113, 114** (3 lần sau Fajr/Maghrib)."
+  },
+  {
+    "re": "(dua truoc khi ngu|bismika allahumma amut|adab di ngu)",
+    "a": "Sunnah **trước khi đi ngủ**: tẩy rửa *Wudu*, phủi nhẹ giường, **nằm nghiêng sang bên phải**, đặt tay phải dưới má phải, đọc **\"Bismika Allahumma amutu wa ahya\"**, đọc **Ayat al-Kursi** (**2:255**), **2 câu cuối Al-Baqarah** (**2:285-286**), và **chụm hai lòng bàn tay đọc chương 112, 113, 114 rồi thổi nhẹ vuốt khắp cơ thể (3 lần)**."
+  },
+  {
+    "re": "(tasbih truoc khi ngu|33 33 34|met moi truoc khi ngu)",
+    "a": "Khi bà **Fatimah** (cầu xin Allah hài lòng về bà) mỏi mệt xin cha một người giúp việc, **Thiên sứ Muhammad (ﷺ)** dạy bài thuốc tuyệt vời hơn cả (Bukhari & Muslim): **trước khi ngủ hãy đọc *SubhanAllah* 33 lần, *Alhamdulillah* 33 lần và *Allahu Akbar* 34 lần** — Allah sẽ ban thêm sức mạnh và sự an nhiên mỗi ngày."
+  },
+  {
+    "re": "(dua thuc day|alhamdulillahilladhi ahyana|moi ngu day)",
+    "a": "Khi vừa mở mắt **thức dậy mỗi sáng**, lời đầu tiên theo Sunnah (Sahih al-Bukhari) là:\n**\"Alhamdulillahilladhi ahyana ba'da ma amatana wa ilayhin-nushur.\"**\n*(Mọi lời ca ngợi thuộc về Allah — Đấng đã ban lại sự sống cho chúng ta sau khi cho chúng ta \"chết tạm\" [giấc ngủ], và rồi tất cả sẽ phục sinh trở về nơi Ngài.)*"
+  },
+  {
+    "re": "(giat minh ban dem|tinh giac giua dem|kho ngu|mat ngu)",
+    "a": "Nếu bạn **bỗng tỉnh giấc giữa đêm** (trằn trọc/mất ngủ), Sahih al-Bukhari dạy hãy đọc:\n*\"La ilaha illallahu wahdahu la sharika lah, lahul-mulku wa lahul-hamdu wa Huwa 'ala kulli shay'in Qadir. Alhamdulillah, wa SubhanAllah, wa La ilaha illallah, wallahu Akbar, wa la hawla wa la quwwata illa billah.\"* Sau đó đọc ***\"Allahummaghfir li\"*** (xin tha thứ) hoặc cầu Du'a — **lời cầu xin ấy sẽ được Allah đáp lại!**"
+  },
+  {
+    "re": "(so hai khi ngu|hoang so trong dem|ac mong giua dem)",
+    "a": "Khi cảm thấy **bồn chồn, lo sợ hoặc trẻ nhỏ giật mình ban đêm**, Sunnah dạy đọc (Abu Dawud, Tirmidhi):\n**\"A'udhu bi kalimatillahit-tammati min ghadabihi wa 'iqabihi, wa sharri 'ibadihi, wa min hamazatish-shayatini wa an yahdurun.\"**\n*(Con xin nương tựa vào những Lời hoàn hảo của Allah khỏi cơn giận, hình phạt của Ngài, cái ác của tạo vật và sự quấy phá của lũ Shaytan.)*"
+  },
+  {
+    "re": "(al-?afiyah|dua binh an|xin suc khoe binh an)",
+    "a": "Một trong những lời Du'a **Thiên sứ Muhammad (ﷺ) không bao giờ bỏ** mỗi sáng và tối (Abu Dawud, Ibn Majah):\n**\"Allahumma inni as'alukal-'afwa wal-'afiyata fid-dunya wal-akhirah…\"**\n*(Lạy Allah, con xin Ngài sự tha thứ và sự bình an/khỏe mạnh [al-'Afiyah] trên cả cõi đời này lẫn Đời sau — bao gồm cả tôn giáo, đời sống, gia đình và tài sản của con.)*"
+  },
+  {
+    "re": "(kaffarat al-?majlis|dua ket thuc buoi hop|ket thuc cuoc noi chuyen)",
+    "a": "Trước khi đứng dậy **kết thúc một buổi họp, lớp học hay cuộc trò chuyện**, Sunnah đọc **Kaffarat al-Majlis** để xin Allah xóa đi những câu nói lỡ lời (Abu Dawud, Tirmidhi):\n**\"Subhanakallahumma wa bihamdika, ash-hadu an la ilaha illa Anta, astaghfiruka wa atubu ilayk.\"**"
+  },
+
+  {
+    "re": "(dua an uong|quen doc bismillah|dua sau khi an)",
+    "a": "- **Trước khi ăn**: đọc **\"Bismillah.\"** Nếu **lỡ quên** giữa bữa thì đọc: *\"Bismillahi fi awwalihi wa akhirih\"* (Nhân danh Allah lúc đầu lẫn lúc cuối).\n- **Sau khi ăn xong**: đọc *\"Alhamdulillahilladhi at'amani hadha wa razaqanihi min ghayri hawlin minni wa la quwwah\"* — được hứa tha thứ tội lỗi nhỏ đã qua (Abu Dawud, Tirmidhi)."
+  },
+  {
+    "re": "(adab an uong|an bang tay phai|uong nuoc 3 hoi|che do an)",
+    "a": "Phép lịch sự (**Adab**) ăn uống theo Sunnah (Bukhari & Muslim): **ăn uống bằng tay phải**, lấy phần thức ăn **gần phía mình**, **ngồi khi uống** (nếu thuận tiện) và **uống thành 3 hơi**, **không thở/thổi vào đồ ăn nước uống nóng**, không ăn lãng phí và **tuyệt đối không chê bai thức ăn** (thích thì ăn, không thích thì lặng lẽ để lại)."
+  },
+  {
+    "re": "(dua vao nha|dua ra khoi nha|tawakkaltu alallah)",
+    "a": "- **Khi ra khỏi nhà**: *\"Bismillahi tawakkaltu 'alallah, la hawla wa la quwwata illa billah\"* — có tiếng đáp vô hình: *\"Ngươi đã được dẫn đường, đủ đầy và bảo vệ!\"* (Abu Dawud, Tirmidhi).\n- **Khi bước vào nhà**: đọc ***Bismillah*** (để Shaytan không vào ăn ngủ chung) và gửi lời chào **\"Assalamu 'alaikum\"** tới người thân trong nhà."
+  },
+  {
+    "re": "(dua mac quan ao|thay quan ao|quan ao moi)",
+    "a": "- Khi **mặc quần áo**: xỏ bên phải trước, đọc *\"Alhamdulillahilladhi kasani hadha wa razaqanihi min ghayri hawlin minni wa la quwwah.\"* (Nếu là đồ mới thì có thể cầu thêm xin điều thiện lành từ nó).\n- Khi **cởi quần áo**: đọc **\"Bismillah\"** — tạo bức màn che mắt loài Jinn khỏi nhìn thấy cơ thể mình (Tirmidhi)."
+  },
+  {
+    "re": "(dua vao nha ve sinh|dua ra nha ve sinh|ghufranak)",
+    "a": "- **Bước vào nhà vệ sinh (chân trái)**: đọc *\"Bismillah. Allahumma inni a'udhu bika minal-khubuthi wal-khaba'ith\"* (Con xin nương tựa Ngài khỏi điều xấu xa ô uế của loài Shaytan nam và nữ).\n- **Bước ra (chân phải)**: đọc **\"Ghufranak\"** (Lạy Allah, xin tha thứ cho con)."
+  },
+  {
+    "re": "(dua sau wudu|doc gi sau khi tay rua|allahummaj alni minat)",
+    "a": "Lời Du'a quý giá ngay **sau khi hoàn tất tẩy rửa Wudu** (Sahih Muslim, Tirmidhi):\n*\"Ash-hadu an la ilaha illallahu wahdahu la sharika lah, wa ash-hadu anna Muhammadan 'abduhu wa rasuluh. Allahummaj-'alni minat-tawwabina waj-'alni minal-mutatahhirin.\"* \nNgười làm vậy sẽ được **mở cả 8 cánh cửa Jannah** muốn bước vào cửa nào tùy chọn."
+  },
+  {
+    "re": "(dua soi guong|xem guong|hassanta khalqi)",
+    "a": "Lời cầu xin đẹp rất phổ biến khi nhìn vào gương: **\"Allahumma anta hassanta khalqi fahassin khuluqi\"** *(Lạy Allah, Ngài đã tạo dáng hình con tốt đẹp thì xin Ngài cũng hãy làm cho nhân cách của con đẹp đẽ như thế)*. *(Lưu ý: phần liên kết trực tiếp với việc soi gương có tranh luận trong giới Hadith, nhưng nội dung câu Du'a được xác thực riêng trong Sahih Muslim/Ahmad và rất đáng đọc).*"
+  },
+  {
+    "re": "(dua khi nghe adhan|lap lai adhan|tra loi adhan)",
+    "a": "Khi nghe **Adhan**: hãy **im lặng lặp lại từng câu** của *Mu'adhdhin*, riêng hai câu *\"Hayya 'alas-salah\"* và *\"Hayya 'alal-falah\"* thì đáp **\"La hawla wa la quwwata illa billah.\"** Sau khi Adhan kết thúc, gửi *Salawat* cho **Thiên sứ Muhammad (ﷺ)** và đọc: *\"Allahumma Rabba hadhihid-da'watit-tammah, was-salatil-qa'imah, ati Muhammadanil-wasilata wal-fadilah…\"* — sẽ nhận quyền cầu bầu (*Shafa'ah*) Ngày Phán xét (Bukhari)."
+  },
+  {
+    "re": "(hat hoi|yarhamukallah|alhamdulillah khi hat hoi)",
+    "a": "Quy tắc giao tiếp cực đẹp khi có người **hắt hơi** (Sahih al-Bukhari):\n1. Người hắt hơi che miệng và nói: **\"Alhamdulillah\"** *(Mọi lời ca ngợi thuộc về Allah)*.\n2. Người Muslim nghe thấy đáp: **\"Yarhamukallah\"** *(Cầu Allah thương xót bạn)*.\n3. Người hắt hơi chúc lại: **\"Yahdikumullahu wa yuslihu balakum\"** *(Cầu Allah hướng dẫn và chỉnh đốn việc của bạn)*. *(Nếu hắt hơi quá 3 lần liên tiếp thì đó là cảm cúm — hãy chúc họ mau khỏe).*"
+  },
+  {
+    "re": "(dua vao cho|di cho|sieu thi|la ilaha illallahu.*yuhyi)",
+    "a": "Khi bước vào khu chợ/siêu thị đông đúc nơi người ta dễ quên Allah, nhiều sách *Hisnul Muslim* chép câu Dhikr (Tirmidhi, Ibn Majah):\n*\"La ilaha illallahu wahdahu la sharika lah, lahul-mulku wa lahul-hamdu yuhyi wa yumitu wa Huwa Hayyun la yamut, bi yadihil-khayru wa Huwa 'ala kulli shay'in Qadir.\"* *(Ghi chú: một số học giả xét chuỗi truyền yếu/một số xét Hasan, nhưng việc nhớ đến Allah giữa nơi mua bán ồn ào luôn rất đẹp).*"
+  },
+
+  {
+    "re": "(dua lo au|dua buon|rabia qalbi|allahumma inni abduka)",
+    "a": "Lời Du'a giải tỏa nỗi buồn sâu nặng và lo âu (Ahmad — xác thực):\n*\"Allahumma inni 'abduka, ibnu 'abdika, ibnu amatika… as'aluka bi kulli ismin Huwa laka… **an taj'alal-Qur'ana rabi'a qalbi, wa nura sadri, wa jala'a huzni, wa dhahaba hammi.**\"*\n*(Xin Ngài khiến Thiên Kinh Qur'an thành mùa xuân của trái tim con, ánh sáng trong lồng ngực con, xua tan nỗi buồn và xóa bỏ mọi lo âu của con.)*"
+  },
+  {
+    "re": "(be tac|viec kho khan|allahumma la sahla)",
+    "a": "Khi đối mặt với bài toán khó, kỳ thi hay việc tưởng chừng bế tắc, hãy đọc lời Du'a ngắn tuyệt đẹp (Ibn Hibban — xác thực):\n**\"Allahumma la sahla illa ma ja'altahu sahla, wa Anta taj'alul-hazna idha shi'ta sahla.\"**\n*(Lạy Allah, không điều gì dễ dàng trừ điều Ngài làm cho dễ dàng; và Ngài hoàn toàn biến nỗi khó khăn gian nan thành dễ dàng mỗi khi Ngài muốn.)*"
+  },
+  {
+    "re": "(dua hoc tap|thi cu|xin tri thuc|rabbi zidni ilma|ilman nafi)",
+    "a": "Các lời Du'a cầu xin tri thức hữu ích:\n- Câu Kinh **20:114**: **\"Rabbi zidni 'ilma\"** *(Lạy Thượng Đế của con, xin tăng thêm tri thức cho con).*\n- Sau lễ **Fajr** mỗi sáng (Ibn Majah): **\"Allahumma inni as'aluka 'ilman nafi'an, wa rizqan tayyiban, wa 'amalan mutaqabbalan\"** *(Con xin Ngài tri thức hữu ích, nguồn nuôi dưỡng sạch lành và việc làm được chấp nhận).*"
+  },
+  {
+    "re": "(rabbi ishrah li sadri|phong van|thuyet trinh|mat tu tin|20:25)",
+    "a": "Lời Du'a của Nabi Musa trước khi đối diện Fir'awn (**20:25-28**) — cực kỳ tuyệt vời đọc trước khi **phỏng vấn, thuyết trình hay nói chuyện khó**:\n**\"Rabbish-rah li sadri, wa yassir li amri, wahlul 'uqdatan min lisani, yafqahu qawli.\"**\n*(Lạy Thượng Đế của con, xin mở rộng lồng ngực con, làm thuận lợi việc của con, tháo gỡ nút thắt trên lưỡi con để họ hiểu rõ lời con nói.)*"
+  },
+  {
+    "re": "(dua tra no|bi no nan|allahummakfini)",
+    "a": "Lời Du'a **Thiên sứ Muhammad (ﷺ)** dạy ông 'Ali (cầu xin Allah hài lòng về ông) để xin thoát nợ dù lớn như núi (Tirmidhi):\n**\"Allahummakfini bi halalika 'an haramika, wa aghnini bi fadlika 'amman siwak.\"**\n*(Lạy Allah, xin Ngài ban đủ cho con bằng nguồn Halal khỏi điều Haram, và làm con giàu có đủ đầy nhờ ân huệ của Ngài khỏi phụ thuộc bất kỳ ai khác.)*"
+  },
+  {
+    "re": "(dua tuc gian|kiem che con gian|dang gian du)",
+    "a": "Khi **cơn giận bùng lên**, hãy áp dụng ngay 4 bước Sunnah (Bukhari, Muslim, Abu Dawud):\n1. Đọc: **\"A'udhu billahi minash-shaytanir-rajim.\"**\n2. **Thay đổi tư thế**: đang đứng thì **ngồi xuống**, còn giận thì **nằm xuống**.\n3. **Giữ im lặng** (đừng nhắn tin/nói lời làm tổn thương lúc đang nóng).\n4. Đi **làm Wudu bằng nước mát** để dập tắt lửa giận."
+  },
+  {
+    "re": "(inna lillahi|dua mat mat|gap tai hoa|musibah)",
+    "a": "Khi bất ngờ gặp **mất mát, tai nạn hoặc tin buồn**, hãy đọc lời Kinh **2:156** kèm Du'a trong Sahih Muslim:\n**\"Inna lillahi wa inna ilayhi raji'un. Allahumma'jurni fi musibati wakhluf li khayran minha.\"**\n*(Chúng ta thuộc về Allah và chắc chắn sẽ trở về nơi Ngài. Lạy Allah, xin thưởng công cho con trong thử thách này và thay thế cho con điều tốt đẹp hơn nó.)*"
+  },
+  {
+    "re": "(thay nguoi gap nan|cam on khi khoe|afani mim mabtalaka)",
+    "a": "Khi nhìn thấy ai đó đang **chịu cảnh bệnh tật nặng hay bất hạnh**, hãy thầm thương cảm và đọc **nhỏ trong lòng (tuyệt đối không nói to làm họ buồn)** (Tirmidhi):\n**\"Alhamdulillahilladhi 'afani mim-mabtalaka bih, wa faddalani 'ala kathirin mimman khalaqa tafdila.\"**\n*(Cảm tạ Allah Đấng đã giữ gìn con an lành khỏi thử thách đó…)*"
+  },
+  {
+    "re": "(dua tham nguoi om|nguoi benh|la basa tahurun)",
+    "a": "Khi đến **thăm người ốm**, hãy ngồi ngắn gọn lịch sự, động viên tinh thần và đọc câu trấn an theo Sunnah (Sahih al-Bukhari):\n**\"La ba'sa, tahurun insha'Allah.\"** *(Đừng quá lo lắng, căn bệnh này sẽ là dịp thanh lọc tội lỗi nếu Allah muốn!)* — kết hợp đọc Du'a xin *Ash-Shafi* chữa lành cho họ **7 lần**."
+  },
+  {
+    "re": "(dau nhuc co the|dau dau|dau bung|dua chong dau)",
+    "a": "Khi bất kỳ chỗ nào trên **cơ thể bị đau nhức**, Sahih Muslim dạy cách tự cầu nguyện cực kỳ hiệu quả: **đặt bàn tay phải lên chỗ đau**, đọc **\"Bismillah\" (3 lần)**, sau đó đọc **7 lần**:\n**\"A'udhu billahi wa qudratihi min sharri ma ajidu wa uhadhir.\"**\n*(Con xin nương tựa nơi Allah và quyền năng của Ngài khỏi điều xấu mà con đang cảm thấy và lo sợ.)*"
+  },
+  {
+    "re": "(ya muqallibal qulub|kien dinh duc tin|so mat iman)",
+    "a": "Lời Du'a mà **Thiên sứ Muhammad (ﷺ) đọc thường xuyên nhất** (Tirmidhi, Ahmad):\n**\"Ya Muqallibal-qulub, thabbit qalbi 'ala dinik.\"**\n*(Lạy Đấng xoay chuyển các trái tim! Xin Ngài giữ vững trái tim con trên tôn giáo của Ngài.)*\nTrái tim con người dễ dao động — vì vậy đừng bao giờ chủ quan với đức tin của chính mình."
+  },
+  {
+    "re": "(rabbana atina|2:201|dua toan dien nhat)",
+    "a": "Lời Du'a ngắn gọn nhưng **bao trùm trọn vẹn mọi điều tốt lành** — là câu **Thiên sứ Muhammad (ﷺ) thường xuyên đọc nhất** (Bukhari & Muslim, từ **2:201**):\n**\"Rabbana atina fid-dunya hasanatan, wa fil-akhirati hasanatan, wa qina 'adhaban-nar.\"**\n*(Lạy Thượng Đế của chúng con, xin ban cho chúng con điều tốt đẹp ở đời này, điều tốt đẹp ở Đời sau và che chở chúng con khỏi hình phạt của Lửa.)*"
+  },
+
+  {
+    "re": "(dua troi mua|mua roi|sayyiban nafi)",
+    "a": "Khi thấy **mưa rơi**, Sunnah đọc (Sahih al-Bukhari): **\"Allahumma sayyiban nafi'a\"** *(Lạy Allah, xin cho cơn mưa này mang lại lợi ích lành mạnh)*. Lưu ý: **lúc trời đang mưa** là một trong những **thời điểm vàng rất dễ được Allah đáp lời Du'a**, hãy tranh thủ cầu xin điều tốt lành cho mình và cộng đồng!"
+  },
+  {
+    "re": "(gio lon|bao|sam set|dua thoi tiet xau)",
+    "a": "- Khi **gió lớn/bão**: *chớ chửi rủa ngọn gió* (vì gió hoạt động theo lệnh Allah); hãy đọc (Sahih Muslim): *\"Allahumma inni as'aluka khayraha wa a'udhu bika min sharriha.\"* \n- Khi nghe **sấm rền**: dừng nói chuyện ồn ào, đọc câu của ông 'Abdullah ibn az-Zubayr (Muwatta Malik): *\"Subhanalladhi yusabbihur-ra'du bi hamdihi wal-mala'ikatu min khifatih\"* (**13:13**)."
+  },
+  {
+    "re": "(trang non|thang moi hijri|dua dau thang)",
+    "a": "Khi nhìn thấy **trăng non (*Hilal*) mở đầu tháng âm lịch Hijri mới**, Sunnah đọc (Tirmidhi):\n**\"Allahumma ahillahu 'alayna bil-yumni wal-iman, was-salamati wal-Islam, Rabbi wa Rabbukallah.\"**\n*(Lạy Allah, xin cho vầng trăng này mở ra với chúng con cùng sự bình an, đức tin và Islam. Thượng Đế của con và của ngươi [mặt trăng] chính là Allah!)*"
+  },
+  {
+    "re": "(ga gay|lua keu|cho sua dem)",
+    "a": "Hadith xác thực (Bukhari & Muslim) chỉ dạy:\n- Khi nghe **tiếng gà trống gáy**: hãy cầu xin ân huệ của Allah vì nó *vừa nhìn thấy một Thiên thần*.\n- Khi nghe **tiếng lừa kêu (hoặc chó sủa dữ dội ban đêm)**: hãy đọc *\"A'udhu billahi minash-shaytanir-rajim\"* vì nó *vừa nhìn thấy một Shaytan*."
+  },
+  {
+    "re": "(salawat|gui loi chuc phuc|33:56|allahumma salli)",
+    "a": "Allah Đấng Tối Cao lệnh trong **33:56**: Ngài và các Thiên thần đều gửi lời ban phước đến **Thiên sứ Muhammad (ﷺ)** — nên người có đức tin hãy thường xuyên đọc ***Salawat*** (như *\"Allahumma salli 'ala Muhammad…\"*). Sahih Muslim hứa: **\"Ai gửi 1 lời Salawat đến ta, Allah sẽ ban xuống 10 lời chúc phúc/thương xót cho người ấy.\"** Đặc biệt nên đọc nhiều vào **ngày thứ Sáu**."
+  },
+  {
+    "re": "(gio vang thu sau|saat al-?ijabah|dua ngay thu sau)",
+    "a": "Trong **ngày thứ Sáu (Jumu'ah)** có một **khoảnh khắc đặc biệt (*Sa'at al-Ijabah*)** mà người Muslim cầu xin bất cứ điều gì lành mạnh đều được Allah đáp lại (Bukhari & Muslim). Đa số học giả nhấn mạnh **2 thời điểm mạnh nhất**: (1) từ lúc Imam ngồi trên *Minbar* đến hết lễ Jumu'ah, và (2) **giờ cuối cùng buổi chiều sau Asr cho đến trước Maghrib**."
+  },
+  {
+    "re": "(thoi diem vang dua|khi nao dua duoc chap nhan|luc nao cau xin)",
+    "a": "Những **thời điểm vàng dễ được Allah đáp lời Du'a** nhất theo Hadith xác thực:\n1. **1/3 cuối đêm** (*Tahajjud*).\n2. Trong lúc **phủ phục (*Sujud*)** ở Salah.\n3. Giữa **Adhan và Iqamah**.\n4. Lúc **trời đang mưa**.\n5. Ngày **'Arafah** (9 Dhul-Hijjah).\n6. Chiều **thứ Sáu** và lúc sắp **mở chay (*Iftar*)**.\n7. Lời Du'a của người đi xa, cha mẹ cho con và người bị oan."
+  },
+  {
+    "re": "(adab cau dua|cach cau xin dung|giơ tay khi dua)",
+    "a": "Cách cầu **Du'a** đúng phép lịch sự (*Adab*) để dễ được đáp lời: (1) mở đầu bằng **ca ngợi Allah (*Alhamdulillah*)** và gửi ***Salawat* cho Thiên sứ (ﷺ)**; (2) **giơ hai lòng bàn tay** hướng Qiblah (khi cầu ngoài Salah); (3) **gọi Tên đẹp của Allah** (**7:180**); (4) **kiên quyết tin tưởng** (đừng nói *\"nếu Ngài muốn\"*); (5) tránh ăn mặc/tài sản *Haram*; (6) khép lại bằng *Salawat* và *Amin*."
+  },
+  {
+    "re": "(tai sao dua khong duoc dap|cau xin mai khong thay|chua duoc chap nhan)",
+    "a": "Khi thấy lời Du'a chưa thành hiện thực ngay, **đừng bao giờ nản lòng**! Hadith xác thực (Ahmad, Tirmidhi) khẳng định Allah **luôn đáp lại mọi lời Du'a chân thành** (không dính tội lỗi hay cắt tình thân) theo **1 trong 3 cách**: (1) **ban ngay đúng điều bạn xin**, (2) **để dành làm phần thưởng lớn gấp bội ở Đời sau**, hoặc (3) **ngăn chặn giúp bạn một tai họa tương đương**. Allah biết thời điểm nào tốt nhất cho bạn (**2:216**)."
+  },
+  {
+    "re": "(la hawla|kho bau jannah|bat luc)",
+    "a": "**\"La hawla wa la quwwata illa billah\"** *(Không có sức chuyển dịch hay sức mạnh nào ngoài nhờ Allah)* được **Thiên sứ Muhammad (ﷺ)** gọi là **\"một trong những kho báu của Jannah\"** (Bukhari & Muslim). Hãy đọc mỗi khi thấy quá tải, bất lực, hoặc chuẩn bị làm việc nặng — thừa nhận sức mình nhỏ bé và tựa hoàn toàn vào sức mạnh vô biên của Allah."
+  },
+  {
+    "re": "(subhanallahi wa bihamdihi|100 lan|nang tren can)",
+    "a": "Hai câu **Dhikr cực nhẹ nhưng phần thưởng khổng lồ** trong Sahih al-Bukhari & Muslim:\n- **\"Subhanallahi wa bihamdihi\"** (*100 lần/ngày*): xóa sạch tội lỗi nhỏ dù nhiều như bọt biển.\n- **\"Subhanallahi wa bihamdihi, Subhanallahil-'Azim\"**: *\"Hai câu nhẹ nhàng trên đầu lưỡi, nặng trĩu trên Cân công lý (*Mizan*), và rất được Đấng Ar-Rahman yêu thích.\"*"
+  },
+  {
+    "re": "(4 cau dhikr|bon cau dhikr|kalimat tayyibat|cau allah yeu thich)",
+    "a": "**4 câu Dhikr được Allah yêu thích nhất** (Sahih Muslim) — *bắt đầu câu nào trước cũng được*:\n1. **SubhanAllah** *(Vinh quang thay Allah)*\n2. **Alhamdulillah** *(Mọi lời ca ngợi thuộc về Allah)*\n3. **La ilaha illallah** *(Không có Thượng Đế nào ngoài Allah)*\n4. **Allahu Akbar** *(Allah Vĩ Đại Nhất)*\nThiên sứ (ﷺ) còn khẳng định đọc 4 câu này quý giá hơn cả những gì mặt trời chiếu sáng qua."
+  },
+  {
+    "re": "(istighfar|astaghfirullah|loi ich sam hoi|71:10)",
+    "a": "Dalam **chương Nuh** (**71:10-12**), Allah chỉ ra sức mạnh kỳ diệu của **Istighfar** (*\"Astaghfirullah\"*): **mở cửa tha thứ, ban mưa lành, mở rộng tài sản (*Rizq*), con cái và những khu vườn tươi tốt**. Dù không hề có tội lỗi, chính **Thiên sứ Muhammad (ﷺ)** vẫn sám hối **hơn 70–100 lần mỗi ngày** (Bukhari & Muslim) — hãy biến câu ấy thành nhịp thở mỗi ngày!"
+  },
+  {
+    "re": "(dua bang tieng viet|khong biet tieng a rap|sujud co duoc dua tieng viet)",
+    "a": "Ngoài phần đọc bắt buộc trong lễ Salah (như *Al-Fatihah*, *Tasbih*, *Tashahhud*… phải đọc bằng tiếng Ả Rập), **bạn hoàn toàn được phép cầu Du'a tự do bằng tiếng Việt** bất cứ lúc nào (sau lễ, khi đi đường, lúc khó khăn…) — Allah nghe thấu mọi ngôn ngữ và tâm tư! Riêng ngay bên trong tư thế **Sujud của lễ Salah**, đa số học giả khuyên ưu tiên các lời Du'a tiếng Ả Rập có sẵn trong Qur'an/Sunnah."
   }
   ]
+  
