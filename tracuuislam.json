@@ -1,4 +1,412 @@
 [
+{
+    "re": "(toiyeuislam la gi|trang web nay la gi|ve toiyeuislam|gioi thieu trang web)",
+    "a": "**toiyeuislam.com** là một trang web **Sadaqah Jariyah** bằng tiếng Việt dành cho cộng đồng Muslim và những ai muốn tìm hiểu về Islam. Trang web tổng hợp Thiên Kinh Qur'an, Tafsir, Hadith, Tủ sách PDF, lời Du-a, Audio, Video cùng nhiều tiện ích học tập miễn phí."
+  },
+  {
+    "re": "(thanh lap nam nao|ra doi khi nao|hinh thanh tu nam|toiyeuislam 2022)",
+    "a": "**toiyeuislam.com** được hình thành từ **năm 2022** với mục tiêu trở thành nguồn thông tin tiếng Việt đáng tin cậy, dễ tiếp cận và trong sáng cho mọi người muốn tìm hiểu, suy ngẫm và đến gần hơn với Islam."
+  },
+  {
+    "re": "(sadaqah jariyah.*web|mo hinh hoat dong|phi loi nhuan)",
+    "a": "**toiyeuislam.com** hoạt động theo mô hình **Sadaqah Jariyah** (phước thiện lâu dài), hoàn toàn phi lợi nhuận và mở miễn phí cho tất cả mọi người cùng đọc, nghe, nghiên cứu và chia sẻ tri thức Islam."
+  },
+  {
+    "re": "(co quang cao khong|tai sao khong co quang cao|banner quang cao|tat quang cao)",
+    "a": "**Không.** Trang web đã chủ động **tắt hoàn toàn các banner quảng cáo thương mại** để giữ cho không gian học tập luôn trong lành, tập trung và tôn trọng nội dung tôn giáo."
+  },
+  {
+    "re": "(co nha tai tro khong|ai tai tro|nguon kinh phi web)",
+    "a": "**toiyeuislam.com** hoạt động **hoàn toàn độc lập**, không có nhà tài trợ thương mại. Trang được duy trì nhờ hồng phúc của Allah và sự đồng hành tự nguyện từ những tấm lòng yêu mến Islam."
+  },
+  {
+    "re": "(su menh|tam nhin|khu vuon xanh|muc tieu toiyeuislam)",
+    "a": "Đội ngũ xây dựng ví **toiyeuislam.com** như một **\"khu vườn xanh\"** — nơi mọi người có thể dừng chân, suy ngẫm và gặt hái tri thức thuần khiết từ Thiên Kinh Qur'an và Sunnah, giữa thời đại mạng xã hội đầy thông tin nhiễu loạn."
+  },
+  {
+    "re": "(tai sao lam web|khong chi dung mang xa hoi|thuat toan)",
+    "a": "Trên trang Giới thiệu chia sẻ rằng thuật toán mạng xã hội thường ưu tiên nội dung câu tương tác hơn là hướng thiện. Một website chuẩn mực giúp ai tìm kiếm trên Google với lòng chân thành đều dễ dàng gặp ánh sáng đúng hướng từ Qur'an và Sunnah."
+  },
+  {
+    "re": "(thuoc to chuc nao|doc lap khong|co quan nao quan ly)",
+    "a": "**toiyeuislam.com** là dự án cộng đồng **hoạt động hoàn toàn độc lập**, không trực thuộc đơn vị quảng cáo hay tổ chức thương mại nào."
+  },
+  {
+    "re": "(noi dung co uy tin khong|nguon tai lieu web|co chinh xac khong)",
+    "a": "Nội dung trên web bám sát hai nguồn gốc chính của Islam là **Thiên Kinh Qur'an và Sunnah**, kết hợp tham chiếu các bản dịch/nguồn xác thực (như bản dịch Qur'an tiếng Việt, thư viện Hadith Sahih kèm giải thích, sách của các học giả *Ahl as-Sunnah*)."
+  },
+  {
+    "re": "(web co ra fatwa khong|hoi fatwa|tu van luat ca nhan)",
+    "a": "**Không.** **toiyeuislam.com** và trợ lý tự động chỉ cung cấp kiến thức tham khảo và tra cứu cơ bản — **không thay thế *fatwa*** từ các học giả có thẩm quyền cho từng hoàn cảnh cá nhân."
+  },
+  {
+    "re": "(web co ban hang khong|thuong mai|shop toiyeuislam)",
+    "a": "**toiyeuislam.com** không kinh doanh bán hàng thương mại trên web; toàn bộ bài viết, Audio, sách PDF và công cụ đều phục vụ cộng đồng hoàn toàn miễn phí."
+  },
+  {
+    "re": "(ai nen xem|doi tuong doc gia|nguoi khong theo islam co xem duoc)",
+    "a": "Trang web dành cho **mọi người**: từ người mới bắt đầu tìm hiểu Islam, người mới nhập đạo, phụ huynh/trẻ em (qua *Chương trình giảng dạy đơn giản* và *Game kiến thức*) cho đến Muslim muốn đọc Qur'an, tra Hadith và tính Zakat hằng ngày."
+  },
+
+  {
+    "re": "(lien he qua dau|lien he admin|thong tin lien he|contact|cach lien lac)",
+    "a": "Bạn có thể **liên hệ toiyeuislam.com** qua các kênh chính thức sau:\n- **Email:** toiyeuislam@gmail.com\n- **Messenger:** https://m.me/toiyeuisIam\n- **Facebook:** https://www.facebook.com/toiyeuisIam\n- Hoặc điền trực tiếp **Biểu mẫu liên hệ** (mục *Liên hệ* ở cuối trang web)."
+  },
+  {
+    "re": "(email toiyeuislam|dia chi email|gmail|gui mail cho web)",
+    "a": "Email chính thức của trang web là: **toiyeuislam@gmail.com**. Bạn có thể gửi câu hỏi, góp ý, báo lỗi hoặc đề xuất đóng góp bài viết về địa chỉ này."
+  },
+  {
+    "re": "(facebook|fanpage|\\bfb\\b.*toiyeuislam)",
+    "a": "Trang **Facebook chính thức** của toiyeuislam.com: **https://www.facebook.com/toiyeuisIam**. *(Lưu ý nhỏ: trong đường dẫn trang Liên hệ sử dụng đúng chữ viết hiển thị từ website).*"
+  },
+  {
+    "re": "(messenger|inbox|nhan tin truc tiep|chat voi admin)",
+    "a": "Bạn có thể nhắn tin trực tiếp với ban quản trị qua **Messenger**: **https://m.me/toiyeuisIam**."
+  },
+  {
+    "re": "(bieu mau lien he|form lien he|gui tin nhan tren web)",
+    "a": "Ở phần cuối trang web có mục **Liên hệ** và **Biểu mẫu liên hệ** — bạn chỉ cần nhập **Email**, **Nội dung** rồi bấm **Gửi** để liên hệ trực tiếp mà không cần mở ứng dụng ngoài."
+  },
+  {
+    "re": "(youtube|kenh youtube|tai sao co video|@toiyeuislam)",
+    "a": "Kênh YouTube chính thức là **Tôi Yêu Islam (`@toiyeuislam`)** với hơn **8.170 người đăng ký** và gần **1.000 video** gồm các bài học Islam, nội dung Qur'an, Shorts và Podcast ý nghĩa."
+  },
+  {
+    "re": "(podcast|lien quan den ramadan|kenh nghe)",
+    "a": "Bên cạnh mục **Nghe Audio** ngay trên web, kênh YouTube **Tôi Yêu Islam** còn có danh mục **Podcast** (trong đó có chuỗi *Liên Quan Đến Ramadan*) để bạn nghe khi di chuyển hoặc nghỉ ngơi."
+  },
+  {
+    "re": "(zalo|telegram|tiktok|instagram|whatsapp|so dien thoai|hotline)",
+    "a": "Hiện tại trên trang **Liên hệ** chính thức, **toiyeuislam.com** chỉ công khai **Email (toiyeuislam@gmail.com)**, **Facebook**, **Messenger**, **Biểu mẫu liên hệ** và kênh **YouTube `@toiyeuislam`**. Trang không đăng số điện thoại hotline hay link Zalo/Telegram công khai."
+  },
+  {
+    "re": "(dong gop bai viet|gui bai|cong tac vien|dich bai|tham gia xay dung)",
+    "a": "Trang **Giới thiệu** rất trân trọng sự đóng góp **một bài viết, bản dịch hay góp ý hữu ích** từ quý độc giả. Bạn hãy gửi đề xuất qua **toiyeuislam@gmail.com** hoặc **Messenger** nhé."
+  },
+  {
+    "re": "(bao loi|sai chinh ta|link hong|trang bi loi|loi hien thi)",
+    "a": "Nếu phát hiện lỗi chính tả, câu dịch thiếu sót, link hỏng hoặc lỗi kỹ thuật trên web, rất mong bạn chụp màn hình/gửi đường dẫn bài viết về **toiyeuislam@gmail.com** hoặc qua **Biểu mẫu liên hệ** để trang kịp thời chỉnh sửa."
+  },
+  {
+    "re": "(gop y|de xuat tinh nang|y kien phan hoi)",
+    "a": "Mọi **góp ý** về giao diện, nội dung hay tính năng mới đều rất quý giá với **toiyeuislam.com**. Bạn có thể gửi bất cứ lúc nào qua **Email**, **Messenger** hoặc **Biểu mẫu liên hệ** cuối trang."
+  },
+  {
+    "re": "(copy bai viet|chia se bai viet|dang lai noi dung|trich nguon)",
+    "a": "Mục tiêu của trang là lan tỏa tri thức Islam hữu ích, vì vậy bạn hoàn toàn nên **chia sẻ đường dẫn bài viết** tới người thân và bạn bè. Nếu muốn đăng lại nguyên văn nội dung, hãy giữ nguyên ý nghĩa/dẫn chứng và ghi rõ nguồn **toiyeuislam.com** (hoặc trao đổi trước qua email nếu đăng số lượng lớn)."
+  },
+  {
+    "re": "(muon nhap dao lien he|muon theo islam.*web|tro giup nguoi moi)",
+    "a": "Nếu bạn đang tìm hiểu nghiêm túc hoặc muốn tuyên xưng **Shahadah**, bạn có thể nhắn tin qua **Messenger (`m.me/toiyeuisIam`)** hoặc gửi email tới **toiyeuislam@gmail.com** để được chia sẻ tài liệu nền tảng và gợi ý kết nối cộng đồng/thánh đường gần bạn."
+  },
+  {
+    "re": "(yeu cau xoa bai|khieu nai ban quyen|go bo noi dung)",
+    "a": "Nếu bạn là tác giả/chủ sở hữu cần trao đổi về bản quyền hoặc yêu cầu gỡ/chỉnh sửa một nội dung cụ thể trên web, vui lòng gửi thông tin chi tiết kèm đường dẫn về **toiyeuislam@gmail.com**."
+  },
+  {
+    "re": "(admin tra loi lau|thoi gian phan hoi|chua thay tra loi)",
+    "a": "Vì **toiyeuislam.com** là dự án độc lập phi lợi nhuận, ban quản trị đôi khi không thể phản hồi tức thì mọi tin nhắn. Mong bạn kiên nhẫn thông cảm; với việc cần phản hồi sớm hãy gửi kèm tiêu đề rõ ràng qua **toiyeuislam@gmail.com** hoặc **Messenger**."
+  },
+  {
+    "re": "(nho cau dua|gui loi dua cho admin)",
+    "a": "Bạn luôn có thể chia sẻ tâm tư hoặc nhờ cộng đồng cầu **Du-a** qua hộp thư **Messenger** / **Email** — đồng thời chính bạn cũng hãy trực tiếp cầu xin Allah vì Ngài luôn rất gần với mỗi lời cầu xin (**2:186**)."
+  },
+
+  {
+    "re": "(donate|ung ho|ho tro trang web|support the site|quyen gop|dong gop tien)",
+    "a": "Bạn có thể **ủng hộ / Sadaqah** cho sự duy trì và phát triển của trang tại mục **Hỗ trợ trang web** ở cuối trang (**https://www.toiyeuislam.com/p/toiyeuislam.html**). Mỗi sự đóng góp dù nhỏ bé đều giúp trang tiếp tục lan tỏa tri thức Islam miễn phí."
+  },
+  {
+    "re": "(sadaqah cho trang web|sadaqah jariyah.*donate|dong gop sadaqah)",
+    "a": "Vì **toiyeuislam.com** là website **Sadaqah Jariyah** không quảng cáo, việc bạn chung tay duy trì trang web qua **https://www.toiyeuislam.com/p/toiyeuislam.html** là góp phần đưa lời dạy của Allah và Thiên sứ (ﷺ) đến với nhiều người đọc hơn — cầu xin Allah ban phần thưởng bền vững cho bạn."
+  },
+  {
+    "re": "(ko-?fi|kofi|nen tang donate)",
+    "a": "Trang **Hỗ trợ trang web** (`https://www.toiyeuislam.com/p/toiyeuislam.html`) tích hợp khung ủng hộ qua nền tảng **Ko-fi**, cho phép gửi khoản hỗ trợ trực tiếp thuận tiện và minh bạch."
+  },
+  {
+    "re": "(paypal|pay with card|thanh toan bang the|visa.*donate|mastercard.*donate)",
+    "a": "Trên khung **Ko-fi** tại trang **Hỗ trợ trang web** (`https://www.toiyeuislam.com/p/toiyeuislam.html`), bạn có thể chọn thanh toán bằng **Thẻ ngân hàng quốc tế (Card)** hoặc **PayPal**."
+  },
+  {
+    "re": "(donate hang thang|ung ho dinh ky|monthly support|theo thang)",
+    "a": "Trong khung **Ko-fi** trên trang **Hỗ trợ trang web**, bạn có thể tùy chọn **ủng hộ hàng tháng (*Make it monthly*)** để đồng hành lâu dài cùng các dự án mới của trang (và có thể chủ động dừng bất cứ lúc nào)."
+  },
+  {
+    "re": "(donate mot lan|muc donate toi thieu|bao nhieu tien)",
+    "a": "Bạn có thể chọn **ủng hộ 1 lần (*one-time*)** với số tiền tự nhập tùy khả năng (**không ép buộc**; mức tối thiểu hiển thị trực tiếp trong khung Ko-fi) tại **https://www.toiyeuislam.com/p/toiyeuislam.html**."
+  },
+  {
+    "re": "(chuyen khoan|so tai khoan|ngan hang viet nam|momo|vietcombank|zalopay|qr code)",
+    "a": "Hiện trên trang **Hỗ trợ trang web** công khai hình thức ủng hộ trực tuyến qua **Ko-fi (Thẻ & PayPal)**. Nếu bạn ở Việt Nam muốn hỏi cách chuyển khoản nội địa, hãy chủ động **liên hệ trực tiếp** qua **toiyeuislam@gmail.com** hoặc **Messenger (`m.me/toiyeuisIam`)** — **không chuyển vào bất kỳ số tài khoản lạ nào không được admin xác nhận**."
+  },
+  {
+    "re": "(tien donate dung lam gi|chi phi web|dung vao viec gi)",
+    "a": "Theo thông tin trên trang **Giới thiệu** và **Hỗ trợ trang web**, sự đóng góp của bạn giúp **duy trì chi phí vận hành, cải thiện công cụ/giao diện và phát triển thêm các dự án nội dung Islam tiếng Việt** mà không cần bật quảng cáo thương mại."
+  },
+  {
+    "re": "(khong co tien ung ho|ung ho cach khac|ho tro phi vat chat)",
+    "a": "Bạn hoàn toàn không nhất thiết phải đóng góp tài chính! Trang **Giới thiệu** trân trọng cả **một bài viết, một góp ý, việc chia sẻ bài hay đến người khác, và đặc biệt là một lời Du-a**."
+  },
+  {
+    "re": "(cau dua cho web|ung ho bang dua)",
+    "a": "Lời **Du-a** chân thành của bạn dành cho đội ngũ và bạn đọc **toiyeuislam.com** là món quà vô cùng quý giá — cầu xin Allah chấp nhận mọi nỗ lực, hướng dẫn trái tim tất cả chúng ta đến với chân lý và ban thưởng Thiên Đàng."
+  },
+  {
+    "re": "(chia se web co duoc phuoc|lan toa bai viet)",
+    "a": "Theo tinh thần Hadith xác thực, **ai chỉ dẫn một người khác đến với điều thiện lành thì nhận được phần thưởng tương đương người thực hành điều đó**. Chia sẻ đường dẫn **toiyeuislam.com** tới người cần tìm hiểu là cách hỗ trợ cực kỳ thiết thực."
+  },
+  {
+    "re": "(co nhan zakat khong|chuyen zakat cho web|zakat cho toiyeuislam)",
+    "a": "**Zakat** là khoản bắt buộc chỉ được trao đúng cho **8 nhóm đối tượng** nêu trong **9:60**. Vì vậy, sự ủng hộ cho hoạt động vận hành website được tính là **Sadaqah / Sadaqah Jariyah** — không tự ý chuyển thay nghĩa vụ *Zakat* nếu chưa hỏi trực tiếp admin hoặc học giả uy tín."
+  },
+  {
+    "re": "(donate co an toan khong|bao mat ko-?fi|lua dao donate)",
+    "a": "Hãy **chỉ truy cập đúng tên miền chính thức `https://www.toiyeuislam.com/p/toiyeuislam.html`** để ủng hộ qua **Ko-fi (Card/PayPal)**. Không bấm vào link rút gọn hay tin nhắn mạo danh yêu cầu đóng tiền ở bên ngoài."
+  },
+  {
+    "re": "(loi nhan khi donate|private message ko-?fi|gui ten khi ung ho)",
+    "a": "Trên khung **Ko-fi**, bạn có thể đính kèm **tên** (tối đa 50 ký tự) hoặc **lời nhắn riêng tư (*Private message*)** gửi trực tiếp đến người quản trị trang web (tất nhiên vẫn có thể giữ kín đáo để thực hành *Sadaqah* bí mật)."
+  },
+
+  {
+    "re": "(dang ky email|nhan bai viet moi|cap nhat qua email|ban tin email)",
+    "a": "Ở cuối mỗi trang trên **toiyeuislam.com** có ô **\"CẬP NHẬT QUA EMAIL\"** — bạn chỉ cần nhập email rồi bấm **ĐĂNG KÝ** để nhận bài viết hữu ích và cập nhật mới nhất qua email."
+  },
+  {
+    "re": "(mon qua tinh than|xac nhan email|email dang ky)",
+    "a": "Sau khi bấm **ĐĂNG KÝ** nhận cập nhật qua email, bạn hãy **mở hộp thư và nhấn vào link xác nhận** (kiểm tra cả mục *Quảng cáo/Spam* nếu chưa thấy) để hoàn tất và nhận **1 món quà tinh thần nho nhỏ** từ trang."
+  },
+  {
+    "re": "(huy dang ky email|unsubscribe|khong muon nhan mail)",
+    "a": "Nếu không muốn tiếp tục nhận email cập nhật, bạn có thể nhấn liên kết hủy đăng ký ở cuối bản tin email hoặc gửi yêu cầu tới **toiyeuislam@gmail.com**."
+  },
+  {
+    "re": "(phong to chu|thu nho chu|co chu|a\\+|a-|t\\+|t-)",
+    "a": "Trên các bài viết dài của **toiyeuislam.com** có sẵn nút chỉnh cỡ chữ (**`A+` / `A-` / `T+` / `T-`**) giúp tăng giảm kích thước chữ thoải mái; riêng trang **Tra cứu Quran** còn có nút riêng cho chữ Ả Rập và tiếng Việt (**`Ar+` / `Ar-` / `Vi+` / `Vi-`**)."
+  },
+  {
+    "re": "(bai viet ngau nhien|kham pha ngau nhien)",
+    "a": "Ở thanh bên của web có mục **\"Bài Viết Ngẫu Nhiên\"** — nơi gợi ý các bài học bất ngờ (như *chương Qur'an, chuyện các vị Nabi, chủ đề đạo đức, câu Du-a*) giúp bạn học thêm điều mới mỗi lần ghé thăm."
+  },
+  {
+    "re": "(danh cho ban|goi y doc)",
+    "a": "Mục **\"Dành Cho Bạn\"** trên thanh bên tự động đề xuất các nội dung ngắn gọn dễ áp dụng hàng ngày như thuật ngữ Islam (*Tawhid, Shirk, Riya', Sihr*), lời Du-a và các Hadith chọn lọc."
+  },
+
+  {
+    "re": "(quranonline|trang doc quran|doc kinh quran tren web)",
+    "a": "Bạn có thể đọc Thiên Kinh Qur'an đầy đủ 114 chương kèm bản dịch tiếng Việt tại: **https://www.toiyeuislam.com/p/quranonline.html** — hoặc gõ trực tiếp số câu (ví dụ **`2:255`**) ngay trong khung trợ lý này để mở nhanh tới đúng câu Kinh!"
+  },
+  {
+    "re": "(ban dich quran tren web|tu cong thu|rwwad|viet ngu)",
+    "a": "Trong mục **NỔI BẬT** và **QURAN**, web cung cấp cả **bản dịch Nội dung tiếng Việt của Qur'an (Rwwad)** lẫn **bản dịch Qur'an Việt ngữ (Từ Công Thu)** để người đọc thuận tiện tham khảo và đối chiếu."
+  },
+  {
+    "re": "(tra cuu quran|tim tu trong quran|search quran tren web)",
+    "a": "Mục **\"Tra cứu Quran\"** (nằm trong danh mục *QUAN TRỌNG*) cho phép bạn **gõ từ khóa hoặc cụm câu muốn tìm** trong Thiên Kinh Qur'an, xem song song chữ Ả Rập – tiếng Việt và điều chỉnh cỡ chữ **`Ar+`/`Ar-`/`Vi+`/`Vi-`**."
+  },
+  {
+    "re": "(nghe toan bo kinh quran|audio quran tren web|nghe tung chuong)",
+    "a": "Trong phần **QUAN TRỌNG** có mục **\"Nghe Toàn bộ Kinh Quran\"** giúp bạn mở nghe tụng niệm Thiên Kinh Qur'an xuyên suốt 114 chương để ôn nhớ và tĩnh tâm mỗi ngày."
+  },
+  {
+    "re": "(tafsir tren web|phan tich ngan gon|giai nghia tung chuong)",
+    "a": "Trên thanh menu **TAFSIR** có chuỗi **\"Phân tích ngắn gọn về Qur'an\"** theo từng chương (như Al-Fatihah, Al-Nisa', Yusuf, Al-Qamar, Ad-Dukhan, At-Talaq…) giúp người đọc nắm nhanh ý chính trước khi đi sâu vào từng câu."
+  },
+  {
+    "re": "(thong tin tu quran|quran noi ve|chu de trong quran)",
+    "a": "Mục **\"Thông tin từ Quran\"** tổng hợp các câu Kinh **hệ thống theo từng chủ đề thực tế**: *Thiên đàng, Hỏa ngục, Điều vô hình, Rượu, Halal/Haram, Hijab, Giê-su, Sức khỏe, Động vật, Gia đình, Công bằng, Niềm hy vọng, Hạnh phúc, Jinn, Âm nhạc, Lừa dối, Kiêu ngạo…*"
+  },
+  {
+    "re": "(15 cau kinh sajdah|vi tri sajdah.*web)",
+    "a": "Trong mục **NỔI BẬT** có chuyên mục **\"15 Câu kinh Sajdah trong Quran\"** liệt kê đầy đủ các vị trí *Sajdah at-Tilawah* để bạn tiện theo dõi khi đọc Thiên Kinh Qur'an."
+  },
+  {
+    "re": "(loi du-?a trong quran|dua rabbana tren web)",
+    "a": "Mục **NỔI BẬT** tổng hợp sẵn chuyên trang **\"Lời Du-a trong Quran\"** để bạn dễ dàng tra cứu, học thuộc và cầu xin bằng chính những lời cầu nguyện Allah đã dạy trong Thiên Kinh."
+  },
+  {
+    "re": "(dai danh cua allah|99 ten.*web|ghi nho 99 ten)",
+    "a": "Bạn có thể xem danh sách trong mục **\"Đại danh của Allah\"** (phần *NỔI BẬT*) và rèn luyện trí nhớ tại mục **\"Ghi nhớ 99 Đại danh của Allah\"** trong phần **iMuslim**."
+  },
+  {
+    "re": "(cau chuyen cac vi nabi|truyen nabi tren web)",
+    "a": "Trong phần **QUAN TRỌNG** có mục **\"Câu chuyện các vị Nabi\"** kể lại rõ ràng cuộc đời và bài học từ các Thiên sứ/Nabi như *Nabi Nuh, Yusuf, Musa, Ayyub, Ya'qub, Yahya, Dhul-Kifl, Al-Yasa, Ilyas…* cùng câu chuyện bà Maryam."
+  },
+  {
+    "re": "(cach go tra cau|huong dan tra quran|tra nhieu cau)",
+    "a": "Trong khung trợ lý này, bạn có thể gõ thẳng **`2:255`** để xem 1 câu, **`2:30-39`** để xem một đoạn câu, và bấm nút **Đọc Quran** để mở đúng vị trí đó trên `quranonline.html`."
+  },
+  {
+    "re": "(xem chuong ngan|go chuong|huong dan doc surah)",
+    "a": "Chỉ cần gõ **`chương 112`** hoặc **`surah 103`** trong ô tìm kiếm của trợ lý để xem bản dịch ngay, sau đó bấm **Xem thêm** hoặc mở thẳng trên trang Qur'an online."
+  },
+
+  {
+    "re": "(thu vien hadith|muc hadith|hadith tren web)",
+    "a": "Thanh menu **HADITH** dẫn tới **Thư Viện Hadith** trên toiyeuislam.com, nơi lưu trữ các lời dạy xác thực kèm phần giải thích và bài học ứng dụng thực tế."
+  },
+  {
+    "re": "(hoc hadith moi ngay|hadith moi ngay)",
+    "a": "Trên trang chủ có mục **\"HỌC HADITH MỖI NGÀY\"** hiển thị ngẫu nhiên một Hadith *Sahih* kèm **Giải thích, Bài học rút ra** và nút **Xem thêm hadith** để duy trì thói quen học ngắn mỗi ngày."
+  },
+  {
+    "re": "(40 hadith qudsi|riyaadh al-?saaliheen|riyad as-?salihin)",
+    "a": "Bên cạnh các Hadith đơn lẻ, **toiyeuislam.com** có đăng các chuyên đề nổi tiếng như **40 Hadith Qudsi** và các chương trong bộ **Riyaadh Al-Saaliheen** (giới thiệu sơ lược, phép cư xử, lời tụng niệm, khiêm nhường, hiếu khách…)."
+  },
+  {
+    "re": "(chi tiet hadith|xem giai thich hadith)",
+    "a": "Khi tra cứu Hadith bằng trợ lý, bạn bấm **\"Xem chi tiết & giải thích →\"** để mở trang **`chi-tiet-ve-hadith.html`** của toiyeuislam.com đọc đầy đủ văn bản, mức độ xác thực và chú giải."
+  },
+  {
+    "re": "(chuong trinh giang day don gian|giao trinh islam|giao trinh co ban)",
+    "a": "**\"Chương trình giảng dạy đơn giản\"** (nằm ở mục *Những điều hữu ích*) là bộ giáo trình ngắn gọn, dễ hiểu dành cho **trẻ em, người mới theo Islam và mọi lứa tuổi** muốn học hệ thống từ gốc."
+  },
+  {
+    "re": "(9 phan chuong trinh|noi dung giao trinh|lo trinh chuong trinh)",
+    "a": "**Chương trình giảng dạy đơn giản** gồm **9 phần**: *(1) Tín Ngưỡng, (2) Giáo Luật Thực hành, (3) Tiểu Sử Nabi, (4) Tafsir Qur'an, (5) Hadith, (6) Phép Cư Xử Theo Islam, (7) Đạo Đức, (8) Cầu Xin & Tụng Niệm, và (9) Các Loại Kiến Thức Khác*."
+  },
+  {
+    "re": "(tu sach islam|book html|sach pdf|tai sach)",
+    "a": "Mục **SÁCH** (**Tủ Sách Islam**: **https://www.toiyeuislam.com/p/book.html**) tập hợp các đầu sách Islam tiếng Việt giá trị và cho phép **mở đọc PDF trực tiếp ngay trên trình duyệt**."
+  },
+  {
+    "re": "(xem sach bi loi|khong mo duoc pdf|doc pdf tren web)",
+    "a": "Khi xem sách/bài PDF ngay trên web, nếu trình duyệt tải chậm do file dung lượng lớn hoặc mạng yếu, bạn hãy đợi vài giây, tải lại trang hoặc thử mở bằng trình duyệt Chrome/Safari phiên bản mới."
+  },
+  {
+    "re": "(co nhung sach nao|kitab tawhid|sach phu nu|giao ly phu nu)",
+    "a": "Một số đầu sách tiêu biểu trong **Tủ Sách Islam**: *Kitab Tawhid, Hisnul Muslim, Các nền tảng của Islam, Muhammad – Thiên sứ của Allah là ai?, Giải thích các nền tảng đức tin Iman, Điều kiện & nền tảng Salah, Giáo lý dành riêng cho phụ nữ có đức tin, Lá thư về sự tự nhiên của phụ nữ, Trong những đạo đức Islam…*"
+  },
+  {
+    "re": "(tu dien islam|thuat ngu islam|tra tu vung)",
+    "a": "Mục **\"Từ điển Islam\"** (nằm trong *Những điều hữu ích*) giải nghĩa rõ ràng các thuật ngữ tiếng Ả Rập hay gặp như *Tawhid, Shirk, Riya', Sihr, Ghaib, Ulama', Fit-rah, Jinn, Tasbih, Cầu Sirat, Islam…*"
+  },
+  {
+    "re": "(hisnul muslim|kho dua tren web|muc du-?a)",
+    "a": "Menu **DU-A** và mục **\"Hisnul Muslim\"** (*Pháo đài của người Muslim*) tập hợp đầy đủ lời cầu xin/tụng niệm hằng ngày: *sáng chiều, trước khi ngủ, tỉnh giấc nửa đêm, vào/ra nhà vệ sinh, mặc áo mới, lên xe/máy bay, mặc Ehrom Hajj/Umrah, thăm/đưa người mất vào mộ…*"
+  },
+  {
+    "re": "(nguoi moi bat dau o dau|lo trinh hoc tren web|hoc islam tu dau)",
+    "a": "Nếu bạn mới bắt đầu trên **toiyeuislam.com**, gợi ý đi theo 4 bước nhẹ nhàng: (1) đọc bài **Giới thiệu về Islam** & **Chương trình giảng dạy đơn giản**, (2) xem **Từ điển Islam**, (3) đọc **chương 1** và **chương 112** trên trang Qur'an online, (4) duy trì **Học Hadith mỗi ngày** và **Hisnul Muslim**."
+  },
+
+  {
+    "re": "(gio hanh le salah.*web|xem gio cau nguyen.*web|bang gio salah)",
+    "a": "Trên thanh bên của **toiyeuislam.com** có bảng **\"Giờ hành lễ Salah\"** tự động hiển thị đủ **Fajr, Sunrise, Dhuhr, Asr, Maghrib, Isha và Tahajjud** cùng đồng hồ hiện tại và ngày **lịch Hijri** tương ứng."
+  },
+  {
+    "re": "(doi thanh pho|vi tri hien tai|gio salah tinh thanh|khong dung gio salah)",
+    "a": "Trong bảng **Giờ hành lễ Salah**, bạn chỉ cần **nhấp vào tên thành phố** (mặc định nếu ghi *Không rõ*), sau đó **nhập tên thành phố** hoặc bấm **\"Dùng vị trí hiện tại\"**. Ngoài ra còn có liên kết **\"Giờ Salah tại các tỉnh thành\"** ở ngay phía dưới."
+  },
+  {
+    "re": "(lich hijri tren web|gio tahajjud|sunrise)",
+    "a": "Ngay trong khung **Giờ hành lễ Salah**, web hiển thị đồng thời **ngày dương lịch, ngày/tháng/năm âm lịch Hijri**, giờ **Sunrise** (mặt trời mọc — hết giờ Fajr) và giờ gợi ý **Tahajjud**."
+  },
+  {
+    "re": "(dem nguoc ramadan|con bao nhieu ngay den ramadan)",
+    "a": "Khi gần tới tháng chay, thanh thông báo đầu trang của **toiyeuislam.com** hiển thị dòng **đếm ngược số ngày còn lại đến tháng Ramadan** để cộng đồng kịp chuẩn bị tâm thế và kế hoạch thờ phượng."
+  },
+  {
+    "re": "(cong cu dem tasbih|tasbih online|bam dem tasbih|phim cach)",
+    "a": "Mục **\"Công Cụ Đếm Tasbih\"** (phần *QUAN TRỌNG*) giúp bạn tụng niệm tiện lợi trên cả điện thoại lẫn máy tính: chỉ cần **chạm vào nút BẤM ĐỂ ĐẾM** hoặc nhấn **Phím CÁCH (*Space*)** trên bàn phím."
+  },
+  {
+    "re": "(luu tien trinh tasbih|dat lai tasbih|reset tasbih)",
+    "a": "**Công Cụ Đếm Tasbih** tự động **lưu tiến trình** trên trình duyệt để không mất số khi lỡ tải lại trang; khi muốn đếm vòng mới bạn nhấn nút **\"ĐẶT LẠI\"**."
+  },
+  {
+    "re": "(tinh zakat tai san|cong cu tinh zakat|may tinh zakat)",
+    "a": "Menu **ZAKAT** và mục **\"Tính Zakat tài sản\"** hỗ trợ bạn **ước tính nhanh nghĩa vụ Zakat** dựa trên tài sản tích lũy và đối chiếu cùng bài học **8 loại người được hưởng Zakat**."
+  },
+  {
+    "re": "(cach goi azan|iqamah tren web|muc azan)",
+    "a": "Menu **AZAN** và mục **\"Cách gọi Azan và Iqamah\"** hướng dẫn cụ thể lời xướng, ý nghĩa và cách thức gọi lễ cầu nguyện theo đúng Sunnah."
+  },
+  {
+    "re": "(chon ten muslim nam|ten be trai muslim)",
+    "a": "Mục **\"Chọn Tên cho Muslim Nam\"** (nằm trong *Chọn tên muslim Nam-Nữ*) phân loại tên theo bảng chữ cái **A–Z** kèm **chữ Ả Rập, cách phát âm và ý nghĩa tiếng Việt/Anh** — chỉ cần nhấp vào tên để sao chép nhanh."
+  },
+  {
+    "re": "(chon ten muslim nu|ten be gai muslim|sao chep ten)",
+    "a": "Mục **\"Chọn Tên cho Muslim Nữ\"** liệt kê hàng trăm tên đẹp kèm **chữ Ả Rập và ý nghĩa** (như *Abida, Aishah, Afifa, Adila, Afiya…*); bạn nhấp vào chữ cái đầu để đi nhanh và **nhấp vào tên muốn chọn để sao chép**."
+  },
+  {
+    "re": "(truc tiep makkah|truc tiep madinah|livestream kabah|muc truc tiep)",
+    "a": "Menu **TRỰC TIẾP** (*\"Trực tiếp makkah, madinah\"*) cho phép bạn xem trực tuyến hình ảnh và âm thanh từ **Masjid al-Haram (Makkah)** và **Masjid an-Nabawi (Madinah)** ngay trên web để nuôi dưỡng tình yêu với Hai Thánh địa."
+  },
+  {
+    "re": "(nghe audio|muc audio|thuyet phap audio)",
+    "a": "Menu **AUDIO** (**Nghe Audio**) tổng hợp các bản ghi âm ngắn gọn, dễ nghe về đời sống và đức tin như *Lời khuyên ngắn sâu sắc, Tri thức món quà thiêng liêng, Cách đối mặt với sự thù địch, Gian truân là ân điển…*"
+  },
+  {
+    "re": "(muc video|xem video tren web)",
+    "a": "Mục **VIDEO** kết nối các bài học trực quan từ kênh YouTube **Tôi Yêu Islam (`@toiyeuislam`)**, thuận tiện cho ai thích học qua hình ảnh và nghe giảng."
+  },
+  {
+    "re": "(imuslim|game kien thuc|game o chu ramadan|game nabi)",
+    "a": "Menu **iMUSLIM** (*Tiện ích và giải trí*) quy tụ mục **Ghi nhớ 99 Đại danh của Allah** và các **Game kiến thức** vui nhộn: *Game ô chữ Ramadan, Game Nabi Adam, Game Nabi Yusuf, Game Nabi Musa, Game Nabi Nuh…* — rất hợp cho gia đình và trẻ nhỏ vừa học vừa chơi."
+  },
+
+  {
+    "re": "(tro ly toiyeuislam|nut hoi cham|mo rong toan man hinh|phong to khung chat)",
+    "a": "Nút **`?`** ở góc dưới bên trái màn hình mở **Trợ lý toiyeuislam.com**. Bạn có thể bấm nút **\"Mở rộng\"** ở góc trên khung chat để đọc kết quả toàn màn hình thoáng mắt như một bài viết (nhấn `Esc` hoặc **\"Thu nhỏ\"** để quay lại)."
+  },
+  {
+    "re": "(menu chinh|cac chuyen muc web|danh muc tren web)",
+    "a": "Thanh menu chính của **toiyeuislam.com** gồm: **HOME • QURAN • TAFSIR • HADITH • BÀI VIẾT • AUDIO • VIDEO • SÁCH • DU-A • AZAN • TRỰC TIẾP • ZAKAT • iMUSLIM**, cùng các trang cuối trang: **Giới thiệu • Liên hệ • Hỗ trợ trang web**."
+  },
+  {
+    "re": "(tro ly lay du lieu tu dau|nguon api|tai sao tra duoc quran)",
+    "a": "Trợ lý tra cứu **kết hợp 4 nguồn**: (1) kho hỏi đáp cơ bản *tracuuislam*, (2) bản dịch **Qur'an tiếng Việt (`vietnamese_rwwad`)** từ API *quranenc.com* & tìm kiếm *quran.com*, (3) **Hadith xác thực tiếng Việt** từ *hadeethenc.com*, và (4) bài viết trực tiếp từ **toiyeuislam.com**."
+  },
+  {
+    "re": "(khong the tai bai viet|loi mang|khong load duoc|tai cham)",
+    "a": "Nếu gặp thông báo *\"Không thể tải bài viết, vui lòng quay lại sau!\"* hoặc trợ lý quay lâu, thường do **mạng chập chờn hoặc API bên thứ ba tạm quá tải**. Bạn hãy chờ vài giây rồi thử tải lại trang (F5)."
+  },
+  {
+    "re": "(tim kiem tren web|khong tim thay bai viet)",
+    "a": "Nếu gõ cả câu dài không thấy bài viết, hãy **rút gọn lại thành 1–2 từ khóa chính** (ví dụ gõ *\"wudu\"*, *\"cha mẹ\"*, *\"ý định\"*, *\"salah\"*) để trợ lý quét bài viết trên **toiyeuislam.com**, Hadith và câu Qur'an chính xác hơn."
+  },
+  {
+    "re": "(co app khong|ung dung dien thoai|tai app toiyeuislam)",
+    "a": "Hiện tại **toiyeuislam.com** hoạt động trực tiếp trên **nền tảng web** (tương thích tốt với trình duyệt điện thoại, máy tính bảng và máy tính) chứ chưa công bố ứng dụng riêng trên App Store hay Google Play."
+  },
+  {
+    "re": "(luu trang web|them vao man hinh chinh|shortcut)",
+    "a": "Để mở **toiyeuislam.com** nhanh như một ứng dụng trên điện thoại: mở web bằng **Safari (iPhone)** hoặc **Chrome (Android)** → bấm nút **Chia sẻ / Menu (⋮)** → chọn **\"Thêm vào màn hình chính\"** (*Add to Home Screen*)."
+  },
+  {
+    "re": "(che do ban dem|dark mode|moi mat khi doc)",
+    "a": "Để đọc ban đêm dễ chịu hơn, bạn có thể giảm độ sáng màn hình, bật chế độ *Night Shift / Đèn ngủ* của thiết bị, và dùng nút tăng cỡ chữ **`A+` / `T+`** sẵn có trên bài viết của **toiyeuislam.com**."
+  },
+  {
+    "re": "(phat hien sai sot|sua loi dich|bao cao hadith)",
+    "a": "Tri thức Islam cần độ chính xác cao. Nếu bạn phát hiện **nhầm số câu Kinh, lỗi chính tả hoặc nội dung chưa chuẩn xác**, xin hãy nhắn ngay qua **toiyeuislam@gmail.com** hoặc **Messenger (`m.me/toiyeuisIam`)** — ban quản trị vô cùng cảm kích."
+  },
+  {
+    "re": "(gioi thieu web cho ban be|nguoi khong theo islam xem web)",
+    "a": "Khi giới thiệu **toiyeuislam.com** cho bạn bè mới tìm hiểu, bạn có thể gửi trước các mục dễ tiếp cận nhất: bài **\"Giới thiệu về Islam\"**, **\"Câu chuyện các vị Nabi\"**, **\"Nghe Audio\"** hoặc **\"Đọc Qur'an online\"**."
+  },
+  {
+    "re": "(bai viet cho nguoi moi|gioi thieu islam tren web)",
+    "a": "Trên **toiyeuislam.com** có bài **\"Giới thiệu về Islam (đạo hồi)\"** giải thích Islam là tôn giáo của *sự dễ dàng, bình an, công bằng, lòng thương xót và tự do tín ngưỡng* kèm trích dẫn rõ ràng từ Qur'an và Hadith."
+  },
+  {
+    "re": "(bao mat thong tin|quyen rieng tu|cookie|vi tri cua toi)",
+    "a": "Khi bạn bấm **\"Dùng vị trí hiện tại\"** ở mục *Giờ hành lễ Salah*, trình duyệt chỉ dùng tọa độ đó để **tính giờ cầu nguyện tại nơi bạn ở**; tiến trình **Công Cụ Đếm Tasbih** cũng chỉ lưu cục bộ trên máy của bạn."
+  },
+  {
+    "re": "(copyright|ban quyen toiyeuislam|chu so huu)",
+    "a": "Chân trang hiển thị **Copyright © 2026 toiyeuislam**. Các nguồn kinh điển, bản dịch Qur'an và Hadith đều được dẫn nguồn/tôn trọng tác giả nhằm mục đích học tập *Sadaqah Jariyah* phi lợi nhuận."
+  },
+  {
+    "re": "(loi chuc|cam on toiyeuislam|ameen|dong hanh)",
+    "a": "Chân thành cảm ơn bạn đã ghé thăm và đồng hành cùng **toiyeuislam.com**! *Cầu xin Allah chấp nhận mọi nỗ lực của tất cả chúng ta, hướng dẫn trái tim chúng ta đến với sự thật, và ban thưởng Thiên Đàng – nơi của sự an yên và hạnh phúc vĩnh hằng. Ameen!*"
+  },
+  
   {
     "re": "(sujud shukr|sajdah shukr|phu phuc ta on|cui ta on)",
     "a": "**Sujud ash-Shukr** là phủ phục 1 lần để tạ ơn Allah khi nhận tin vui lớn hoặc thoát khỏi một tai họa. Theo đa số học giả (IslamQA), nghi thức này là *Sunnah*: hướng Qiblah (nếu được), hô *\"Allahu Akbar\"*, phủ phục đọc *\"Subhana Rabbiyal-A'la\"* và lời ca ngợi/tạ ơn Allah, rồi ngẩng dậy (không cần Tashahhud hay Salam). Đa số học giả không bắt buộc phải có wudu khi làm ngoài Salah."
