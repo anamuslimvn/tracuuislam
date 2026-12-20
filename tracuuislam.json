@@ -1,0 +1,320 @@
+[
+  {
+    "solo": true,
+    "re": "^(assalamu\\s*alaikum|as-?salamu|salam(\\s*alaikum)?|xin\\s*chao|chao(\\s*ban|\\s*admin|\\s*ad)?|hello|hi)[\\s!.?]*$",
+    "a": "Wa Alaikumussalam wa Rahmatullahi wa Barakatuh! Bạn có thể nhập số câu Qur'an (ví dụ: **2:255**), hỏi nhanh một chủ đề (ví dụ: **Islam là gì?**, **cách wudu**, **Laylatul Qadr**) hoặc đặt câu hỏi bằng văn bản để mình và AI hỗ trợ tìm hiểu."
+  },
+  {
+    "solo": true,
+    "re": "^(cam on(\\s+(ban|admin|ad|nhieu|rat nhieu))?|thanks?(\\s+you)?|shukran|jazak\\w*(\\s+khayr\\w*)?)[\\s!.?]*$",
+    "a": "Wa iyyakum! Nếu bạn cần tra cứu thêm câu Qur'an, Hadith hoặc bài viết trên toiyeuislam.com, cứ nhập nhé."
+  },
+  {
+    "solo": true,
+    "re": "^(ban la ai|ban lam duoc gi|huong dan su dung|help)[\\s!.?]*$",
+    "a": "Mình là trợ lý tra cứu của **toiyeuislam.com**. Mình giúp:\n- Tra cứu câu Qur'an (ví dụ: **2:255**, **2:30-39**) và dẫn thẳng tới trang đọc Qur'an online\n- Xem chương ngắn (ví dụ: **chương 112**)\n- Giải đáp nhanh kiến thức Islam cơ bản & trả lời bằng AI (chỉ văn bản, không tạo ảnh/video)\n- Tìm Hadith xác thực & bài viết trên web."
+  },
+  {
+    "re": "(islam la gi|hoi giao la gi|dao hoi la gi)",
+    "a": "**Islam** có nghĩa là quy phục và bình an trước Allah — Đấng Tạo Hóa Duy Nhất. Người theo đạo Islam gọi là **Muslim**, tin rằng Allah không có đối tác và Nabi Muhammad (ﷺ) là Sứ giả cuối cùng của Ngài."
+  },
+  {
+    "re": "(muslim la ai|muslim la gi|nguoi hoi giao)",
+    "a": "**Muslim** là người quy phục ý muốn của Allah một cách chân thành, tuyên xưng không có Thượng Đế nào xứng đáng được thờ phượng ngoài Allah và Muhammad (ﷺ) là Sứ giả của Allah."
+  },
+  {
+    "re": "(allah la ai|\\btawhid\\b|doc than)",
+    "a": "**Allah** là danh xưng tiếng Ả Rập chỉ Đấng Tạo Hóa Duy Nhất — Đấng sinh thành, duy trì và cai quản toàn vũ trụ. Trọng tâm của Islam là **Tawhid** (độc thần tuyệt đối): chỉ thờ phượng mình Allah, không đặt bất kỳ đối tác nào ngang hàng với Ngài. Bạn có thể đọc **chương 112** để hiểu rõ hơn."
+  },
+  {
+    "re": "(99 ten|chin muoi chin ten|asma.?ul.?husna|ten cua allah)",
+    "a": "**Asma ul-Husna** là 99 Tên đẹp đẽ của Allah, mô tả các thuộc tính của Ngài như **Ar-Rahman** (Đấng Rất mực Nhân từ), **Ar-Rahim** (Đấng Rất mực Khoan dung), **Al-Ghaffar** (Đấng Hằng Tha thứ), **Al-Khaliq** (Đấng Tạo Hóa)… Qur'an dạy hãy cầu xin Allah bằng các Tên ấy (**7:180**)."
+  },
+  {
+    "re": "(thuong de co that khong|tai sao tin allah|chung minh allah)",
+    "a": "Qur'an thường mời gọi con người **suy ngẫm về thiên nhiên và chính bản thân mình** để nhận ra Đấng Tạo Hóa — ví dụ trong **3:190** và **51:20-21**. Với Muslim, đức tin vừa đến từ lý trí quan sát vừa từ sự mặc khải. Nếu bạn đang tìm hiểu nghiêm túc, hãy đọc các bài viết trên toiyeuislam.com hoặc trao đổi với người hiểu biết."
+  },
+  {
+    "re": "(muhammad la ai|nabi muhammad|su gia muhammad)",
+    "a": "**Nabi Muhammad (ﷺ)** là Sứ giả và Nabi cuối cùng mà Allah phái đến toàn thể nhân loại, tiếp nhận Kinh Qur'an làm sự hướng dẫn cuối cùng. Ngài sinh tại Makkah và là tấm gương đạo đức, lòng thương xót và công bằng cho Muslim noi theo."
+  },
+  {
+    "re": "(co tho muhammad|tho nabi|tho cung muhammad|muslim tho muhammad)",
+    "a": "**Không.** Muslim chỉ thờ phượng Allah. Nabi Muhammad (ﷺ) là **tôi tớ và Sứ giả** của Allah — con người được tôn kính và noi theo, nhưng không phải đối tượng thờ phượng. Câu Shahadah nói rõ điều này: \"Muhammad là *tôi tớ* và Sứ giả của Allah\"."
+  },
+  {
+    "re": "(so nabi|bao nhieu nabi|25 nabi|cac nabi|ten cac nabi|danh sach nabi)",
+    "a": "Qur'an nêu tên **25** vị Nabi/Sứ giả, trong đó có **Adam, Nuh, Ibrahim, Musa, Isa** và **Muhammad (ﷺ)**. Tổng số các vị Allah đã phái đến các dân tộc thì chỉ Allah biết (**4:164**). Muslim tin vào tất cả các Nabi, không phân biệt."
+  },
+  {
+    "re": "\\b(nabi |ngai )?adam\\b",
+    "a": "**Nabi Adam** là con người đầu tiên và cũng là Nabi đầu tiên. Qur'an kể rằng Allah tạo Adam từ đất, ra lệnh các Thiên thần quỳ phục, rồi Adam cùng vợ sống ở Jannah trước khi xuống trần gian. Adam sám hối và được Allah tha thứ (xem **2:30-39**) — vì vậy Islam không có khái niệm \"tội tổ tông\"."
+  },
+  {
+    "re": "(\\bisa\\b|giesu|jesus|chua gie|\\bgie su\\b|\\bmaryam\\b)",
+    "a": "**Isa (Giê-su)** là một Sứ giả vĩ đại của Allah, được Muslim kính trọng. Qur'an kể Ngài được sinh ra bằng phép màu của Allah từ bà **Maryam** (Surah **19**). Muslim tin Ngài là Nabi chứ không phải Thượng Đế hay con của Thượng Đế (**5:75**, **112:3**) và tin Ngài sẽ trở lại trước Ngày Tận thế."
+  },
+  {
+    "re": "(kinh torah|tawrah|injil|\\bzabur\\b|kinh sach|cac kinh)",
+    "a": "Muslim tin Allah đã ban các Kinh sách cho các Sứ giả: **Tawrah** (cho Musa), **Zabur** (cho Dawud), **Injil** (cho Isa) và **Qur'an** (cho Muhammad ﷺ). Muslim tin Qur'an là Kinh sách cuối cùng, được Allah gìn giữ nguyên vẹn (**15:9**)."
+  },
+  {
+    "re": "(thien than|malaikah|angel|jibril|gabriel|mikail|israfil)",
+    "a": "**Thiên thần (Malaikah)** được tạo từ ánh sáng, luôn vâng lệnh Allah. Một số vị tiêu biểu: **Jibril** (mang mặc khải đến các Nabi), **Mikail** (phụ trách mưa và sự nuôi dưỡng), **Israfil** (thổi Kèn báo Ngày Tận thế), cùng các Thiên thần ghi chép việc làm của mỗi người."
+  },
+  {
+    "re": "(shaytan|satan|iblis|ma quy|quy du|\\bjinn\\b)",
+    "a": "**Jinn** là loài được tạo từ lửa không khói, có ý chí tự do như con người. **Iblis** (Shaytan) là một jinn đã từ chối quỳ phục Adam vì kiêu ngạo, rồi thề dẫn con người đi lạc. Qur'an dạy hãy tìm nơi nương tựa nơi Allah: **\"A'udhu billahi minash-shaytanir-rajim\"** (Tôi xin nương tựa Allah khỏi Shaytan bị khai trừ)."
+  },
+  {
+    "re": "(sau khi chet|barzakh|nam mo|hoi mo|cuoc song sau cai chet)",
+    "a": "Theo Islam, sau khi chết, linh hồn bước vào **Barzakh** — cõi trung gian giữa cái chết và Ngày Phục sinh. Sau đó là **Yawm al-Qiyamah** (Ngày Phục sinh và Phán xét), khi mọi người được hồi sinh để xét theo đức tin và việc làm của mình."
+  },
+  {
+    "re": "(ngay tan the|ngay phan xet|qiyamah|phuc sinh|ngay cuoi cung)",
+    "a": "**Yawm al-Qiyamah (Ngày Phán xét)** là ngày toàn thể nhân loại được phục sinh để Allah xét xử công bằng. Mỗi người sẽ nhận sổ ghi việc làm của mình; không ai bị đối xử bất công dù chỉ bằng một hạt bụi (**99:7-8**). Kết quả là **Jannah** hoặc **Jahannam** theo đức tin, việc làm và sự thương xót của Allah."
+  },
+  {
+    "re": "(quran la gi|kinh quran|al-?quran la)",
+    "a": "**Qur'an** là Lời mặc khải trực tiếp của Allah gửi xuống Nabi Muhammad (ﷺ) qua Thiên thần Jibril, gồm **114 chương (Surah)**. Đây là nguồn hướng dẫn tối thượng về đức tin, thờ phượng, đạo đức và lối sống trong Islam. Bạn có thể đọc từ đầu tại **chương 1**."
+  },
+  {
+    "re": "(bao nhieu surah|bao nhieu chuong|bao nhieu cau|bao nhieu juz|30 juz|6236)",
+    "a": "Qur'an gồm **114 chương (Surah)**, chia thành **30 phần (Juz')** để tiện đọc mỗi ngày trong tháng, với khoảng **6.236 câu** (số câu có thể khác đôi chút tùy cách đếm). Chương dài nhất là **Al-Baqarah** (chương **2**, 286 câu), ngắn nhất là **Al-Kawthar** (chương **108**, 3 câu)."
+  },
+  {
+    "re": "(al-?fatihah|\\bfatihah\\b|mo dau kinh|chuong mo dau)",
+    "a": "**Al-Fatihah** (chương **1**, 7 câu) là chương mở đầu của Qur'an, được đọc trong **mỗi rak'ah** của Salah. Nội dung gồm ca ngợi Allah, khẳng định chỉ thờ phượng và cầu cứu nơi Ngài, và xin được dẫn đường thẳng. Bạn có thể mở đọc tại **1:1** hoặc **chương 1**."
+  },
+  {
+    "re": "(ayat.?al.?kursi|ayatul kursi|\\bkursi\\b)",
+    "a": "**Ayat al-Kursi** là câu **2:255** trong Surah Al-Baqarah, nói về sự Vĩ đại, Hằng Sống và Hằng Tồn tại của Allah. Bấm **2:255** để mở đọc trên trang Qur'an online."
+  },
+  {
+    "re": "(\\bikhlas\\b|chuong 112 la gi|surah 112 la gi)",
+    "a": "**Surah Al-Ikhlas** (chương **112**) gồm 4 câu ngắn, khẳng định Allah là Đấng Duy Nhất, không sinh và không được sinh, không ai sánh bằng Ngài. Bấm **chương 112** để đọc."
+  },
+  {
+    "re": "(hadith la gi|sunnah la gi|su khac nhau giua quran va hadith)",
+    "a": "**Sunnah** là lối sống, lời dạy, việc làm và sự chấp thuận của Nabi Muhammad (ﷺ). **Hadith** là các ghi chép truyền lại Sunnah đó. Các học giả Hadith kiểm chứng rất chặt chẽ chuỗi người truyền để phân loại Hadith xác thực (Sahih), tốt (Hasan) hoặc yếu (Da'if)."
+  },
+  {
+    "re": "(bukhari|sahih muslim|sach hadith|sahih la gi)",
+    "a": "**Sahih al-Bukhari** và **Sahih Muslim** được xem là hai tuyển tập Hadith có độ tin cậy cao nhất. \"Sahih\" nghĩa là *xác thực* — Hadith có chuỗi truyền liền mạch, người truyền đáng tin cậy và không có khuyết điểm ngầm."
+  },
+  {
+    "re": "(sunni|shia|shiite|\\bshiah\\b)",
+    "a": "**Sunni** và **Shia** là hai nhánh lớn của Islam; Sunni chiếm đa số Muslim trên thế giới. Sự khác biệt ban đầu bắt nguồn từ vấn đề **người kế vị** sau khi Nabi (ﷺ) qua đời. Cả hai cùng chung Qur'an, Shahadah, Ka'bah và các trụ cột nền tảng của đức tin."
+  },
+  {
+    "re": "(caliph|khalifah|abu bakr|\\bumar\\b|uthman|\\bali\\b|sahabah|sahabi|bon vi khalifah)",
+    "a": "**Bốn vị Khalifah Chính đạo (Khulafa ar-Rashidun)** kế vị Nabi (ﷺ) theo thứ tự: **Abu Bakr**, **Umar**, **Uthman** và **Ali** (cầu xin Allah hài lòng về họ). Những người sống cùng và theo Nabi (ﷺ) được gọi là **Sahabah** (các Bạn đồng hành)."
+  },
+  {
+    "re": "(5 tru cot|nam tru cot|ngu tru)",
+    "a": "**5 trụ cột của Islam** gồm:\n1. **Shahadah**: tuyên xưng đức tin.\n2. **Salah**: dâng lễ nguyện cầu 5 lần mỗi ngày.\n3. **Zakat**: trích tài sản bắt buộc giúp người đủ điều kiện thụ hưởng.\n4. **Sawm**: nhịn chay tháng Ramadan.\n5. **Hajj**: hành hương đến Makkah ít nhất một lần nếu đủ điều kiện."
+  },
+  {
+    "re": "(6 duc tin|sau duc tin|luc tin|tru cot duc tin|iman la gi)",
+    "a": "**6 trụ cột của Iman (đức tin)** gồm tin vào:\n1. Allah\n2. Các Thiên thần (Malaikah)\n3. Các Kinh sách mặc khải (trong đó Qur'an là cuối cùng)\n4. Các Sứ giả & Nabi\n5. Ngày Phán xét cuối cùng\n6. Định mệnh (Qadar) — cả điều tốt lẫn điều thử thách đều theo sự hiểu biết và ý muốn của Allah."
+  },
+  {
+    "re": "(shahadah|nhap dao|muon theo islam|cach theo dao|cai dao|lam sao de thanh muslim|tro thanh muslim|thanh muslim)",
+    "a": "Để trở thành Muslim, điều cốt lõi là **tin trong lòng và tuyên xưng Shahadah**:\n*Ash-hadu an la ilaha illallah, wa ash-hadu anna Muhammadan rasulullah*\n(Tôi làm chứng không có Thượng Đế nào xứng đáng được thờ phượng ngoài Allah, và tôi làm chứng Muhammad là Sứ giả của Allah).\nBạn nên liên hệ cộng đồng/thánh đường địa phương hoặc ban quản trị toiyeuislam.com để được hướng dẫn học căn bản."
+  },
+  {
+    "re": "\\bwudu\\b|tay rua|rua le|cach rua truoc khi cau nguyen",
+    "a": "**Wudu** là nghi thức tẩy rửa trước khi dâng lễ Salah (xem **5:6**). Trình tự cơ bản:\n1. Có ý định (niyyah) trong lòng.\n2. Rửa hai bàn tay.\n3. Súc miệng và rửa mũi.\n4. Rửa mặt.\n5. Rửa hai tay đến khuỷu.\n6. Vuốt đầu và tai.\n7. Rửa hai chân đến mắt cá."
+  },
+  {
+    "re": "(lam hong wudu|hong wudu|mat wudu|dieu gi lam mat wudu)",
+    "a": "Những việc thường được các học giả xếp vào nhóm **làm mất wudu**: đi vệ sinh, xì hơi, ngủ say, mất ý thức và chất thải ra từ cơ thể qua đường tiểu/đại tiện. Một số chi tiết (như chạm vào nhau, ăn thịt lạc đà…) có khác biệt giữa các trường phái — nếu cần chính xác, hãy hỏi học giả."
+  },
+  {
+    "re": "\\btayammum\\b|tay rua kho",
+    "a": "**Tayammum** là hình thức tẩy rửa thay thế bằng đất/bụi sạch khi **không có nước** hoặc **dùng nước gây hại cho sức khỏe** (bệnh nặng, không thể tiếp xúc nước) — xem **4:43**."
+  },
+  {
+    "re": "\\bghusl\\b|tam tay ue|tam lon",
+    "a": "**Ghusl** là tắm tẩy uế toàn thân (rửa sạch nước phủ kín khắp cơ thể kể cả súc miệng và rửa mũi), bắt buộc sau một số tình trạng nhất định như quan hệ vợ chồng, sau kỳ kinh nguyệt hoặc sau sinh (xem **5:6**)."
+  },
+  {
+    "re": "(kinh nguyet|sau sinh|\\bnifas\\b|\\bhaid\\b)",
+    "a": "Theo đa số học giả, phụ nữ trong kỳ **kinh nguyệt** hoặc **ra máu sau sinh (nifas)** không hành lễ Salah và không nhịn chay. **Salah không cần bù**, còn **nhịn chay thì phải bù** vào ngày khác. Khi hết, cần tắm **ghusl** để trở lại thờ phượng bình thường."
+  },
+  {
+    "re": "(salah la gi|salah gom|5 le nguyen|nam le nguyen|cau nguyen 5 lan|cach cau nguyen|gio cau nguyen|\\b(fajr|dhuhr|zuhr|asr|maghrib|isha)\\b)",
+    "a": "**Salah** là 5 lễ nguyện cầu bắt buộc mỗi ngày của Muslim: **Fajr** (bình minh), **Dhuhr** (trưa), **Asr** (chiều), **Maghrib** (hoàng hôn) và **Isha** (tối). Trước khi hành lễ cần có **wudu**, mặc trang phục sạch sẽ, kín đáo và hướng về **Qiblah**."
+  },
+  {
+    "re": "(rakat|rak'?ah|may rakat|bao nhieu rakat)",
+    "a": "Số **rak'ah bắt buộc** mỗi lễ: **Fajr 2**, **Dhuhr 4**, **Asr 4**, **Maghrib 3**, **Isha 4**. Ngoài ra còn các lễ **Sunnah** (tự nguyện được khuyến khích) đi kèm."
+  },
+  {
+    "re": "(tu the cau nguyen|ruku|sujud|takbir|tashahhud|cac buoc trong salah|trinh tu salah)",
+    "a": "Trình tự cơ bản trong một rak'ah:\n- **Takbir** (\"Allahu Akbar\")\n- đứng đọc **Al-Fatihah** (**chương 1**) và một đoạn Qur'an\n- **Ruku'** (cúi người)\n- đứng thẳng\n- **Sujud** (phủ phục, trán chạm đất)\n- ngồi\n- **Sujud** lần hai. Cuối lễ ngồi đọc **Tashahhud** rồi **Taslim** (\"Assalamu alaikum wa rahmatullah\") sang phải và trái."
+  },
+  {
+    "re": "(adhan|\\bazan\\b|goi cau nguyen|muadhdhin|muezzin)",
+    "a": "**Adhan** là lời gọi giờ cầu nguyện, bắt đầu bằng **\"Allahu Akbar\"**, do người gọi lễ (**muadhdhin**) xướng lên từ thánh đường trước mỗi lễ Salah. **Iqamah** là lời xướng ngay trước khi bắt đầu lễ."
+  },
+  {
+    "re": "(qiblah|kabah|ka'bah|quay ve makkah|quay mat ve)",
+    "a": "**Qiblah** là hướng về **Ka'bah** tại Makkah khi dâng lễ Salah (xem **2:144**). Muslim không thờ phượng tòa nhà Ka'bah — đó chỉ là điểm quy tụ chung theo lệnh của Allah để tạo sự thống nhất cho toàn thể cộng đồng Muslim trên khắp thế giới."
+  },
+  {
+    "re": "(jumuah|jum'ah|thu sau|ngay thu sau|khutbah)",
+    "a": "**Thứ Sáu (Yawm al-Jumu'ah)** là ngày tốt lành nhất trong tuần của Islam. Nam giới Muslim trưởng thành đủ điều kiện tham dự **lễ Salah Jumu'ah** (thay cho lễ Dhuhr) và lắng nghe bài thuyết giảng (Khutbah) tại thánh đường (xem **62:9**)."
+  },
+  {
+    "re": "(istikharah|\\bistikhara\\b)",
+    "a": "**Salah Istikharah** là lễ nguyện cầu 2 rak'ah tự nguyện, sau đó đọc du'a để xin Allah chỉ dẫn điều tốt nhất khi phải đưa ra quyết định quan trọng. Sau khi làm, hãy chọn hướng đi mà bạn thấy thuận lợi, đồng thời tham khảo ý kiến người hiểu biết."
+  },
+  {
+    "re": "\\bzakat\\b|bo thi bat buoc",
+    "a": "**Zakat** là khoản trích bắt buộc (thường là 2,5% trên phần tài sản đủ mức Nisab giữ đủ 1 năm âm lịch) dành cho 8 nhóm người thụ hưởng được nêu trong Qur'an (Surah At-Tawbah **9:60**)."
+  },
+  {
+    "re": "\\bsadaqah\\b|tu thien|bo thi tu nguyen",
+    "a": "**Sadaqah** là việc làm thiện/bố thí **tự nguyện** bất cứ lúc nào, không giới hạn mức tiền hay hình thức — từ giúp đỡ tiền bạc, chia sẻ thức ăn, lời nói tốt đẹp cho đến nụ cười chân thành (xem **2:261**)."
+  },
+  {
+    "re": "(ramadan|nhin chay|\\bsawm\\b)",
+    "a": "**Sawm (nhịn chay)** trong tháng **Ramadan** là trụ cột thứ 4 của Islam (xem **2:183-185**). Muslim đủ điều kiện kiêng ăn, uống và sinh hoạt vợ chồng từ lúc rạng đông (Fajr) đến khi mặt trời lặn (Maghrib), đồng thời tăng cường đọc Qur'an, cầu nguyện và làm việc thiện."
+  },
+  {
+    "re": "(iftar|suhoor|\\bsahur\\b|\\bsuhur\\b|mo chay|bua an truoc binh minh)",
+    "a": "**Suhoor (Sahur)** là bữa ăn trước giờ Fajr để chuẩn bị nhịn chay — Nabi (ﷺ) khuyến khích vì trong đó có barakah. **Iftar** là bữa **mở chay** ngay khi mặt trời lặn (Maghrib); theo Sunnah, nên mở chay bằng vài quả chà là hoặc nước."
+  },
+  {
+    "re": "(laylatul qadr|lailatul qadr|dem dinh menh|dem qadr)",
+    "a": "**Laylatul Qadr (Đêm Định Mệnh)** là đêm Qur'an bắt đầu được ban xuống; ơn phước trong đêm ấy **tốt hơn một ngàn tháng** (Surah Al-Qadr **97**). Đêm này nằm trong **10 đêm cuối của Ramadan**, nhiều người cố gắng thờ phượng nhất vào các đêm lẻ."
+  },
+  {
+    "re": "(\\bashura\\b|ngay 10 muharram)",
+    "a": "**Ashura** là ngày **10 tháng Muharram**. Theo Sunnah, Muslim được khuyến khích nhịn chay ngày này, và nên nhịn thêm ngày 9 hoặc ngày 11 để khác với truyền thống của người khác."
+  },
+  {
+    "re": "\\bhajj\\b|\\bumrah\\b|hanh huong",
+    "a": "**Hajj** là chuyến hành hương bắt buộc đến Makkah vào tháng Dhul-Hijjah ít nhất một lần trong đời nếu Muslim có đủ sức khỏe và khả năng tài chính (xem **3:97**). **Umrah** là chuyến hành hương tự nguyện có thể thực hiện quanh năm."
+  },
+  {
+    "re": "(makkah|mecca|madinah|medina|al-?aqsa|masjid al|thanh duong|thanh dia)",
+    "a": "Ba thánh đường linh thiêng nhất của Islam: **Masjid al-Haram** (Makkah, nơi có Ka'bah), **Masjid an-Nabawi** (Madinah, thánh đường của Nabi ﷺ) và **Masjid al-Aqsa** (Jerusalem). **Makkah** là nơi Nabi (ﷺ) sinh ra, **Madinah** là nơi Ngài di cư đến năm 622 SCN."
+  },
+  {
+    "re": "(masjid la gi|thanh duong la gi|thanh duong la|nha tho hoi giao)",
+    "a": "**Masjid** (thánh đường, còn gọi là *mosque*) là nơi Muslim dâng lễ Salah tập thể, nghe giảng và học đạo. Ai cũng có thể vào học hỏi, nhưng cần giữ sạch sẽ, cởi giày và ăn mặc kín đáo."
+  },
+  {
+    "re": "(le eid|eid al-?fitr|eid al-?adha|eid mubarak)",
+    "a": "Islam có 2 dịp lễ lớn hằng năm:\n- **Eid al-Fitr**: lễ mừng khi kết thúc tháng nhịn chay Ramadan.\n- **Eid al-Adha**: lễ Hiến sinh vào ngày 10 tháng Dhul-Hijjah, tưởng nhớ sự vâng phục của Nabi Ibrahim.\nLời chúc thường dùng: **\"Eid Mubarak\"** (Chúc lễ Eid ban phước)."
+  },
+  {
+    "re": "(lich hijri|lich islam|hijrah|nam hijri|thang muharram|12 thang)",
+    "a": "**Lịch Hijri** là **âm lịch** của Islam, có 12 tháng (Muharram, Safar, Rabi' al-Awwal, Rabi' al-Thani, Jumada al-Awwal, Jumada al-Thani, Rajab, Sha'ban, **Ramadan**, Shawwal, Dhul-Qa'dah, **Dhul-Hijjah**). Năm 1 bắt đầu từ **Hijrah** — cuộc di cư của Nabi (ﷺ) từ Makkah đến Madinah (622 SCN)."
+  },
+  {
+    "re": "(isra|mi'?raj|\\bmiraj\\b)",
+    "a": "**Isra' và Mi'raj** là chuyến đi đêm kỳ diệu của Nabi (ﷺ): từ Masjid al-Haram đến Masjid al-Aqsa (**Isra'**, xem **17:1**), rồi lên các tầng trời (**Mi'raj**). Theo các ghi chép, lễ **Salah 5 lần mỗi ngày** được ban trong dịp này."
+  },
+  {
+    "re": "(du'a|duaa|cau xin allah|loi cau xin|cau dua|loi dua|doc dua)",
+    "rawRe": "(^|[\\s,.;:!?()'\"-])dua($|[\\s,.;:!?()'\"-])",
+    "a": "**Du'a** là lời cầu xin trực tiếp từ một người đến Allah, có thể thực hiện bằng bất kỳ ngôn ngữ nào, bất kỳ lúc nào và không cần người trung gian (xem **2:186**). Điều quan trọng là lòng chân thành, tin tưởng nơi Allah và kiên nhẫn chờ sự an bài của Ngài."
+  },
+  {
+    "re": "\\bdhikr\\b|zikr|tuong nho allah",
+    "a": "**Dhikr** là việc tưởng nhớ và ca tụng Allah bằng trái tim và lời nói (**13:28**). Một số câu ngắn phổ biến: **SubhanAllah** (Vinh quang thay Allah), **Alhamdulillah** (Mọi lời ca ngợi thuộc về Allah), **Allahu Akbar** (Allah Vĩ Đại Nhất)."
+  },
+  {
+    "re": "(tawbah|sam hoi|an nan|pham toi|tha thu|istighfar)",
+    "a": "**Tawbah** là quay về với Allah và sám hối chân thành (**39:53**). Cửa tha thứ của Allah luôn rộng mở khi con người: (1) dừng việc làm sai, (2) thực sự hối hận, (3) quyết tâm không tái phạm; nếu gây thiệt hại cho người khác thì cần sửa sai hoặc xin họ tha thứ."
+  },
+  {
+    "re": "(\\bbuon\\b|chan nan|tram cam|lo au|cang thang|stress|met moi tinh than|that vong|cam thay co don)",
+    "a": "Islam dạy rằng **thử thách là một phần của cuộc sống** và Allah luôn gần gũi với người cầu xin Ngài. Qur'an nhắc: *\"Quả thật, chính nhờ tưởng nhớ Allah mà con tim được an yên\"* (**13:28**). Bạn có thể dhikr, cầu du'a, đọc Qur'an, hoặc chia sẻ với người thân. Nếu cảm thấy nặng nề kéo dài, hãy nói chuyện với người đáng tin cậy hoặc chuyên gia tâm lý — tìm sự giúp đỡ không đi ngược với đức tin."
+  },
+  {
+    "re": "(tai sao.*(dau kho|thu thach|kho khan)|thu thach|bi kich)",
+    "a": "Islam dạy rằng cuộc sống này là nơi **thử thách**: *\"Chắc chắn TA sẽ thử thách các ngươi bằng chút sợ hãi, đói khát, mất mát…\"* (**2:155**). Với người kiên nhẫn, Allah hứa ban ơn phước. Khi gặp khó khăn hay mất mát, Muslim nói **\"Inna lillahi wa inna ilayhi raji'un\"** (Chúng ta thuộc về Allah và sẽ trở về với Ngài)."
+  },
+  {
+    "re": "(halal.*haram|haram.*halal|halal la gi|haram la gi)",
+    "a": "**Halal** nghĩa là điều được phép trong Islam; **Haram** nghĩa là điều bị cấm. Về nguyên tắc chung, những gì Allah không cấm đều là halal; với các tình huống cá nhân cụ thể, bạn nên tham khảo học giả uy tín."
+  },
+  {
+    "re": "(thit heo|thit lon|\\bruou\\b|\\bbia\\b|do uong co con|chat gay say|chat kich thich)",
+    "a": "Trong Islam, Allah cấm ăn **thịt heo**, máu, thịt động vật chết tự nhiên (không giết mổ đúng quy định — **5:3**) và cấm **rượu/chất gây say** (**5:90**). Lý do trước hết là sự vâng lệnh Allah — Đấng biết rõ điều tốt và điều hại cho con người về cả thể xác lẫn tâm linh."
+  },
+  {
+    "re": "(thit halal|giet mo|an thit nao|do an halal)",
+    "a": "**Thịt halal** đến từ động vật được phép ăn (như bò, dê, cừu, gà…), được giết mổ nhân đạo bằng dao sắc, **nhắc tên Allah** (\"Bismillah, Allahu Akbar\") và để máu chảy hết. Thịt heo, thú săn mồi có nanh vuốt và động vật chết tự nhiên là haram (**5:3**)."
+  },
+  {
+    "re": "\\briba\\b|lai suat|cho vay lai|vay lai",
+    "a": "**Riba** (lãi/lời từ cho vay) bị cấm trong Islam (**2:275**). Thay vào đó, Islam khuyến khích kinh doanh công bằng, chia sẻ lợi nhuận và rủi ro. Với các tình huống tài chính cụ thể, bạn nên hỏi học giả hoặc chuyên gia tài chính Islam."
+  },
+  {
+    "re": "(danh bac|\\bmaysir\\b|xo so|ca do|co bac)",
+    "rawRe": "cờ\\s*bạc",
+    "excludeRaw": "cô\\s*bác",
+    "a": "Islam **cấm cờ bạc (maysir)** vì nó gây hại cho cá nhân, gia đình và xã hội, được nêu cùng với rượu trong Qur'an (**5:90**)."
+  },
+  {
+    "re": "(hijab|khan trum|trang phuc kin dao)",
+    "a": "**Hijab** không chỉ là chiếc khăn trùm đầu mà là chuẩn mực ăn mặc và hành xử kín đáo, khiêm tốn nhằm giữ gìn phẩm giá và sự tôn trọng cho cả nam và nữ Muslim (xem **24:30-31** và **33:59**)."
+  },
+  {
+    "re": "(phu nu trong islam|quyen phu nu|binh dang nam nu|vi the phu nu)",
+    "a": "Qur'an khẳng định nam và nữ **bình đẳng về giá trị và trách nhiệm trước Allah** (**33:35**). Islam trao cho phụ nữ các quyền như **học tập, sở hữu tài sản riêng, được thừa kế và đồng ý trong hôn nhân**. Vai trò và quyền lợi cụ thể có điểm khác nhau giữa nam và nữ; nếu muốn tìm hiểu sâu, hãy đọc các bài viết chuyên đề."
+  },
+  {
+    "re": "(\\bjihad\\b|khung bo|bao luc|giet nguoi)",
+    "a": "**Jihad** nghĩa gốc là *nỗ lực, đấu tranh* — trước hết là đấu tranh với chính mình để sống ngay thẳng, và làm điều tốt trong đời sống. Islam **cấm giết người vô tội**: Qur'an nói giết một người vô tội như giết cả nhân loại (**5:32**). Khủng bố vi phạm giáo lý Islam."
+  },
+  {
+    "re": "(cha me|hieu thao|bo me|ba me)",
+    "a": "Trong Islam, **hiếu thảo với cha mẹ (Birr al-Walidayn)** là nghĩa vụ rất trọng đại ngay sau việc thờ phượng duy nhất Allah (**17:23-24**). Người con cần kính trọng, ăn nói dịu dàng, chăm sóc và cầu xin điều tốt lành cho cha mẹ — kể cả khi họ không theo Islam (miễn không trái lệnh Allah)."
+  },
+  {
+    "re": "(\\bnikah\\b|ket hon|hon nhan|cuoi xin|\\bmahr\\b)",
+    "a": "**Nikah** là hôn nhân trong Islam — một giao ước thiêng liêng dựa trên **sự đồng ý của cả hai**, có **mahr** (quà cưới của chú rể dành cho cô dâu), nhân chứng và (theo đa số học giả) sự có mặt của người giám hộ (**wali**) của cô dâu. Qur'an mô tả vợ chồng là nguồn bình an, yêu thương và lòng thương xót dành cho nhau (**30:21**)."
+  },
+  {
+    "re": "(ly hon|\\btalaq\\b|ly di)",
+    "a": "Islam **cho phép ly hôn** như giải pháp cuối cùng khi không thể hòa giải, nhưng khuyến khích hòa giải, kiên nhẫn và công bằng trước đó. Quy định cụ thể (talaq, khul', thời hạn iddah…) khá chi tiết, bạn nên hỏi học giả/Imam uy tín cho trường hợp của mình."
+  },
+  {
+    "re": "(aqiqah|sinh con|dat ten con|em be moi sinh|con moi sinh)",
+    "a": "Khi có em bé chào đời, Sunnah gồm: đọc **adhan** vào tai em bé, **đặt tên đẹp** và **Aqiqah** vào ngày thứ 7 (giết dê/cừu để chia sẻ với người thân, hàng xóm và người nghèo), cùng cạo tóc cho bé và bố thí tương ứng."
+  },
+  {
+    "re": "(tang le|janazah|jenazah|dam tang|nguoi chet|chon cat|hoa tang)",
+    "a": "Quy trình khi một Muslim qua đời: **tắm rửa** thi thể, **liệm** bằng vải trắng, dâng **lễ Salah Janazah** (lễ cầu nguyện cho người mất, thực hiện đứng, không cúi/phủ phục) rồi **chôn cất** càng sớm càng tốt, đặt thi thể hướng về Qiblah. Islam không thực hiện hỏa táng."
+  },
+  {
+    "re": "(qadar|dinh menh|so phan)",
+    "a": "**Qadar (Định mệnh)** là niềm tin rằng Allah biết trước, ghi chép, cho phép và tạo dựng mọi sự việc trong vũ trụ. Tuy nhiên, con người vẫn có ý chí lựa chọn và chịu trách nhiệm về hành động của mình."
+  },
+  {
+    "re": "(jannah|jahannam|thien dang|dia nguc|doi sau|akhirah)",
+    "a": "**Akhirah (đời sau)** là cuộc sống vĩnh hằng sau cái chết. Sau Ngày Phán xét, người có đức tin và làm việc thiện theo sự thương xót của Allah sẽ vào **Jannah (Thiên Đàng)**; người cố tình chối bỏ chân lý và phạm tội không sám hối sẽ chịu hình phạt tại **Jahannam (Địa Ngục)**."
+  },
+  {
+    "re": "(insha'?allah|masha'?allah|alhamdulillah|subhanallah|bismillah|assalamu alaikum nghia|jazakallah)",
+    "a": "Ý nghĩa một số câu thường dùng trong Islam:\n- **Bismillah**: Nhân danh Allah\n- **Alhamdulillah**: Mọi lời ca ngợi thuộc về Allah\n- **SubhanAllah**: Vinh quang thay Allah\n- **Masha'Allah**: Điều Allah đã muốn (khen ngợi/tránh đố kỵ)\n- **Insha'Allah**: Nếu Allah muốn\n- **Jazakallahu khayran**: Cầu Allah ban điều tốt đẹp cho bạn (lời cảm ơn)\n- **Assalamu Alaikum**: Cầu sự bình an đến với bạn."
+  },
+  {
+    "re": "(niyyah|y dinh)",
+    "a": "**Niyyah (ý định)** nằm ở trong tim — quyết tâm làm một việc vì Allah. Mọi hành động thờ phượng đều được xét theo ý định chân thành, không cần phải phát âm thành tiếng thật to."
+  },
+  {
+    "re": "(imam la ai|imam la gi|\\bulama\\b|hoc gia|\\bmufti\\b|\\bfatwa\\b)",
+    "a": "**Imam** là người dẫn lễ Salah và thường là người hướng dẫn tôn giáo trong cộng đồng. **Ulama** là các học giả Islam. **Fatwa** là ý kiến pháp lý của học giả có thẩm quyền về một vấn đề cụ thể — vì mỗi hoàn cảnh khác nhau, hãy hỏi trực tiếp người có chuyên môn."
+  },
+  {
+    "re": "(tajweed|doc quran dung|hoc doc quran|hoc quran)",
+    "a": "**Tajweed** là bộ quy tắc phát âm giúp đọc Qur'an đúng như được truyền lại. Cách học tốt nhất là học trực tiếp với giáo viên biết đọc, bắt đầu từ bảng chữ cái Ả Rập và Al-Fatihah (**chương 1**), rồi luyện đọc mỗi ngày một ít."
+  }
+]
