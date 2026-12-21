@@ -2528,10 +2528,11 @@
     "re": "(dong vat|hanh ha dong vat|yeu meo|cho uong nuoc)",
     "a": "Lòng nhân ái trong Islam trải rộng tới **cả loài vật**: trong Sahih al-Bukhari & Muslim, **Thiên sứ Muhammad (ﷺ)** kể **một người bị trừng phạt vì nhốt con mèo không cho ăn uống** đến chết; ngược lại, **một người mang nhiều tội lỗi đã được Allah tha thứ hoàn toàn** chỉ vì **trèo xuống giếng múc nước cho một con chó khát uống**."
   },
-  {
-    "re": "(tri tue nhan tao|\\bai\\b|cong nghe|deepfake)",
-    "a": "Islam luôn mở rộng với **tri thức và công nghệ phục vụ lợi ích chung**. Tuy nhiên khi dùng **AI / công nghệ số**, người Muslim phải giữ *Taqwa*: **cấm tạo *deepfake*, giả mạo, lừa đảo hay vu khống**, bảo vệ dữ liệu riêng tư người khác (*Amanah*), và **không dùng AI thay thế hoàn toàn học giả/nguồn xác thực** khi tìm hiểu *Aqeedah* hay luật *Fiqh*."
-  },
+{
+  "re": "(tri tue nhan tao|chatgpt|chat gpt|gemini|claude|copilot|deepfake|cong nghe so|phan mem|ung dung so|ai trong islam)",
+  "raw_re": "/\\bAI\\b/",
+  "a": "Islam luôn mở rộng với **tri thức và công nghệ phục vụ lợi ích chung**. Tuy nhiên khi dùng **AI / công nghệ số**, người Muslim phải giữ *Taqwa*: **cấm tạo *deepfake*, giả mạo, lừa đảo hay vu khống**, bảo vệ dữ liệu riêng tư người khác (*Amanah*), và **không dùng AI thay thế hoàn toàn học giả/nguồn xác thực** khi tìm hiểu *Aqeedah* hay luật *Fiqh*."
+},
   {
     "re": "(adhkar sang toi|gio doc adhkar|thoi gian doc dhikr sang toi)",
     "a": "**Adhkar buổi sáng và buổi tối** (*Adhkar as-Sabah wal-Masa'*) là \"tấm áo giáp\" bảo vệ tinh thần và sức khỏe của người Muslim mỗi ngày. Thời gian đọc tốt nhất theo các học giả (**IslamQA**):\n- **Buổi sáng**: từ sau lễ **Fajr** đến khi mặt trời lên cao hẳn (một số ý kiến mở rộng đến trước Dhuhr).\n- **Buổi tối**: từ sau lễ **Asr** đến lúc mặt trời lặn (nếu bận có thể đọc bù đầu buổi tối)."
